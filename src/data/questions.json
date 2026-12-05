@@ -154,7 +154,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which interface does a packet take to reach the destination address of\"10.10.10.14? R3#show ip route Prep Codes:L - local,C connected, static,R-RIP,M-mobileB N1 - OsPF NssA external type 1,N2_-OsPF NSsA external type 2, El-osPF externaltype1,E2-osPF externaltype2,I- su - inter area, a- candidate default,I per-user static route, o -ODR, P - periodic download static route, H- NHRP, I - LIsP, a - application route,+ - replicated route, - next hop override, poverrides from PfR ExamPre 010.0.0.0/8 is variably sub netted, 8 subnets, 4 masks c10.10.10.16/28 is directly connected,FastEthernet 0/0 L10.10.10.17/32isdireclty connected,FastEthernet0/0 L 10.10.10.9/32 is directly connected, FastEthernet 0/1 c 10.10.10.4/30 is directly connected, FastEthernet 0/2 C 10.10.10.5/32 is directly connected, FastEthernet 0/2 c 10.10.10.0/30 is directly connected, Serial 0/0 re.com 10.10.10.1/32 is directly connected,serial 0/0 Rrepare FastEthemet 0/1",
+    "question": "Refer to the exhibit Which interface does a packet take to reach the destination address of\"10.10.10.14?",
     "options": {
       "B": "Serial 0/0",
       "C": "FastEthemet 0/2",
@@ -189,7 +189,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. osPF neighbors routers A, B, C, and D are s ending a route for \"10.227.150.160/27\". When the current route for \"10.227.150.160/27\" becomes unavailable, which cost will router Y use to route traffic to \"10.227.150.160/27\"? Area 0 www.spaonet Cos/2ovw.sneto.net RouterA 3:09 Cost40 RouterB Cost50 RouterY Cost30 Router C Router Yeshow ip route RouterD Gateway of last resort is not set 1e.0.e.8/8 is variably sub netted N20/227.15e.160/27[11e/1e]vin/1e.224.1.3,lw6d",
+    "question": "Refer to the exhibit. osPF neighbors routers A, B, C, and D are s ending a route for \"10.227.150.160/27\". When the current route for \"10.227.150.160/27\" becomes unavailable, which cost will router Y use to route traffic to \"10.227.150.160/27\"?",
     "options": {
       "A": "cost 30",
       "B": "cost 20",
@@ -225,7 +225,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Inter-VLAN routing is configured on SW1. Client Ais running Linux as an Os in VLAN 10 with a default gateway IP \"10.0.0.1\" but cannot ping client B in VLAN 20 running Windows. What action must be taken to verify that client A has the correct IP settings? www Gig0/1 R1 Gigo/0 R0/0 sw20 10.0.0.1/15 10.2.0.1/15 SW1 VLAN10 VLAN20 10.0.0.0/15 10.20.0/15 Run the ifconfig command on client A to confirm that the subnet mask is set to 255.255.128.0\"",
+    "question": "Refer to the exhibit Inter-VLAN routing is configured on SW1. Client Ais running Linux as an Os in VLAN 10 with a default gateway IP \"10.0.0.1\" but cannot ping client B in VLAN 20 running Windows. What action must be taken to verify that client A has the correct IP settings?",
     "options": {
       "A": "Run the ifconfig command on client A to confirm that the subnet mask is set to \"255.255.128.0\"",
       "B": "Run the ifconfig command on client A to confirm that its IP and subnet mask fall within \"255.254.0.0\"",
@@ -515,7 +515,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Considering default routing protocol configurations were used, which routing protocol is used to learn the 10.255.2.2/32 route? R4fshow lp route Gateway of last rep lrt is not sat h0.0.0/sisvariablysubnettod14subnets2masks 10.0.13.0/24[90/3076via10.0.34.3,00:00:19Coigabitothernet0/0 10.0.24.0/24 is directly con neo ted, GigabitEtherneto/1 10.0.24.4/32isdireatlyconneatad,GigabitBtherneto/1 10.0.34.0/24isdirectlyonneated,GigabitEtherneto/0 10.0.34.4/32 is directly conn eat ed,Gigabitethernet0/0 10.0.45.0/24isdirectly conn eat ed,Gigabitethernet0/2 10.0.45.4/32@direotlyconneqted.cigbitethernet0/2 [100/31Ce 10.0.24.2.00:02:27.c0@0tethernet0/1 10.255.2.2/32[90/130816]via10.0.24.2,00:1446,Gigabitethernet0/1 10.255.3.3/32[100/2]via10.0.34.3,00:02:27Gigabitethernet0/0 10.255.4.4/32is dire at lyc on neat ed,Loopbaak0 10.255.5.5/32[90/1]via10.0.45.5,00:00:08.Gigabitethernet0/2",
+    "question": "Refer to the exhibit. Considering default routing protocol configurations were used, which routing protocol is used to learn the 10.255.2.2/32 route?",
     "options": {
       "A": "OSPF",
       "B": "BGP",
@@ -695,7 +695,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which configuration establishes a Layer 2 1-ACP EtherChannel when applied to both switches? SWI sw2 Gti' GI/2 A interface range GI/1-1/3 switchport mode access channel-group 1 mode on no shutdown'",
+    "question": "Refer to the exhibit Which configuration establishes a Layer 2 1-ACP EtherChannel when applied to both switches?",
     "options": {
       "B": "interface range GI/1-1/3 switchport mode trunk channel-group 1 mode desirable no shutdown",
       "C": "interface range GI/1-1/3 switchport mode access channel-group 1 mode passive no shutdown",
@@ -874,7 +874,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. What is the administrative distance for the advertised prefix that includes the host iP address \"10.30.0.1\"? 110",
+    "question": "Refer to the exhibit. What is the administrative distance for the advertised prefix that includes the host iP address \"10.30.0.1\"?",
     "options": {
       "A": "110",
       "B": "2",
@@ -1155,7 +1155,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which route must be configured on RI so that OSPF routing is used when OSPF is up, but the server is still reachable when OSPF goes down? 0 A iP route 10.1.1.0 255.255.2560 172.16.2.2100",
+    "question": "Refer to the exhibit Which route must be configured on RI so that OSPF routing is used when OSPF is up, but the server is still reachable when OSPF goes down?",
     "options": {
       "B": "iP route 10.1.4:10.255.255.255.25 172.16.2.2100",
       "C": "iP route 10.1.1.10 255255.255255 125",
@@ -1332,7 +1332,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. An administrator must configure interfaces Gi1/1 and Gi1/3 on switch SW11 PC-1 and PC2 must be placed in the Data VLAN and Phone-1 must be placed in the Voice VLAN Which configuration meets these requirements? et SW11 VLAN8-Data VLAN9-Voice cciedu cciedy PC-2 Gi1/1 cciedy Gi1/3 PC-1 ledt",
+    "question": "Refer to the exhibit. An administrator must configure interfaces Gi1/1 and Gi1/3 on switch SW11 PC-1 and PC2 must be placed in the Data VLAN and Phone-1 must be placed in the Voice VLAN Which configuration meets these requirements?",
     "options": {
       "A": "interfacegiqabitethernet1/1 switch port mode access switchportaccessvlan9 interfacegigabitethernet1/3 switch port mode trunk switchport trunk vlan 8 switchporttrunkvlan9",
       "B": "interfacegicqabitethernet1/1 Select the best choice. %06"
@@ -1366,7 +1366,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Packets received by the router from BGP enter Vha a serial interface at 209 165 201 1 Each route is present within the routing table Which interface is used to forward traffic with a destination IP of 10.1.1.19? RIP ospr 10.2. i. 10.1.1.0/24 (110/301 ospr , 10.1.1.0/24 10.1.o.0/26C90/ådb EIGR? 10.0.0.0/8 (90/1331 O A F014",
+    "question": "Refer to the exhibit Packets received by the router from BGP enter Vha a serial interface at 209 165 201 1 Each route is present within the routing table Which interface is used to forward traffic with a destination IP of 10.1.1.19?",
     "options": {
       "B": "FOIO",
       "C": "FOII",
@@ -1507,7 +1507,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. The engineer configured the VLANs on the new AccSw2 switch. A router-on-a-stick is connected to both switches. How must the pons be configured on AccSw2 to establish full connectivity between the two switches and for Server l? gi124 coe gilll PCl 10.0.1.11/24 AccSwl#sbo vlan VI-AN Name 1 default active acuve acme gil/3 Serverl 10.0.2.22124 FOB, FaC4, Faos, Fa06 Fa07, FaO S, Fa09, Fa011, 13, FaC14 Fao 15, Fao 17, Fao FaO 19, Fa020, Fa021, Fa022 FaO 1 Fa023, Fa024 Gtg13, 2 IT-Stppott 10 Savers 11 staff 12 Guests supTressed coe",
+    "question": "Refer to the exhibit. The engineer configured the VLANs on the new AccSw2 switch. A router-on-a-stick is connected to both switches. How must the pons be configured on AccSw2 to establish full connectivity between the two switches and for Server l?",
     "options": {
       "A": "interface GigabitEthernet1f3 switchport mode access switchport access vlan 10 ! interface GigabitEthernet1/24 switchport mode trunk",
       "B": "interface GigabitEthernet1/3 switchport mode access switchport access vlan 10 interface GigabitEthernet1/24 switchport mode trunk switchport trunk allowed vlan 2,10-",
@@ -1900,7 +1900,7 @@
     "domain": "Network Fundamentals",
     "topic": "Cabling & Physical Interfaces",
     "type": "Multi-select",
-    "question": "Refer to the exhibit Site A was recently connected to site B over a new single-mode fiber path. Users at site A repon Intermittent connectivity Issues with applications hosted at site B. What is the reason for the problem? Distance between Sites 7KM Site A ste B SteA#shov interface TenGigabitEthernetO/I/O TenGtgab1tEthernetO/1/0 ts up, line protocol IS up, Hardware BUILT4N-EPA-8x10G, address 780c f02a db91 (bia 780a 02b db91) Connection to c,Otfniernet address is 10.10c10:iåo MTU 8146 bytes. BW 10000000 KbWsec. OLY 10 usec, reliability 2551255. bdoad 1/255. Ddoad 1/255 Full Duplex, 10000Mbps. IiN type is force-up, media type is SFPSR 5 minute input rate64797000 bits/sec. 26672 packets/sec 5 mtnute output rate 122464000 bitstsec 15124 packets/sec therne to / cc TenGtgabttEthernetO/1/O sup. One protocol ts up c Hardware BUILT4N-EPA&10G, address 780cf02cdb26 (b.a 780c f02cdb26) Desc npt ion Connection to SiteA Internet address IS 10 10 IO 2/30 MTU 8146 bytes. Bw 10000000 KbWsec. ot Y usec, reliability 2551255. bdoad 1/255. Ddoad 1/255 'Duplex, 10000Mbps, link type is force-up, media typqg$PLR co minute tnput rate 122464000 bitslsec, 15724 packets'sec 5 mtnute output rate 264797000 bits/sec, 26672 packets/sec",
+    "question": "Refer to the exhibit Site A was recently connected to site B over a new single-mode fiber path. Users at site A repon Intermittent connectivity Issues with applications hosted at site B. What is the reason for the problem?",
     "options": {
       "A": "Heavy usage is causing high latency.",
       "B": "An incorrect type of transceiver has been inserted into a device on the link."
@@ -2262,7 +2262,7 @@
     "domain": "IP Connectivity",
     "topic": "FHRP (HSRP / VRRP / GLBP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A network engineer is adding another physical interface as a new member to the existing Port-Channel1 bundle) Which command set must be configured on the new interface to complete the process? swi# show etherchannel summary Flags: Ddown P-bundled in port-channel I -stand-alone papuadsns-s H-Hot-standby (LACPonly) R-Layer3 S-Layer2 -in use f-failed to allocate aggregator M-not inuse,minimum links not met -unsuitable for bundling -waiting to be aggregated d-default port A-formed by Auto LAG Number of channel-groups in use: 1 Number of aggregators: Group Port-channel Protocol Ports Pol(RU) LACP Et0/O(P) Et0/1(P)",
+    "question": "Refer to the exhibit A network engineer is adding another physical interface as a new member to the existing Port-Channel1 bundle) Which command set must be configured on the new interface to complete the process?",
     "options": {
       "A": "no switchport channel-group 1 mode active",
       "B": "no switchport channel-group 1 mode on",
@@ -2371,7 +2371,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What is the next hop for a packet destined for 10.1.1.1? RoutertshowCip xamPrepare ExamPrep Exam 0.0.0.0/0[170]via 172.17.0.2 com 10.0.0.0/8 is variably sub netted,55ebubnets,10masks 0 F2 10.2.0.0/16 t110/1) via 19a224.1, 7w0drlan82 Exam .610.2.17.0/34[110/6]viap16.2.24.1,6weanvian82 0 10.2.23.0/24[110/6ola 10.2.24.1, 6wod, vlan82 c 1oJ2.24.0/24 i: direetlyconnectedovlan820 L 10.2.24.2/32 is directly(eon nec ted, vlan82 010.2.25.0/24[110/6]ia10.3.25.tpwid, epare. [340/6] via 10.2r24.1, 6w1id, Vlane2 0.3.17.0/2[110/6]via 10.3.25.1,7w0d,vlan72 o10.3.24.0/24[110/6]via 10.3.25.1,7wod,vlan72om C10.3.25.0/24 isn directly conn eg ted,Vlan72 ExamPre n10.3.25.2/32Cis directly on nec ted, Prep Van 82",
+    "question": "Refer to the exhibit What is the next hop for a packet destined for 10.1.1.1?",
     "options": {
       "B": "172.17.0.2",
       "C": "10.3.25.1",
@@ -3013,7 +3013,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Of the routes learned with dynamic routing protocols, which has the least preferred metric? Ritshow ip route Gateway of last resort is not set 10.0.0.0/8 is variably sub netted,14 subnets,2 masks 10.0.12.0/241100/21via10.0.24.2,00:02:27,GigabitEthernet0/1 10.0.13.0/24 190/3072)via10.0.34.3,00:00:19,GigabitEthernet0/0 ODCLU. 10.0.24.0/24 is directly connected, GigabitEthetneto/1 10.0.24.4/32 is directly connected, Gigabitethetreto/! 10.0.34.0/24 directly conncctedoigabiEtherfeto/o 10.0.34.4/32 directlycorneeted,GigabitEtherneto/o 10.0.45.0/245 rec ly gon nec ted,GigabitEtherneto/2 10.0.45.4/32 rectly cornected,GigabitEthetneto/2 10.2.0.0/24(120/1) via 10.0.45.5,00:00:08,Gigabitethernet0/2 10.255.1.1/32【100/3)via 16.0.34.3. 00:02:27.GigabitEthernet0/0 【100/3]V】 00b2:27.GigabitEthernet0/1 10.255.2.2/32 [90/130516 00:14:46GigabicEthernet0/1 10.255.3.3/32 【100/2】 via10.0.34.3. 00:02:27.GigabitEthernet0/0 10.255.4.4/32 is direct opbacko 10.255.5.5/32【120/1]vi :08. GiqabitEtherneto/2 OSPF",
+    "question": "Refer to the exhibit Of the routes learned with dynamic routing protocols, which has the least preferred metric?",
     "options": {
       "B": "EIGRP",
       "C": "Local",
@@ -3048,7 +3048,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. A multi vendor network exists and the company is implementing VolP over the network for the first time. Which configuration is needed to implement the neighbor discovery protocol on the interface and allow it to remain off for the remaining interfaces? SW1 Cisco Switch SW1# potat 09 eciedy name voice GigabitEthernet1/0/1 vlan 11 nameData cdprun Non-isco Juterface GigabitEthernet1/0/1 Cc ip phone ccled switch port mode access switch port voice vl an 10 spanning-tree port fast no shut end cciedu",
+    "question": "Refer to the exhibit. A multi vendor network exists and the company is implementing VolP over the network for the first time. Which configuration is needed to implement the neighbor discovery protocol on the interface and allow it to remain off for the remaining interfaces?",
     "options": {
       "A": "sW1(config)#no cdp enable SW1(config)#interface gigabitethernet1/o/1 SW1(config-if)#cdp run",
       "B": "sW1(config)#Idp enable sW1(config)#interface gigabitethernet1/o/1 SW4(config-if)#Ildp run O c. s SW1(config)#Ildp run SW1(config)#interface gigabitethernet1/o/1 SW1(config-if)#lldp enable",
@@ -3154,7 +3154,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Multi-select",
-    "question": "Refer to the exhibit The New York router is configured with static routes pointing to the Atlanta and Washington sites. Which two tasks must be performed so that the SerialO/O/O interfaces on the Atlanta and Washington routers can reach one another? (Choose two.) Lol SeotO/O 2012J126 Seouo coed 2023M26 Washrgon 103 Comg.red roMert, addresses SenalO/O,0 Loopbackl 2000 1!128 New York SenalO,O'0 20127126 SenalO,01 . 2023.2/126 LoopbacQ2000 2/128 SenalO,'OO • 202382N Loopback3 2000 3'128 New-York L02 IZI A Configure the ipv6 route SO/O/O command on the Atlanta router.",
+    "question": "Refer to the exhibit The New York router is configured with static routes pointing to the Atlanta and Washington sites. Which two tasks must be performed so that the SerialO/O/O interfaces on the Atlanta and Washington routers can reach one another? (Choose two.)",
     "options": {
       "B": "Configure the ipv6 route command on the Washington router",
       "C": "Configure the ipv6 route command on the Atlanta router",
@@ -3189,7 +3189,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Multi-select",
-    "question": "Refer to the exhibit A network engineer is configuring a WLAN to use a WPA2 PSK and allow only specific clients to join. Which two actions must be taken to complete the process? (Choose two.) IA A. Enable the MAC Filtering option",
+    "question": "Refer to the exhibit A network engineer is configuring a WLAN to use a WPA2 PSK and allow only specific clients to join. Which two actions must be taken to complete the process? (Choose two.)",
     "options": {
       "B": "Enable the 802. IX option for Authentication Key Management. CA C. Enable the CCKM option for Authentication Key Management",
       "D": "Enable the WPA2 Policy option"
@@ -3297,7 +3297,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Multi-select",
-    "question": "Refer to the exhibit Which two commands, when configured on router RI, fulfill these requirements? (Choose two.)Packets towards the entire network must be forwarded through router R2.Packets toward host preferably must be forwarded through R3. R2 oed coe",
+    "question": "Refer to the exhibit Which two commands, when configured on router RI, fulfill these requirements? (Choose two.)",
     "options": {
       "A": "ipv6 route 2001:db8:23::/128 fd00:12::2",
       "B": "ipv6 route 2001:db8:23::14/128 fd00:13::3",
@@ -3477,7 +3477,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which configuration issue is preventing the osPF neighbor relationship from being established between the two routers? Gi1/0 Gi2/0 R1 R2 Rltshow running-config Building configuration... interface GigabitEthernet1/0 mtu 1600 ip address192.168.0.1 255.255.255.252 negotiation auto router ospf 1 passive-interface de rault taor192.168.0.10.0.0.0are CISCO R2ishow running-config Building conti gu ration... interface GigabitEthernet2/0 ipaddress192.168.0.2255.255.255.252 negotiation auto router ospf 1 router-id 2.2.2.2 passive-interface default no passive-interface GigabitEthernet2/0 network 192.168.0.2 0.0.0.0 area 0",
+    "question": "Refer to the exhibit Which configuration issue is preventing the osPF neighbor relationship from being established between the two routers?",
     "options": {
       "A": "R2 is using the passive-interface default command",
       "B": "R1 has an incorrect network command for interface Gi1/o R2 should have its network command in area 1",
@@ -3802,7 +3802,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. After applying this configuration to router R1, a network engineer is verifying the implementation. If all links are operating normally, and the engineer sends a series of packets from PC1 to Pc3, how are the packets routed? 09 -09 PC3 0:3 172.16.10.0/24 Gi0/0 133:09 S0/0/0 10:3 R3 192.168.100.0/24 172.16.20.0/24 1S0/0/1 Gi0/0 S0/0/0 Gio/0 S0/0/1 10.0.0.0/24 192.168.200.0/24 R1 PC1 PC2 172.16.30.0/24 R1(config)#ip route0.0.0.0.0.0.0.0172.16.20.2 60 etR1(config)#iproute0.0.0.08.0.0.010.0.0.220 et T hey are routed to 172.16.20.2. They are routed to 10.0.0.2. They are routed to 192.168.100.2.",
+    "question": "Refer to the exhibit. After applying this configuration to router R1, a network engineer is verifying the implementation. If all links are operating normally, and the engineer sends a series of packets from PC1 to Pc3, how are the packets routed?",
     "options": {
       "A": "They are routed to 172.16.20.2.",
       "B": "They are routed to 10.0.0.2.",
@@ -4158,7 +4158,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit The administrator must conf iq ure a fioatina static default route that ooints to 2001'db8• and replaces the current default route onlv ifit fails) Which command must the engineer configure on the CPE? II PCl Subnet 1 Gi0/0 RI Send packets destined to subnet 2 out interface GiO/O to FE80::2",
+    "question": "Refer to the exhibit The administrator must conf iq ure a fioatina static default route that ooints to 2001'db8• and replaces the current default route onlv ifit fails) Which command must the engineer configure on the CPE?",
     "options": {
       "C": "ipv6 route 13 PC2 Subnet 2",
       "B": "ipv6 route 1 1"
@@ -4303,7 +4303,7 @@
     "domain": "IP Services",
     "topic": "Syslog, SNMP, SSH & QoS",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which tasks must be performed on the Download File tab to install new sofware using TcP port 22? CISCO WLANS Control le An age ment COMMANDS HELP FEEDBACK Commands Download file to controller Download File File Type Upload File Configuration File Encryption Reboot Transfer Mode Config Boot Scheduled Reboot Server Details Reset to Factory IP Address Default Set Time Malimum retr Login Banner Timeout (secd Fle Path Fle liame",
+    "question": "Refer to the exhibit Which tasks must be performed on the Download File tab to install new sofware using TcP port 22?",
     "options": {
       "A": "Set the File Type tolConfiguration, set the Transfer Mode to SFTP, and specify the IP. address of the WLC.",
       "C": "Set the File Type to Code, set the Transfer Mode to. SFTP, and Specify the IP address of the WLC",
@@ -4411,7 +4411,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. PC1 regularly sends 18oo Mbps of traffic to the server. A network engineer needs to configure the EtherChannel to disable Port Channel 1 between SW1 and SW2 when the Geo/0 and Geo/1 ports on SW2 go down. Which configuration must the engineer apply to the switch? Ge0/2 Ge0/2 Ge0/1 Ge0/1 Ge0/0 Ge0/0 SW2 PC1 SW1 Server LACPPortChannel1 SW3",
+    "question": "Refer to the exhibit. PC1 regularly sends 18oo Mbps of traffic to the server. A network engineer needs to configure the EtherChannel to disable Port Channel 1 between SW1 and SW2 when the Geo/0 and Geo/1 ports on SW2 go down. Which configuration must the engineer apply to the switch?",
     "options": {
       "A": "SW2# configure terminal SW2(config)# lacp system-priority 32000",
       "B": "SW2# configure terminal SW2(config)# interface port-channel 1 SW2(config-if)# lacp port-priority 32000",
@@ -4518,7 +4518,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit If configuring a static default route on the router with the ip route 0000 000010.1301 120 command, how does the router respond? Gatevay ot . O. i eo 0.0.0.0 (110/11 YAO!fé.12.o.i, f+itEth.rn.tO/O c c 10.0.0.0/8 is sum.tted. 2 2 —asks 10.0. O. 0/24 dlr•et.iy eonnect.d, Gigabit eth.rn.tO/O 10.0.0.2/32 directly connected, 10.13.0.0/24 directly eonnect•d, Gigabit eth•rnetO/i IO. 13. O. 2/\\2 dir•cuy eon nee ted GtgabItEthern•tO/i",
+    "question": "Refer to the exhibit If configuring a static default route on the router with the ip route 0000 000010.1301 120 command, how does the router respond?",
     "options": {
       "A": "It ignores the new static route until the existing OSPF default route is removed.",
       "B": "It immediately replaces the existing OSPF route in the routing table with the newly configured static route.",
@@ -4626,7 +4626,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which action is expected from SW1 when the untagged frame is received on the GigabitEtherneto/1 interface? Sw1#show run intgig o/1 interfaceGigabitEtherneto/1 switchport access vlan 11 switch port trunk allowed vlan 1-1o switchport trunk encapsulation dotlg switchporttrunknativevlan5 switchport mode trunk speed 1000 duplex full The frame is processed in VLAN 5.",
+    "question": "Refer to the exhibit Which action is expected from SW1 when the untagged frame is received on the GigabitEtherneto/1 interface?",
     "options": {
       "B": "The frame is processed in VLAN 11",
       "C": "The frame is processed in VLAN 1",
@@ -4697,7 +4697,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit How will router RI handle packets destined to 192168.64227 Rl# show ip route D o i LI 192.168.10.0/24 (?0/26793261 via 194868.1.1 192.168.10.omedi120/3J via 19M\".h.2 192.168.10.0/23 [110/21 via 192.168.1.3 192.168.10.0/13 [115/301 via 192.168.1.4",
+    "question": "Refer to the exhibit How will router RI handle packets destined to 192168.64227 Rl# show ip route D o i LI 192.168.10.0/24 (?",
     "options": {
       "C": "ltwill use the static route to 10.1.1.",
       "B": "ltwill drop the packets.",
@@ -4732,7 +4732,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. A network engineer is configuring a wireless LAN with Web Pass through Layer 3 Web Policy. Which action must the engineer take to complete the configuration? MONITOR WLANS CONTEOLLER WIRELESS SEOURITY Han age ment COMMANDS HELP FEEDBACK Wlans edi my wlan' cciedy General Security QoS Policy-Mapping Advanced Layer 2 Layer-3 Aaa servers Layer2Security WPA-WPA2 MACFitering 09 33 cciedy Over theDS Resssociation Timesut 20 Seconds Protocted Management Frame PMF Disabiod WPA+WPA2PaetE ocledumio WPA2PolicY cciedy WPA2 Encryption BAES CCMP256 GCMP128 GCMP256 OSEN Policy Authentication Key management? 09 802.1X Erable CCKM Erable Set the Layer 2 Security to 802.1X.",
+    "question": "Refer to the exhibit. A network engineer is configuring a wireless LAN with Web Pass through Layer 3 Web Policy. Which action must the engineer take to complete the configuration?",
     "options": {
       "B": "Set the layer.2 Security to None Enable the WPA Policy.",
       "D": "Enable TKIP and CCMP256 WPA2 Encryption"
@@ -5123,7 +5123,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit How was the prefix 192.168.00/30 leamed by the router? R2• Ip route I of resort set . •a .0.0.0/32 l.t.l.t 10.14.0.2, ootooti. 10.0.0.0/8 variably 4 stbaees. Z 10.14. O .0/30 IO. O .1/32 10.35.0.0/30 190/332800) 10.14.0.2. 10.45.0.0/30 00/3012001 10.14.0.2. 292 .rse.o.o (170/26393601 Via 10.14.0.2. 192.168.0.4 (170/26193601 10.14.0.2. •09.165.200.0127 is 209.165.200.224 ( 070/2588160) via et be roe to/1",
+    "question": "Refer to the exhibit How was the prefix 192.168.00/30 leamed by the router?",
     "options": {
       "C": "C Via external OSPFtype2 (C) D. via a diredly connected route",
       "B": "Via external EIGRP"
@@ -5157,7 +5157,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit An engineer built a new L2 1-ACP EtherChannel between SWI and SW2 and executed these show commands to verify the work Which additional task allows the two switches to establish an I-ACP port channel? Fast ft her net 0/1 SWI FastEthemet 02 F*themet F astet ner net CCW SVI •shov interface 0/1 sv itch port trunk encapsulation dotlq sv itch port trunk trunk vian 100 , 200 , 300 channel -grotQ 1 SKI •shqg run' tastEth0F:neé' 0/2 truxk encapsultyscs•-kSt1q trunk svitahport trunk allowd vian 100 200, 300 channel I on svø•sbov run fast.Ethernet 0/1 switchport trunk OncapsuIaUon tohport trunk trunk vi , 300 —groto I run interfac» 0/2 switchport trunk en aap sul ation &tIq sei tahport trunk sv itch port trunk .110ved vian 100,200, 300 channel —grot\"' active",
+    "question": "Refer to the exhibit An engineer built a new L2 1-ACP EtherChannel between SWI and SW2 and executed these show commands to verify the work Which additional task allows the two switches to establish an I-ACP port channel?",
     "options": {
       "A": "Change the channel-group mode on SW2.t0 auto",
       "B": "Change the channel-group mode on SWI to active or passive",
@@ -5339,7 +5339,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Which route does R1 select for trafic that is destined to 192.168.16.2? Ril show ip route 192.15026.0/26[90/2679326]wa1920088.1.1 0192168.16.0/21[110/2+0100192.168.13 192.168,16,0/27[115/36]v1a192.168.14",
+    "question": "Refer to the exhibit. Which route does R1 select for trafic that is destined to 192.168.16.2?",
     "options": {
       "A": "192.168.16.0/24",
       "B": "192.168.16.0/21",
@@ -5410,7 +5410,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A network engineer started to configure two directly-connected routers as shown. Which command sequence must the engineer configure on R2 so that the two routers become OsPF neighbors? R1 interface GigabitEtherneto/1 ip address 192.168.12.1 255.255.255.128 no shutdown router ospf 1 network 192.168.12.1 0.0.0.0 area 1 R2 interface GigabitEtherneto/1 ip address 192.168.12.2 255.255.255.128 no shutdown",
+    "question": "Refer to the exhibit A network engineer started to configure two directly-connected routers as shown. Which command sequence must the engineer configure on R2 so that the two routers become OsPF neighbors?",
     "options": {
       "A": "interface Gigabit ethene to/1 ip ospf 1 atea 1",
       "B": "interface GigabitEtherneto/1 ip ospf 1 area 0",
@@ -5446,7 +5446,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which entry is the longest prefix match for host IP address 192.168.10.5? Entry# 192.168.10.0255.255.254.0 192.168.10.0255.255.255.192 192.168.10.0255.255.0.0 192.168.10.0255.255.224.0",
+    "question": "Refer to the exhibit Which entry is the longest prefix match for host IP address 192.168.10.5?",
     "options": {
       "A": "3",
       "B": "4",
@@ -5592,7 +5592,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. An engineer configured the New York router with state routes that point to the Atlanta and Washington sites. When command must be configured on the Atlanta and Washington routers so that both sites are able to reach the loopback2 interface on the New York router? CofiguredroutersIPv6addresses Se0/0/0 -Atlanta Senialamol20121/126 -09 09 Lcopback1:2000.1/128 -NewYork Serial0/0/0:20122/126 Serial0/0/12023:2/126 2023/126 Loopback2.2000.2/128 ret el washington Se0/0/0 spole Senial0/0/0:2923/3/126 Logphidp32000:3/128 New-York Lo2 OA.ipv6route::/oSerial 0/o/1",
+    "question": "Refer to the exhibit. An engineer configured the New York router with state routes that point to the Atlanta and Washington sites. When command must be configured on the Atlanta and Washington routers so that both sites are able to reach the loopback2 interface on the New York router?",
     "options": {
       "B": "ipv6 route 0/0 Serial 0/0/0",
       "C": "ipv6 route :/0 Serial 0/0/0",
@@ -5628,7 +5628,7 @@
     "domain": "Security Fundamentals",
     "topic": "ACLs (Standard & Extended)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit User traffic originating within site B is failing to reach an application hosted on IP address 192168.0. IO, which is located within site A What is determined by the routing table? Router I Site A Router2Åshov Ip put. Gateway of IOSt resort ts not set coec C C s o is vanably 2 masks IO. 10.10 0/30 iS FastEthernet(Y3 IO. 10. IO &'30 ts cirect'y connected, FastEthernet02 10 10.10 12/30 s directly ccnnected, FastEthernetO/t 172 1600/12 10 10 101 1010 1013. OOOOOVastEthernetC1",
+    "question": "Refer to the exhibit User traffic originating within site B is failing to reach an application hosted on IP address 192168.0. IO, which is located within site A What is determined by the routing table?",
     "options": {
       "A": "The traffic is blocked by an implicit deny in an ACL on router2",
       "B": "The default gateway for site Bis configured incorrectly",
@@ -5734,7 +5734,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Router RI is added to the network and configured with the 10.0.0.64/26 and 10.0200/24 subnets. However, traffic destined for the LAN on R2 is not accessible. Which command when executed on RI defines a static route to reach the R3 LAN? 0 iproute 10.0.0.64255.255.255.192 10.0.20.3",
+    "question": "Refer to the exhibit Router RI is added to the network and configured with the 10.0.0.64/26 and 10.0200/24 subnets. However, traffic destined for the LAN on R2 is not accessible. Which command when executed on RI defines a static route to reach the R3 LAN?",
     "options": {
       "B": "iP route 10.0.15.0255.255.255.192 10.0.20.1",
       "C": "iP route 10.0.15.0 255.255.2550 10.0.20.3",
@@ -5841,7 +5841,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Multi-select",
-    "question": "Refer to the exhibit All ibit. All routers in the network are configured. R2 must be the DR. Afier the engineer connected the devices, RI was elected as the DR. Which command sequence must be configured on R2 to be elected as the DR in the network? DR Gi0/1 'klD:192.1689.1 Gi0/0 c,i0i0 RID:192.168R.6 PDRdÖ OSPF 1 RID: 192.1682.4 Gi0'1",
+    "question": "Refer to the exhibit All ibit. All routers in the network are configured. R2 must be the DR. Afier the engineer connected the devices, RI was elected as the DR. Which command sequence must be configured on R2 to be elected as the DR in the network?",
     "options": {
       "A": "router ospfl R2(config-router)# router-id 192168_2.7",
       "B": "R2(config)# router ospfl R2(config-router)# router-id IO. 100.100.100",
@@ -5949,7 +5949,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Router RI must be configured to reach the 10.0.3.0/24 network from the 10.0.1.0/24 segment Which command must be used to configure the route? 0 A iP route 10.0.3.0 0.255.255.255 10.0.4.2",
+    "question": "Refer to the exhibit Router RI must be configured to reach the 10.0.3.0/24 network from the 10.0.1.0/24 segment Which command must be used to configure the route?",
     "options": {
       "B": "route add 10.0.3.0 mask 255.255.255.0 10.0.4.3",
       "C": "route add 10.0.3.0 0.255.255.255 10.0.4.2",
@@ -6130,7 +6130,7 @@
     "domain": "IP Services",
     "topic": "DHCP, DNS & NTP",
     "type": "Multi-select",
-    "question": "Refer to the exhibit The P2P Blocking Action option is disabled on the WLC The security team has a new requirement for each client to retain their assigned IP addressing as the clients move between locations in the campus network. Which action completes this configuration? CD A Enable the Static IP Tunneling option.",
+    "question": "Refer to the exhibit The P2P Blocking Action option is disabled on the WLC The security team has a new requirement for each client to retain their assigned IP addressing as the clients move between locations in the campus network. Which action completes this configuration?",
     "options": {
       "B": "Setthe P2P Blocking Action option to Forward-UpStream.",
       "C": "Check the DHCP Addr_ Assignment check box-",
@@ -6272,7 +6272,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit An engineer as signs IP addressing to the current VLAN with three PCs. The configuration must also account for the expansion of 3o additional VLANs using the same Class C subnet for subnetting and host count. Which command set fulfils the request while reserving address space for the expected growth? PC1 VLAN 10 net f0/1 PC2 fre PC3 192.168.0.0/24 CISCO",
+    "question": "Refer to the exhibit An engineer as signs IP addressing to the current VLAN with three PCs. The configuration must also account for the expansion of 3o additional VLANs using the same Class C subnet for subnetting and host count. Which command set fulfils the request while reserving address space for the expected growth?",
     "options": {
       "A": "Switch(config)# interface Vlan.10 Switch(config-if)# ip address 192.168.0.1 255.255.255.128",
       "B": "Switch(configy# interface Vlan 10 Switch(config-if)# ip address192.168.0.1255.255.255.252",
@@ -6381,7 +6381,7 @@
     "domain": "Network Fundamentals",
     "topic": "Network Devices & Topologies",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What is occurring on this switch? FE-s-mu.: *OV2/FE , lisions. , tan•rsJ exoeslve (DEI, *PWRC-S-mu,:",
+    "question": "Refer to the exhibit What is occurring on this switch?",
     "options": {
       "A": "The internal transmit buffers overloaded",
       "B": "An excessive number offrames greater than 1518 bytes are received",
@@ -6489,7 +6489,7 @@
     "domain": "Automation and Programmability",
     "topic": "REST APIs & Data Formats",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which type of JsoN data is shown? \"address\"r10.10.1.1 \"m准mk*：2552351255.0m",
+    "question": "Refer to the exhibit Which type of JsoN data is shown?",
     "options": {
       "A": "object",
       "B": "Boolean",
@@ -6598,7 +6598,7 @@
     "domain": "IP Services",
     "topic": "DHCP, DNS & NTP",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Before the server is moved to production, the network engineer must verify the network stack configuratiom Which set of parameters does the engineer check to ensure basic network connectivity? thern•t ns sute•xx cof Enabled. Enabled ccs cxs.nt OOID. VINS Tunn•• Adapter State puoa coa . Enabled. Enabled t.dÄin. rn,'tooo • ten: : : 255.255.255.254 as. 2021 • 92. •e. 1.2 192.168.1.2S4 : xn. 168.1.2 • 192.1\".1.2 t.ÄSn. 00-00-00-00- co",
+    "question": "Refer to the exhibit Before the server is moved to production, the network engineer must verify the network stack configuratiom Which set of parameters does the engineer check to ensure basic network connectivity?",
     "options": {
       "A": "physical address, DHCP server address, and default gateway address",
       "B": "IP address, DHCP server address, and DNS server address",
@@ -6635,7 +6635,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A packet is being sent across router R1 to host 172.16.3.14. To which destination does the router send the packet? Ri#shovip route beg ln gatevay 209.165.20o.246tonetwork s*0.0.0.0/0_(320)via209.165.200.246,Seria10700 llcdrectlyconnected,Serialo/1/o Fubneta Tasks 172.16.3.0/2411/0)via200/365200.250,serla10/0/0 172.16.3.0/28（110/8443711a207.165,200.254,00:00:28,#er1a10/0/1 207.165.200.244/301s directly conn acted,seriai0/1/0 207.165.200.245/32ls directly connected,5erla10/1/0 207.165.200.248/301s directly conn acted,5erlal0/0/0 207.165.200.249/32 1sdirectly connected,serla10/0/0 207.165.200.252/39tisdirectlyconnected.Seria10/0 207.165.2002537921s diractlyconnacted,serlolo/o/i",
+    "question": "Refer to the exhibit A packet is being sent across router R1 to host 172.16.3.14. To which destination does the router send the packet?",
     "options": {
       "A": "207 165 200 246 via Serial0/1/0",
       "B": "207.165.200.254 via Serial0/0/0",
@@ -6707,7 +6707,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which action is expected from SWI when the untagged frame is received on the GigabitEthemetO/1 interface? SWIishow run intqgig 0/1 interface GigabitEthernetO/I an 1-10 switchport trunk encapsulation dotlq switchport trunk native vian 5 switchport node trunk speed 1000 duplex full",
+    "question": "Refer to the exhibit Which action is expected from SWI when the untagged frame is received on the GigabitEthemetO/1 interface?",
     "options": {
       "C": "C The frame is processed in VLAN 1",
       "B": "The trame is processed in VLAN 11",
@@ -7643,7 +7643,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Routers R1 and R2 are configured with RiP as the dynamic routing protocol. A network engineer must configure R1 with a floating static route to serve as a backup route to network 192.168.23. Which command must the engineer configure on R1? eciedumpispoto.Wet R1 60: GI0/1 Gi0r2 12.0/24 Net 192.168.13.0 168 192. Gi0/1 GI0/1 R2 Gi0/2 Gi0/2 R3 19216823.0/2",
+    "question": "Refer to the exhibit. Routers R1 and R2 are configured with RiP as the dynamic routing protocol. A network engineer must configure R1 with a floating static route to serve as a backup route to network 192.168.23. Which command must the engineer configure on R1?",
     "options": {
       "A": "ip route 192.168.23.0 255.255.255.0 192.168.13.3 ip route 192.168.23.0 255.255.255.0 192.168.13.3 121",
       "C": "ip route 192.168.23.0 255.255.255.255 192.168.13.3 121",
@@ -7786,7 +7786,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. The routers RI-LAB and R2-LAB are configured with link-local addresses. What command must be applied to interface GiO/O on RI-LAB for an automated address setfassignment on the IPV6 network? IPv6 Addre+sing 2001 GiO/1 coe GIO/ PNS-LAB",
+    "question": "Refer to the exhibit. The routers RI-LAB and R2-LAB are configured with link-local addresses. What command must be applied to interface GiO/O on RI-LAB for an automated address setfassignment on the IPV6 network?",
     "options": {
       "A": "Ip.Æ address",
       "B": "Ips address 2001 /64",
@@ -7822,7 +7822,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. An engineer must configure router R2 so it is elected as the DR on the WAN subnet.Which command sequence must be configured? 10.0.0.32/27 33IntG0/0 ccieun eciedump R1 R2 Int GOVO 34 RouterR1Configuraticn: Interface GicabtEthernetO 09 SW2 cciesuam CC routerospf100 network10.a.000.0.0.31area0 network10.0.100.0.0.255aea0 ccledum Workstations Workstations 10.0.1.0/24 10.02.0/24 interface gigabitethernet 0/0 ip addres s 10.0.0.34 255.255.255.248 ip ospf priority 0",
+    "question": "Refer to the exhibit. An engineer must configure router R2 so it is elected as the DR on the WAN subnet.Which command sequence must be configured?",
     "options": {
       "B": "interface gigabitethemet 0/0 ip address 10.0.1.1 255.255.255.0 ip ospf priority 255 O c. interface gigabitethernet o10 ip addres s 10.0.0.34 255.255.255.224 ip ospf priority 100",
       "D": "interface gigabitethernet 0/0 ip addres s 10.0.1.1 255.255.255.224 ip ospf priority 98"
@@ -8222,7 +8222,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. Which configuration is needed to configure a WLAN with WPA2 only and with a password that is 63 characters long? WLANS CONTROLLER WIRELESS SECURTY MANAGEMENT COMMANDS HELR FEEDBACX WLAN Edit'my_WLAN ww.s www.s 60 www.s General Security QoS Policy-Mapping Advanced Layer 2 Layer3 AAA Servers Protected Management Frame PME Dissbled WANW.8 www.s WPA Poicy WPA Encryption DAES TKIP WPA2Policy WPA2EncrYption MAES TKIP CCMP256 GCMP128 GCMP256 Os en poh icy Auh ucallon KeyManagement9 www.S 802.1X Enable CCKM Enable PSK Enable FT B021X Enable 09 FTPSK Enabile SUTTEB-1XC Enable Enable www.sio",
+    "question": "Refer to the exhibit. Which configuration is needed to configure a WLAN with WPA2 only and with a password that is 63 characters long?",
     "options": {
       "A": "Enable PSK and FT PSK and then disable Wpa policy. 8. Disable WPA Encryption andthen enable ftp sk. Disable Wpa policy,and Wpa encryption and then enable PSK using ASCll",
       "D": "Enable PSK using Hex format and then disable WPA Policy. Select the best choice. %06"
@@ -8328,7 +8328,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A network engineer is in the process of establishing IP connectivity between two sites, Routers R1 and R2 are partially configured with IP addressing, Both routers have the ability to access devices on their respective LANs. Which command set configures the IP connectivity between devices located on both LANs in each site? O A R1 ip route 192.168.1.1 255.255 255.0 Gigabit eth emeto/1 R2 ip route 10.1.1.1 255.255.255.0 Gigabit eth erneto/t",
+    "question": "Refer to the exhibit A network engineer is in the process of establishing IP connectivity between two sites, Routers R1 and R2 are partially configured with IP addressing, Both routers have the ability to access devices on their respective LANs. Which command set configures the IP connectivity between devices located on both LANs in each site?",
     "options": {
       "B": "R1 ip route 0.0.0.0 0.0.0.0 209.168.200.225 R2 ip route 0.0.0.0 0.0.0.0 209.165.200.226",
       "C": "R1 ip route 0.0.0.0 0.0.0.0 209.165.200.226 R2 ip route 0.0.0.0 0.0.0.0 209.165.200.225",
@@ -8433,7 +8433,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit An engineer is asked to configure router R1 so that it forms an OosPF single area neighbor relationship with R2. Which command sequence must be implemented to configure the router? S0/0/0 10.1.1.1/30 R1 S0/0/0 R2 10.1.1.2/30 192.168.1.0/24 192.168.2.0/24 router ospf 10 network 10.0.0.0 0.0.0.3 area 0 network 10.0.2.00.0.0.255 area 0",
+    "question": "Refer to the exhibit An engineer is asked to configure router R1 so that it forms an OosPF single area neighbor relationship with R2. Which command sequence must be implemented to configure the router?",
     "options": {
       "B": "router ospf 100 network 10.0.0.0 0.0.0.3 area 0 network 10.0.2.0255.255.255.0 area 0",
       "C": "router ospf 10 network 10.0.0.00.0.0.3 area 0 network 10.0.1.0 0.0.0.255 area 0",
@@ -8505,7 +8505,7 @@
     "domain": "Network Access",
     "topic": "Wireless Architectures & WLC",
     "type": "Exhibit",
-    "question": "Refer to the exhibit An engineer was asked to update a wireless LAN controller configuration on a newly deployed ssiD \"ofice.' However, the configuration was not well documented or commented. What can the engineer determine about this configuration? There is an extended delay that helps in minimizing the time it takes for client devices to stay connected after roaming activity for Apple and Android devices. There is an advanced secure algorithm put into the service to add an extra level of quality assurance for wireless delivery networks.",
+    "question": "Refer to the exhibit An engineer was asked to update a wireless LAN controller configuration on a newly deployed ssiD \"ofice.' However, the configuration was not well documented or commented. What can the engineer determine about this configuration?",
     "options": {
       "C": "wireless clients and the access points for all wireless devices",
       "D": "There is a seamless transition mechanism us ed to expedite roaming for compatible devices by authenticating them before potential roaming occurs"
@@ -8649,7 +8649,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which change to the configuration on Switch allows the two switches to establish an Gt her channel? Switchlishov ether ch annei sumary oed Flags : D dovn P — in putt—channel I u d R — Laye*S' — in use — stand—alone g. — suspended S - Layer2 - (LACP only) f — failed to allocate aggregator — unsuitable for bundling — waiting to be aggregated — default port of channel—groups use: 1 of aggregat Group Port— Poi (SD) Svitchl#shov run Building configuration... Interface port—channel I Protocol LACP 1 FaO/2 (1) FaO/1 (1) Svi tch2#shov run Building config ur at$on... interface Port-channeli inter•åiée FastEthernetO/ éhannel—group I mode pa Sive interface FastEthernetO/2 channel—group passive ace FastEthernetO/,V channel—group I node Åassive interface FastEthernetO/2 channel—group node passive",
+    "question": "Refer to the exhibit Which change to the configuration on Switch allows the two switches to establish an Gt her channel?",
     "options": {
       "C": "Change the I-ACP mode to desirable",
       "B": "Change the LACP mode to active",
@@ -8791,7 +8791,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. A quest WLAN must be created that prompts the client for a username and password on the local web page of the WLC. Which two actions must be performed on the Layer 2 tab before enabling the Authentication option on the Layer 3 tab? (Choose two.) WLANS General Security Qos Policy-Mappigg Advanced WLANS Layer3 AAA SORaIS 09 ccied Layer2Security WPA+WPA2 Security Type Enterprise MAC Filter in a& cie dum rpo te WPA Policy WPA Encryption CCMP128(AES) TKIP WPA2Policy OSEN PoICy Plet B02.1X-SHA1 Enable CCKM Enable WPAGTK-random zd state Disable Set the Security Type option to Personal 8. Set the Layer 2 Security option to None Uncheck the MAC Filtering option check box",
+    "question": "Refer to the exhibit. A quest WLAN must be created that prompts the client for a username and password on the local web page of the WLC. Which two actions must be performed on the Layer 2 tab before enabling the Authentication option on the Layer 3 tab? (Choose two.)",
     "options": {
       "A": "Set the Security Type option to Personal",
       "B": "Set the Layer 2 Security option to None",
@@ -8898,7 +8898,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What is the metric of the route to the 192.168.10.33 host? Ip rwt.• Coe•: C - coanet•d, S — •e•uc. R - — o - ospr. IA i. sa - ospr - ESSA — — OSF' 2 cos - IS-IS, su - rs-rs - rs-ts - rs-rs i.v.i-a - IS-IS Inter area, • - eandld•e• O - per—user •eaesc route - p•rsouc route ot retore 192.168.30.iO to 0.0.0.0 .0/2\" a •uba•t.J .30.0 coan.ct.d, s.r1.ao,'PédO \"2.168.10.0/24 2 2 O Via 192.1€•.30.10, s.rx.i0/0.i O 192.1\".10.0/21 s.n.iO,'O.i \"2. i\". 20.0/30 i o IA i\". 1\".20.0 1110/1281 xn. 1€..30.10. ces c 192. i\". 50.0/32 i '2.1€8. SO. i directly s. 10.1 OA 192",
+    "question": "Refer to the exhibit What is the metric of the route to the 192.168.10.33 host?",
     "options": {
       "B": "84 O c. 193",
       "D": "110"
@@ -9360,7 +9360,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Traffic sourced from the loopbacko interface is trying to connect via ssh to the host at 10.0.1.15. What is the next hop to the destination address? R# show route Codes: connected, -static, IGRP, RIP, -mobile,B-BGP EIGRD, EX EIGRD external, OSPF, OSPF inter area OSPF NSSA external type N2 OSPF NSSA external type2 E1 OSPF external type 1,E2 OSPF external type2,E-EGP IS-IS, Is-Islevel-1, Is-Is1evel-2,-candidate default per-user statio route, ODR Gateway of last resort is not set Exam answers 192.168.3.5 is dire at lya on neat ed, Loop ha a ko 1o.o.o.o/8 is variably sub netted, subnets, 2masks 10.0.1.3/32 [110/100]via192.168.0.40, 00:39:08, Serialo 10.0.1.0/24 is directly conn eat ed, Serialo 10.0.1.190/32 [110/5] via 192.168.0.35, 00:39:08,Seria10 .0/24 [110/10] via 192. 168 .0.4, 0o:39:08,GigabitEtherneto/o 10.0.1.0/28 [90/10] via 192.168.0.7, 00:39:08, Gigabit Ethernet 0/0",
+    "question": "Refer to the exhibit. Traffic sourced from the loopbacko interface is trying to connect via ssh to the host at 10.0.1.15. What is the next hop to the destination address?",
     "options": {
       "A": "192.168.0.40",
       "B": "192.168.0.7",
@@ -9537,7 +9537,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Router R1is running three different routing protocols. Which route characteristic is used by the router to forward the packet that it receives for destination IP 172.16.32.1? Rl show ip route via 20.bp 172.16.32.0//8duml0/292094) viaedumr.io 172.16.32.0924(120/215via20.c1.3 longest prefix",
+    "question": "Refer to the exhibit Router R1is running three different routing protocols. Which route characteristic is used by the router to forward the packet that it receives for destination IP 172.16.32.1?",
     "options": {
       "B": "metric",
       "C": "cost",
@@ -9714,7 +9714,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit sW_1 and SW_12 represent two companies that are merging. They use separate network vendors. The VLANs on both sides have been migrated to share IP subnets. Which command sequence must be issued on both sides to join the two companies andpass all VLANs between the companies? Van5,6 Ethemeto/o Van5,6 Ether tie nao Floor4 Fioor5 Name: Eto-0 n.nety Switchport: Enabled Administrative mode:static access Operational Mode: statie acocss Administrative Trunking Ero psu lat on: isl Operational Trunking En cap idl aci on:sative Negotiation of Trunking:off AessModeVN(VLANB007) nk in eet so dev lan:1(default) AdminidiveNatise Vl an tagging:enabled YoiceLXN:none CISC Tking VLANs Enabked:56 Prening VLANs Eeabled: 2-1001 Capture Mode Disabled Capture VLANs Allowed: ALL",
+    "question": "Refer to the exhibit sW_1 and SW_12 represent two companies that are merging. They use separate network vendors. The VLANs on both sides have been migrated to share IP subnets. Which command sequence must be issued on both sides to join the two companies andpass all VLANs between the companies?",
     "options": {
       "A": "switchport mode dynamic desirable switchport trunk allowed vian all switchport trunk native vian 7",
       "B": "switchport rhode trunk switchport trunk encapsulation dot1g",
@@ -9819,7 +9819,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. With which metric does router R1 learn the route to host 172.16.0.202? Rii show ip route i begin gateway $+0.0.0.0/0 [1/0] via 209.165.200.246,Soria10/1/0 direct iy connected,Serialo//o 172.16.0.0/16lsvariably.sub netted,3subnets,.3.masks 172.16.0.0/24_[1/0]via.207.165.200.250,Serla10/0/0 172.16.0.128/25(110/32445)vla207.165.200.25400:00:23,Ser1a10/0/1 172.16.0.192/29[90/3184439]vla207.165.200.254,00:00:25,Seria10/0/1 207.165.200.0/24.1s variab1y sub netted,4subnets,2.masks 207.165.200.248/30ls directly connected, Serial0/0/0 207.165.200.249/32 ls directly connected, Serial0/0/0 207.165.200.252/30 18 directly connected, Serial0/0/1 207.165.200.253/32 is directly connected, Seria10/0/1",
+    "question": "Refer to the exhibit. With which metric does router R1 learn the route to host 172.16.0.202?",
     "options": {
       "B": "110",
       "C": "32445",
@@ -10001,7 +10001,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A packet sourced from 10. IO. 10.1 is destined for 17216.3254. What is the subnet mask of the destination route? Gat.evay ot 1'2.16.2.2 to net•ork C • IO. 10.0/24 iO .10. i O .3/32 Gigabi s s• i 72. variably 3 2 33/32 Gigu•txt herne to/O/i 1 '2.16.2.0/23 directly Gigabit ee hern•tO/O/i 72.16.2.1/32 0.0.0.0/0 [1/0) 172.16.2.2 O O.O.O.O",
+    "question": "Refer to the exhibit A packet sourced from 10. IO. 10.1 is destined for 17216.3254. What is the subnet mask of the destination route?",
     "options": {
       "B": "255.255.255.255",
       "C": "c. 255.255.255.0",
@@ -10107,7 +10107,7 @@
     "domain": "Network Access",
     "topic": "Wireless Architectures & WLC",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A Cisco WLC administrator is creating a new wireless network with enhanced SSID security. The new network must operate at 2.4 Ghzwith 54 Mbps of throughput Which set oftasks must the administrator perform to complete the configuration? CISCO WIRELESS 'TEST_PROFILE' cener•l —cea_j •eeunty (30 e. en•bed Cesc.",
+    "question": "Refer to the exhibit A Cisco WLC administrator is creating a new wireless network with enhanced SSID security. The new network must operate at 2.4 Ghzwith 54 Mbps of throughput Which set oftasks must the administrator perform to complete the configuration?",
     "options": {
       "A": "Check the Broadcast SSID check box and setthe Radio Policy to 802.1 lg only.",
       "B": "Check the Broadcast SSID check box and setthe Radio Policy to 802. Ila only.",
@@ -10251,7 +10251,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. An engineer must configure GigabitEthernet1/1 to accommodate voice and data traffic. Which configuration accomplishes this? SW10 Gi1/1 VLAN300-Data VLAN400-Voice",
+    "question": "Refer to the exhibit. An engineer must configure GigabitEthernet1/1 to accommodate voice and data traffic. Which configuration accomplishes this?",
     "options": {
       "A": "interface gigabitethernet1/1 switchport mode access switchport access vlan 300 switchport voice vlan 400",
       "B": "interface gigabitethernet1/1 switchport mode trunk switchport trunk vlan 300 switchport voice vlan 400",
@@ -10287,7 +10287,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. If osPF Is running on this network, how does Router2 handle traffic from Site B to 10.10.13.128/25 at Site A? Router Router2 SiteB SiteA Router2#show ip route Gateway of last resort is not set 10.0.0.0/8isvariablysubnetted,4subnets,2masks 10.10.10.8/30isdirectlyconnected,FastEthernet0/2 10.10.10.12/30isdirectlyconnected,FastEthermet0/1 10.10.13.0/25[110/11]via10.10.10.9,00:00:03.FastEthernet0/2 [110/11]via10.10.10.13,00:00:03,FastEthemet0/1 10.10.10.4/30isdirectlyconnected,FastEthemet0/2 It load-balances traffic out of Fa0/1 and Fa0/2. It is unreachable and discards the trafic.",
+    "question": "Refer to the exhibit. If osPF Is running on this network, how does Router2 handle traffic from Site B to 10.10.13.128/25 at Site A?",
     "options": {
       "C": "It sends packets out of interface Fao/2.",
       "D": "It sends packets out of interface Fao/1."
@@ -10937,7 +10937,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. A static route must be configured on R14 to forward trafic for the 172 21 34 o/25 network that resides on R86 Which command must be used to fulfll the request? et 10.73.65.64/30 ccledumg ccied Loopbacko: .65 .66 Loopbacko: 10.10.1.14/32 R14 Fa0/0 Fa0/0 R86 10.10.1.86/32 ip route 172.21.34.0 255.255.255.192 10.73.65.65",
+    "question": "Refer to the exhibit. A static route must be configured on R14 to forward trafic for the 172 21 34 o/25 network that resides on R86 Which command must be used to fulfll the request?",
     "options": {
       "B": "ip route 172.21.34.0 255.255.255.0 10.73.65.65",
       "C": "ip route 172.21.34.0 255.255.128.0 10.73.65.64",
@@ -11218,7 +11218,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit The loopback IP of R3 has been learned via the two interfaces on R1. R1 is configured with a reference bandwidth of 10 Gbps. Based on the metric calculations, which next hop IP would be used for outgoing routing? Area 0 10.10.2.0/24 Loo 64.100.0.0/30 Lo1 Internet R2 G0/0/0 G0/0/1 .9 10.1.1.4/30 10.1.1.8/30 G0/0/0 G0/0/1 .10 Loo .14 .13 Loo R1 R3 G0/0/1 G0/0/0 10.10.1.0/24 10.1.1.12/30 10.10.3.0/24 10.12.0.6",
+    "question": "Refer to the exhibit The loopback IP of R3 has been learned via the two interfaces on R1. R1 is configured with a reference bandwidth of 10 Gbps. Based on the metric calculations, which next hop IP would be used for outgoing routing?",
     "options": {
       "B": "10.12.0.1",
       "C": "10.12.0.5",
@@ -11253,7 +11253,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A network engineer must update the WPA2 configuration of a WLAN to support non-8o2.11ac clients. What is the next step in the configuration process? General Security QoS Policy-Mapping Advanced Layer 2 Layer 3 AAA Servers Layer2Security5 WPA+WPA2 MAC Filtering? Fast transition Fast Transition Protected management frame PMF Disabled WPA+WPA2Parameters WPA Policy WPA2 Policy-AES Authentication key management 802.1X Enable CCKM Enable PSK Enable FT802.1X Enable Enable CCMP256 8. Disable GCMP256",
+    "question": "Refer to the exhibit A network engineer must update the WPA2 configuration of a WLAN to support non-8o2.11ac clients. What is the next step in the configuration process?",
     "options": {
       "C": "Enable GCMP128",
       "D": "Disable AES."
@@ -11324,7 +11324,7 @@
     "domain": "Network Access",
     "topic": "Spanning Tree (Rapid PVST+)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which switch becomes the root bridge? Gil/0/1 Gil/0/1 SW1 SW2 Gil/0/2 Gil/0/3 Gil/0/2 Gil/0/1 Gil/0/3 Gil/0/1 Gi1/0/2 Gil/0/2 SW4 SW3",
+    "question": "Refer to the exhibit Which switch becomes the root bridge?",
     "options": {
       "A": "sW4 Bridge Prioity-32768 mac-address 07:XX:XX:XXXX:XX",
       "B": "sw3 Bridge Priority: 53248 mac-address 02:aa: xX:XX:XX:xX:xX",
@@ -11396,7 +11396,7 @@
     "domain": "IP Services",
     "topic": "DHCP, DNS & NTP",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What does the host do when using the IPv4 Preferred function? Connection-spectkic Dns Suftix Desc ripe ion Intel(R)Ethernet Connection(2)1218-V0 DHCP Enabled. Auto configuration Enabled Yes Link-local IPv6 Address fe80::8809:9772:c583:6b18s15(Preterred) IPv4 Address. 192.168.69.132(Preferred) Subnet Mask 255.255.255.0 Lease Cbtained Thurnday,January21262111:10:46pH Leap axpires Wednesday.February 3,202111:27:29.A6 DHCP Server. 192.168.69.1 DHCPV6IAID 231755929 DHCPv6 CIient DUID 00-01-00-01-26-D7-BB-3F-D0-50-99-47-A9-7F Dns Servers 192.168.69.1 NetBros over tcp ip Rnabled",
+    "question": "Refer to the exhibit What does the host do when using the IPv4 Preferred function?",
     "options": {
       "A": "It continues to use a statically assigned IPv4 address.",
       "B": "It prefers a pool of addresses when renewing the IPv4 host IP address",
@@ -11612,7 +11612,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. Which two configurations must the engineer apply on this network so that R1 becomes the DR? (Choose two.) 192.168.100.0/24 FO/0 cciedamy R1 R2 et OSPF Area 0 R3 Rlishow ip ospf uleighbor Neighbor ID Pri Astate Address Interface 192.168100.2 00:00:32 197a768.100.2FastEthert0/0 192968.100.3 FUOFDR 00:00:31 ccle92.168.100.3Pastethaoinet0/0",
+    "question": "Refer to the exhibit. Which two configurations must the engineer apply on this network so that R1 becomes the DR? (Choose two.)",
     "options": {
       "A": "R1(config)#router ospf 1 R1(config-router)#router-id 192.168.100.1",
       "B": "R1(config)#interface fastethernet 0/0 R1(configif)#ip ospf priority 200",
@@ -11943,7 +11943,7 @@
     "domain": "Security Fundamentals",
     "topic": "Layer 2 Security",
     "type": "Exhibit",
-    "question": "Refer to the exhibit If the default gateway is the first usable IP address in the subnet, what is the default gateway? Dai Mang (Subnet): 1e.8.128.e Client PC (May,tinh) IP: 1e.8.128.2 Giri d 1ieu ra ngoaiui du: 8.8.8.8) Dia chi Mang Default Gateway,(Router) (Khing gan cho thiet bi) 10.8.128.0 IP:10.8.128.1 Dinh tuyin qa mang ngoai Internet Mang:18.8.128.e Web Server. -IPdautiendung duoc:18.8.128.1 IP: 8.8.8.8",
+    "question": "Refer to the exhibit If the default gateway is the first usable IP address in the subnet, what is the default gateway?",
     "options": {
       "A": "10.8.138.1",
       "B": "10.8.132.1",
@@ -11979,7 +11979,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Multi-select",
-    "question": "Refer to the exhibit The network engineer is configuring router R2 as a replacement router on the network. After the initial configuration is applied, it is determined ot R2 failed to show RI as a neighbor. Which configuration must be applied to R2to complete the OSPF configuration and enable it to establish the neighbor relationship with RI? RI'shov Ip ospe interface gO/O/O Gigabit eth•rnetO'/O/O is up. up Internet address 192.168.1.2/24, Area O proéess i. Router 100192.168. i. 2, Netvorro*ype Transnit Delay State POINT-TOX?OINT, intervals configured, Helio 15, Dead 20, Walt 20, Re trans a it S due in Index 1/1, flood queue length O Next oxo (0) Last flood scan length is i, is flood scan e•esec, helio for gmeighbor (g) coe R2ishov Ip ospe interface gO/O/O Gigabit.Ee herne to/O/O is up, line protocol Internet address is 192.168. Area O Process ID 1. •outer IDIO.i.1.i, 'Gevork Type Cost: Transnit Delay Is 1 see, state POINT-TO-POINT, intervals configyeSd, Helio 10, Dead,40fuait 40, Retran.ytSIS Helio due in 00:00: ii Index 1/1, flood queue length O Last flood scan length is i, 1 Last flood scan O nsec, O Suppress for O neighbor",
+    "question": "Refer to the exhibit The network engineer is configuring router R2 as a replacement router on the network. After the initial configuration is applied, it is determined ot R2 failed to show RI as a neighbor. Which configuration must be applied to R2to complete the OSPF configuration and enable it to establish the neighbor relationship with RI?",
     "options": {
       "C": "R2(config fin tert ace gO/0/O R2(config-ifFip ospf dead-interval 45",
       "B": "ospfl 192.168.1 ,0255.255.255.0 area 2",
@@ -12052,7 +12052,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit: An administrator must connect SW_1 and the printer to the network. SW_2 requires DTP to be used for the connection to SW_1. The printer is configured as an access port with VLAN 5. Which set of commands completes the connectivity? Ehemet02 et Y02 ceiedump 09 SwihportEaalked Ad is lai strats em oded yam kes ute Opera tonal Mede:teuak AdelaistritieTrassgEacapkulatiaraeputiate OperatinnTruakingEsaptalateadelg let Ner tel af tr ling on et aModeVL1(detals TrkigNathModeLA Opera tl on al prhsteslant nie TruakineVLASsEaabled:S PruaiagVLANsEaabled:2-1001 Capture ModeDinsbked",
+    "question": "Refer to the exhibit: An administrator must connect SW_1 and the printer to the network. SW_2 requires DTP to be used for the connection to SW_1. The printer is configured as an access port with VLAN 5. Which set of commands completes the connectivity?",
     "options": {
       "A": "switchport mode trunk switchport trunk pruning vian add 5",
       "B": "switchport made dynamic auto switchport trunk encapsulation negotiate",
@@ -12123,7 +12123,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Multi-select",
-    "question": "Refer to the exhibit According to the output, which parameter set is validated using the routing table of R7? 17222.0.0/24 is sub netted, I subnets D [90/2841601 via FastEtetO/(J 01000.0/8 is variably subnegedé±6 subnets. S masks",
+    "question": "Refer to the exhibit According to the output, which parameter set is validated using the routing table of R7?",
     "options": {
       "E": "X 10.10.10.10/32 [170/35840) 10.3.5.1. FastEthemetO/1 D 10.9.1.0/30 [90/33280] via 10.3.5.1, FastEthemetO/1 B 1 1990/24 [20/01 D 10.14.3.0!30 [90/307201 via 10.3.5.1, FastEthernetO/1 C 10.9.4.0/30 is dilecily connected. FastEtheruetB() B 10.190100.0/24 [20/0] 10.6.25:2, m0hb.10/30 [90/307201 045558, FastEt DEX 10 AO.1030/32 [170/1612801 via . FastEthemetO/1 B 10.90.0.0/16 (200/01 via O.O.O.O, NullO D EX 10.90.1.0/24 [170/158720] 10.3.5.1, Fast et be me to/1 D EX 10902024 (170/1587201 via 10.3±1, 04$:57, FastEthemetO/1 D 10.9030/29 too:i612S01 via 103.5.1, FastEthernetO/1 DE .90.3.Ot24 [170/158720 v. JO.3.s.1, 0.90.4.Of24 (170/15 10.3.5.1, c DEX 10.908024 [170/15 7201 via 10.3.5.1, 0.0.0.0/0[20/01 via 10.6.25.2. 0222:38",
       "C": "A R7is missing a gateway of last resort R7 is receiving routes that were redistributed in EIGRP. R? Will for-ward traffic destined to 10.90,8.0/24.",
@@ -12268,7 +12268,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which action must be taken to ensure that router A is elected as the DR for OSPF area O? coe OSPF AREA O Router A edUOG0/0 1 IP Addr 192.168.1.0/24 .2 GO/O/O Router B .2 Network 192.168.3?/24 60/0/1 .1 Router C",
+    "question": "Refer to the exhibit Which action must be taken to ensure that router A is elected as the DR for OSPF area O?",
     "options": {
       "A": "Configure the OSPF priority on router A with the lowest value between the three routers.",
       "B": "Configure router Band routerC as OSPF neighbors of router A.",
@@ -12376,7 +12376,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Which routes are configured with their default administrative distances? 10.0.0.0/8 is variably sub netted,15 subnets.2masks 10.0.12.0241110/2)via 10.0.14.1eb0:17:46,Gigabit ether 10014.0/24Isdirectly.con ppe ted,Gigabit ethernet ok pol 10.0.23.0/24t11@cle0r1a10.0.3403,00:17c0ie01gabicsthernet0/0 10.0.34.0/24isdirectlyconnected,GigabitEthernet0/0 10.0.34.4/32is directly connected,GigabitEthernet0/0 10.0.45.0/24 is directly.connected, 10.0.45.4/32 is directly connected, GigabitEtherneto/l HUHOROO 10.1.0.1732 [110/21via10.0.14.1 Q0:17:46,GigabitEthernet0/2 10/2.0.0@190/11via10.0455 @.00:t3.Gigabitethewstop) 8296021/32（110/2）vi8 06.141,00:17:46cigab.pbcbetnet0/2 [110/Ggi@ia 10.0.14.1,00:17:4cc@1igabitEthernet0/2 10.255.3.3/32(110/2)via 10.0.34.3,00:17:46,GigabitEthernet0/0 10.255.4.4/32isdirectlyconnected,Loophacko 10.255.5.5/32,[90/1]via10.0.45.5,00:00:13,GigabitEthernet0/1",
+    "question": "Refer to the exhibit Which routes are configured with their default administrative distances?",
     "options": {
       "A": "RIP",
       "B": "Local OSPF",
@@ -12663,7 +12663,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Refer to the exhibit *fer the configuration is applied, the two routers fail to establish an OSPF neighbor relationship. what is the reason for the problem? Rcnnerl coed, Gill' Gigabi tEthernet1/I •••Connection to Router2••• Router IO. 10.1 2SS.2SS.2SS.2S2 ospf hello—intervav S (con to router ospr 1000 IO. 10. IO. O O. O. O. 3 area O Gigabi tEthernet1/1 •••connection to Routerl .ddress 10.10.10.2 255.25 .2S5.2S2 Rout« ospr 1001 .2.2.2 iO. O O. O. 3 area O &fau.it Rmner2(confWrouterpno passive-interface Gigabit ethernet i/I",
+    "question": "Refer to the exhibit Refer to the exhibit *fer the configuration is applied, the two routers fail to establish an OSPF neighbor relationship. what is the reason for the problem?",
     "options": {
       "A": "The OSPF router IDs are mismatched.",
       "B": "Router2is using the default hello timer.",
@@ -12919,7 +12919,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. A static route must be configured on R86 to forward trafic for the \"172.16.34.0/29\" network, which resides on R14. Which command must be used to fulill the request? 10.73.65.64/30 sdumpispotoMet cjedump Coopbacko: .65 .66 Loopbacko: 10.10.1.14/32 R14 Fa0/0 Fa0/0 R86 10.10.1.86/32",
+    "question": "Refer to the exhibit. A static route must be configured on R86 to forward trafic for the \"172.16.34.0/29\" network, which resides on R14. Which command must be used to fulill the request?",
     "options": {
       "A": "ip route 10.73.65.65 255.255.255.248 172.16.34.0",
       "B": "ip route 172.16.34.0 255.255.255.248 10.73.65.65",
@@ -12955,7 +12955,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What is the subnet mask for route 172.16.4.0? Ri show ip route IPegin Gateway Gateway ot last resort ls 0.0.0.0 to network o16.0.0 s.0.0.o.o/as directly connected,.Serlfo/o/1 172.16.2.2/321sdirect1y connected,Gigabit the rne to/o 172.16.4.0/21 is directly connected,Serlal0/0/1 172.16.8.2/26is direct iy connected,Serial0/0/1",
+    "question": "Refer to the exhibit What is the subnet mask for route 172.16.4.0?",
     "options": {
       "A": "2 55.255.240.0",
       "B": "255.255.248.0",
@@ -12992,7 +12992,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Multi-select",
-    "question": "Refer to the exhibit What must be configured to enable WPA2 with AES encryption and fast roaming with a pre shared key lenath of 64 characters? BONITOR WLANs Gon tr cx ur WIRELESS secuRrry MANAGEMENT CONNA'OS WLANS> Edit •my_WLAN' SecurRv Laver 2 • L J AAA Sev«s management • 002. tx FT '02.iX ASCE",
+    "question": "Refer to the exhibit What must be configured to enable WPA2 with AES encryption and fast roaming with a pre shared key lenath of 64 characters?",
     "options": {
       "A": "Enable CCMP256 encryption, Psk format HEX, and enable fast transition with Ftp sk management.",
       "B": "Enable AES encryption, Psk format ASCII, and enable fast transition with FT 802. lx key management"
@@ -13097,7 +13097,7 @@
     "domain": "Network Access",
     "topic": "CDP & LLDP Discovery",
     "type": "Exhibit",
-    "question": "Refer to the exhibit How must router A be configured so that it only sends Cisco Discovery Protocol information to router C? RouterA Router B G0/0/0 G0/0/0 G0/0/1 G0/0/0 RouterC #config t Router A(config)# cdp run Router A(config)# interface gio/0/1 Router A(config-if)#cdp enable",
+    "question": "Refer to the exhibit How must router A be configured so that it only sends Cisco Discovery Protocol information to router C?",
     "options": {
       "B": "#configt Router A(config)# no cdp run Router A(config)# interface gio/o/1 Router A(config-if)# cdp enable O c. #configt Router A(config)# cdp run Router A(config) # interface gio/o/o Router A(config-if)# no cdp enable",
       "D": "#configt Router A(config)# cdp run Router A(config)# interface gio/o/0 Router A(config-if)# cdp enable"
@@ -13202,7 +13202,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. The router has been configured with a supernet to accommodate the requirement for 38o users on a subnet The requirement already considers 3o% future growth. Which configuration verifies the IP subnet on router R4? R4 10.7.54.0/x Exam answers OAS Subnet 10.7.54.0 Subnet mask: 255.255 254.0 Broadcast address: 10.7.54.255 Usable IP address range: 10.7.54.1 10.7.55.254",
+    "question": "Refer to the exhibit. The router has been configured with a supernet to accommodate the requirement for 38o users on a subnet The requirement already considers 3o% future growth. Which configuration verifies the IP subnet on router R4?",
     "options": {
       "B": "S Subnet 10.7.54.0 Subnet mask: 255.255.254.0 Broadcast address: 10.7.55.255 Usable IP address range: 10.7.54.1 10.7.55.254 O c. subnet 10.7.54.0 Subnet mask: 255.255.128.0 Broadcast address: 10.7.55.255 Usable IP address range: 10.7.54.1 10.7.55.254",
       "D": "Subnet 10.7.54.0 Subnet mask: 255.255.255.0 Broadcast address:10.7.54.255 Us able IP address ran ge: 10.7.54.1 10.7.55.254"
@@ -13236,7 +13236,7 @@
     "domain": "IP Connectivity",
     "topic": "FHRP (HSRP / VRRP / GLBP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit All traffic enters the CPE router from interface Serialo/3 with an IP address of 192.168.50.1.Web traffic from the WAN is destined for a LAN network where servers are load-balanced. An IP packet with a destination address of the HTTP virtual IP of 192.168.1.250 must be forwarded.Which routing table entry does the router use? CpE# show ip route 192.168.1.0/24isvariablysubnetted,3subnets,3masks 192.168.1.0/24[20/1] via192.168.12.2,00:00:06 192.168.1.192/26[110/11] via 192.168.14.4,00:02:23,Ethernet0/2 192.168.1.224/27[90/1024640]via192.168.15.5,00:01:40,Ethernet0/3 192.168.1.224/27 via 192.168.15.5 192.168.1.128/25 via 192.168.13.3 192.168.1.192/26 via 192.168.14.4",
+    "question": "Refer to the exhibit All traffic enters the CPE router from interface Serialo/3 with an IP address of 192.168.50.1.Web traffic from the WAN is destined for a LAN network where servers are load-balanced. An IP packet with a destination address of the HTTP virtual IP of 192.168.1.250 must be forwarded.Which routing table entry does the router use?",
     "options": {
       "A": "192.168.1.224/27 via 192.168.15.5",
       "B": "192.168.1.128/25 via 192.168.13.3",
@@ -13380,7 +13380,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit An engineer has started to configure replacement switch SW1. To verify part of the configuration, the engineer issued the commands as shown and noticed that the entry for Pc2 is mis sing. Which change must be applied to SW1 so that PC1 and Pc2 communicate normally? SW1(config)#interface fa0/2 SW1(config-if)#no switchport mode trunk SW1(config-i)#no switchport trunk allowed vlan 3 sW1(config-if)#switchport mode acces s",
+    "question": "Refer to the exhibit An engineer has started to configure replacement switch SW1. To verify part of the configuration, the engineer issued the commands as shown and noticed that the entry for Pc2 is mis sing. Which change must be applied to SW1 so that PC1 and Pc2 communicate normally?",
     "options": {
       "B": "SW1(config)#interface fa0/1 SW1(config-if)#no switch port access vlan 2 SW1(config-if)#switchport trunk native vlan 2 SW1(config-if)#switchport trunk allowed vlan 3",
       "C": "SW1(config)#interface fa0/1 SW1(config-if)#no switchport access vlan 2 SW1(configif)#switchport access Vlan 3 SW1(config-if)#switchport trunk allowed vlan 2",
@@ -13701,7 +13701,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. The LACP EtherChannel is configured, and the last change is to modify the interfaces on SwitchA to respond to packets received, but not to initiate negotiation. The Interface range gigabitetherneto/o/o-15 command is entered. What must be configured next? SwitchA Switche Gayis coedum Group1 S witchA(config-if-range)# channel-group 1 mode auto 8. SwitchA(config-if-range)# channel-group 1 mode desirable",
+    "question": "Refer to the exhibit. The LACP EtherChannel is configured, and the last change is to modify the interfaces on SwitchA to respond to packets received, but not to initiate negotiation. The Interface range gigabitetherneto/o/o-15 command is entered. What must be configured next?",
     "options": {
       "A": "SwitchA(config-if-range)# channel-group 1 mode auto",
       "B": "SwitchA(config-if-range)# channel-group 1 mode desirable",
@@ -13737,7 +13737,7 @@
     "domain": "IP Services",
     "topic": "Syslog, SNMP, SSH & QoS",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Switch A is newly configured. All VLANs are present in the VLAN database. The IP phone and PC A on Gio/1 must be configured for the appropriate VLANs to establish connectivity between the PCs. Which command set fulfills the requirement? DataVLAN50 VoiceVLAN51 GOD cciedun cciedun cciedun 60 SwitchA(config-if)#switchport mode acces s SwitchA(config-if)#switchport access vian 50 SwitchA(config-if)#switch port voice vlan 51",
+    "question": "Refer to the exhibit. Switch A is newly configured. All VLANs are present in the VLAN database. The IP phone and PC A on Gio/1 must be configured for the appropriate VLANs to establish connectivity between the PCs. Which command set fulfills the requirement?",
     "options": {
       "B": "SwitchA(config-if)#switchport mode access SwitchA(config-if)#switchport access vlan 50 SwitchA(config-if)#switch port voice vlan untagged SwitchA(config-if)#switchport mode trunk SwitchA(config-if)#switchport trunk allowed vlan add 50, 51 SwitchA(config-if)#switchport voice vlan dot1p",
       "D": "SwitchA(config-if)#switchport mode trunk SwitchA(config-if)#switchport trunk allowed vlan 50, 51 SwitchA(config-if)#mls qos trust cos"
@@ -13808,7 +13808,7 @@
     "domain": "Security Fundamentals",
     "topic": "ACLs (Standard & Extended)",
     "type": "Multi-select",
-    "question": "Refer to the exhibit An administrator is configuring a new WLAN for a wireless network that has these requirements: 1> Dual-band clients that connect to the WLAN must be directed to the 5-GHz spectrum. 2>Wireless clients on this WLAN must be able to apply VLAN settings on theWhich two actions meet these requirements? (Choose two.) General Security QOS Policy-Mapping Advanced Allow aaa override Enabled DHCP Coverage Hole Detection Enabled DHCP Server Override Enable Session Timeout Aironet IE CEnabled DHCPAddr.Assignment Required Diagnostic Channel 道 CEnabled Management frame protection (MFP) Override Interface ACL IPv4None IPv6None MFP Cllent Protection4 OptionalY Layer2 Acl None DTIMPeriod (in beacon intervals) URLACL None P2P Blocking Action Disabled 802.11a/n(1-255) Client Exclusion PEnabled 180 802.11b/g/n(1-255) Timeout Value (secs) Maximum allowed clients NAC NAC State None Static IP Tunneling Enabled Load Balancing and Band Select Wi-FiDirect Clients Policy Disabled Client Load Balancing Maximum Allowed Clients 200 PerAP Radio Client Band Select Clear HotSpot CEnabled Passive Client Configuration Enable the coverage hole detection option. Enable the Client Band Select option. Enable the Allow AAA Override option.",
+    "question": "Refer to the exhibit An administrator is configuring a new WLAN for a wireless network that has these requirements: 1> Dual-band clients that connect to the WLAN must be directed to the 5-GHz spectrum. 2>Wireless clients on this WLAN must be able to apply VLAN settings on theWhich two actions meet these requirements? (Choose two.)",
     "options": {
       "A": "Enable the Coverage Hole Detection option.",
       "B": "Enable the Client Band Select option.",
@@ -13955,7 +13955,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit The default-information originate command is configured under the R1 osPF configuration. After testing, workstations on VLAN 2o at Site B cannot reach a DNS server on the Internet.Which action corrects the configuration issue? R2 R1 .17 10.10.10.0/30 10.10.10.16/30 .18 Site B SiteA R2#shrun/br out eros pf R1#show ip route routerospf1 Gateway of last resort is not set router-id2.2.2.2 10.0.0.0/8is variably sub netted,4subnets,3masks log-adjacencychanges 10.10.10.0/30is directly connected,FastEthernet0/1 auto-cost reference-bandwidth 10000 coco 10.10.13.0/25[110/6576]via10.10.10.1,01:37:03 network10.10.10.10.0.0.0area0 10.10.10.16/30isdirectlyconnected,FastEthernet0/24 network10.10.13.10.0.0.0area0 10.10.13.144/28[110/110]via10.10.10.1,01:37:03 R2#show ip route R1#shrun|br out eros pf Gateway of last resort is not set routerospf1 10.0.0.0/8 is variably sub netted,3subnets,3masks router-id 1.1.1.1 10.10.10.0/30isdirectlyconnected log-adjacency changes ccc 10.10.13.0/25isdirectlyconnected,Vlan20 auto-cost reference-bandwidth 10000 10.10.13.144/28isdirectlyconnected,Vlan40 network 10.10.10.20.0.0.0area0 default-information originate",
+    "question": "Refer to the exhibit The default-information originate command is configured under the R1 osPF configuration. After testing, workstations on VLAN 2o at Site B cannot reach a DNS server on the Internet.Which action corrects the configuration issue?",
     "options": {
       "A": "Configure the ip route 0.0.0.0 0.0.0.0 10.10.10.2 command on R2 Add the default-information originate command on R2",
       "C": "Configure the ip route 0.0.0.0 0.0.0.0 10.10.10.18 on R1",
@@ -14202,7 +14202,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Multi-select",
-    "question": "Refer to the exhibit Configurations for the switch and PCs are complete. Which configuration must be applied so that VLANs 2 and 3 communicate back and forth? coe gojo Native vian 10 RI # show run Bu±Fing configuratitw\\. c,ge 10.10.10.1/24 Man 3 10.10.2.1/23 interface GigabitEthernetO/O .2 encapsulation dotlQ 2 address 10.10.10.10 255.255.255.0 end",
+    "question": "Refer to the exhibit Configurations for the switch and PCs are complete. Which configuration must be applied so that VLANs 2 and 3 communicate back and forth?",
     "options": {
       "A": "interface Gila bite theme to/O.3 encapsulation dotiQ IO iP address 10.10_210 255255255252",
       "B": "interface GiqabitEthemetO/O.3 encapsulation dotlQ 3 native (C) C. interface GigabitethernetO/O, 10 encapsulation dotlQ 3"
@@ -14491,7 +14491,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Multi-select",
-    "question": "Refer to the exhibit An engineer is bringing up a new circuit to the MPLS provider on the GiO/1 interface of Routerl The new circuit uses eBGP arms the route to VLAN 25 from the BGP path. What is the expected behavior for the traffic flow for route 10.10.13.0/25? Site B AS 2 coe MPLS AS 1000 oed 10 10 12 0/30 2 2 .1 10 Routerl 10 10 10 W30 0 14 0/30 Router 2 VLAN 25-10 n 13 0/25 Routerl#shov Ip route Gateway of resort is 10.10. II-a to network 0.0.0.0 10. is variably sub netted, 8 subnets, 4 xasks C 10.10.10.0/ 2S iowzectiy connected dSfVabitEthernetO/0 o O o 10.10.11. O/ WES directly conne , FastEthernet2/O 10.10.13.0/25 [110/21 via 10.10.10.1, GigabitEthernetO/O 10.10.13.128/28 (110/2) via 10.10.10.1, GigabitEthernetO/O 10.10.13.144/28 [110/21 via 10.10.10.1, GigabitEthernetO/O 10.10.Q.160/29 (110/2) via.110.10.10.1, 10.10.13.208/29 '10.10.10.1, GigabitEthernetO/O' via",
+    "question": "Refer to the exhibit An engineer is bringing up a new circuit to the MPLS provider on the GiO/1 interface of Routerl The new circuit uses eBGP arms the route to VLAN 25 from the BGP path. What is the expected behavior for the traffic flow for route 10.10.13.0/25?",
     "options": {
       "A": "Route 10.10.13.0/25 lea med via the GiO/0 interface remains in the routing table.",
       "B": "Route 10.10.13.0/25 is updated in the routing table as being learned from interface Gi0/1",
@@ -14599,7 +14599,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit An engineer is configuring a Layer 3 port-channel interface with LACP, The configuration on the first device is complete, and it is verified that both interfaces have registered the neighbor device in the CDP table, Which task on the neighbor device enables the new port channel to come up without negotiating the channel? in tert ace g2/0/0 channel-grosp mode act iv a interfm19gu/0/0 cciedy in tert ace port-channell apaddress203.0.113.65255.255.255.252 sLinEPkoro-5-UPDowN:Line protocol on Interface port-channell,changed state to down Change the EtherChannel mode on the neighboring interfaces to auto",
+    "question": "Refer to the exhibit An engineer is configuring a Layer 3 port-channel interface with LACP, The configuration on the first device is complete, and it is verified that both interfaces have registered the neighbor device in the CDP table, Which task on the neighbor device enables the new port channel to come up without negotiating the channel?",
     "options": {
       "B": "Modify the static EtherChannel configuration of the device to pas sive mode.",
       "C": "Configure the IP address of the neighboring device.",
@@ -15062,7 +15062,7 @@
     "domain": "IP Services",
     "topic": "DHCP, DNS & NTP",
     "type": "Multi-select",
-    "question": "Refer to the exhibit Which settings must be verified on workstation 1 to establish IP connectivity to server 4 using the servers fully qualified domain name? VLAN 71 10.0.7i.o/Z7 WAN 63 10.0.63.0/24 VLAN 71 c .1 .1 10.0.63.80 iO.o.63.8 DNSLi.b 10.0.63.5 VUN 63",
+    "question": "Refer to the exhibit Which settings must be verified on workstation 1 to establish IP connectivity to server 4 using the servers fully qualified domain name?",
     "options": {
       "C": "A IP address: 10.0.63.80 subnet mask: 255255255224 Default gateway: 10.0.71.0 DHCP server: 10.0.63.8",
       "B": "IP address. 10.0.63.80 subnet mask: 255255255.0 Default gateway: 10.0.71.1"
@@ -15097,7 +15097,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. The image server and client A are running an application that transfers an extremely high volume Of data between the two. An engineer is configuring a dedicated circuit between routers RI and R2. Which set Of commands must the engineer apply to the two routers so that only trafic between the image sever and client A is forced to use the new circuit? .1 5 coe Client A 192.168.0.100/24 10 10 10 0 10 4/30 2 6 In—Server c RI •shov ip Gateway R2fshov ip Gateway of route last resort is 10.10.10.2 to netvork 010.0. O c \"dOo.o.o.0/0 %Wxo.10.10.2 c route last resort is 10.10.10.1 to network 0.0.0.0 S• 0.0.0.0/0 (1/01 via 10.10.10.1",
+    "question": "Refer to the exhibit. The image server and client A are running an application that transfers an extremely high volume Of data between the two. An engineer is configuring a dedicated circuit between routers RI and R2. Which set Of commands must the engineer apply to the two routers so that only trafic between the image sever and client A is forced to use the new circuit?",
     "options": {
       "A": "route 10.10.13.10 255.255.255252 10.10.10.6 route 192.168.0.100 255.255.256252 10.10.10.5 0 B. route 10.10.13.10 255.255.255<28 10.10.10.6 route 192168.0.100 255.255.2550 10.10.10.5",
       "B": "route 10.10.13.10 255.265.255255 10.10.10.6 route 192.168.0.100 255:255.255.255.1010.10.5",
@@ -15277,7 +15277,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. What is the value of the administrative distance for the default gateway? Routertshow ip route Gate vay of last resort 1s172.17.0,2tonetvork 0.0.0.0 0.0.0.0/0[1/0) vla172.17.0.2 10.0.0.0/81svariably.sub netted,412subnets,10nasks 0E210.0.0.0/16 [110/10) vla10.2.24.1,7w0d,Vlan82 010.2.17.0/24[110/6]vla10.2.24.1,6w4d,vlanB2 010.2.17.0/24[110/6]vla10.2.24.1, 6uid,vlanB2 010.2.23.0/24/110/6)vla10.2.24-, 7vod,vlan82 <output:up pressed Ct0.173.5,0/241sdirectlyaonnected, vlan283 L10.173.5.2/32isdireotly connected, vlan283",
+    "question": "Refer to the exhibit. What is the value of the administrative distance for the default gateway?",
     "options": {
       "B": "10",
       "C": "110"
@@ -15420,7 +15420,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Pc Y is communicating with another device at IP address 10.227.160.193. Which router does router Y use to route traffic? ccledump.5poto 09 N09 10.224.13 1022463 PCY 1922461 10022411 edu 10.0.2.o/atsvariahly wu bn at ted 10.0.0.0/81201:V10:224.1.2 10:228.0.0/911/01110.224.3 10224.0.67111110/019A1022445 10,224,0.6/301110/01010224.4 Gseabitikthernato/o 10.227150.160/2713493F02110-224.3-3,1W60 ciedump",
+    "question": "Refer to the exhibit Pc Y is communicating with another device at IP address 10.227.160.193. Which router does router Y use to route traffic?",
     "options": {
       "A": "router B",
       "B": "router A router G router D"
@@ -15489,7 +15489,7 @@
     "domain": "Automation and Programmability",
     "topic": "REST APIs & Data Formats",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What is identified in this JSoN data? enn",
+    "question": "Refer to the exhibit What is identified in this JSoN data?",
     "options": {
       "A": "array with one key and two values",
       "B": "object with two keys, each with one value",
@@ -15669,7 +15669,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit VLAN 23 is being implemented between SW/1 and SW2.The command show interface etherneto/0 switchport has been issued on SW1. Ethemeto/0 on SW1 is the uplink to SW2. Which command when entered on the uplink interface allows Pc 1 and Pc2 to communicate without impact to the communication between Pc 11 and Pc 12? SWI Name:Et0/0 Switchport:Enabled Adninintrative Mode: trunk PC PCR Operational Node: trunk VLAN22 VLAN 25 Administrative Trunking Encapsulation: dotiq Operational Trunking Encapsulation: dotlq Negotiation of Trunking: On Access Mode ViAN: (defauit) Trunking Native Mode ViAN: l (default) Administrative Native VLAN tagging: enabled Voice VLAN: none Administrative private-vlan host-association:none Adninistrative ptivate-vlan mapping: none Administrative private-vlan trunk native VLAN: none Administrative ptivate-vlan trunk native vi an tagging:enabled Adninistrative private-vlan trunk encapsulation: dotlq VLAN22-NWUo0 Adninistrative private-vlan trunk normal ViaNs: none Adninistrative private-vlan trunk associations: none VLAN 22-Currents Users Adninistrativeprivate-vl an trunk mappings:none Operational private-vlan: none Trunking VuAns Enabled:1,22 PC1 PC12 Pruning ViANs Enabled: 2-1001 VLAN23 VLAN22 Mode Disabled Capture VLANs Allowed: ALL",
+    "question": "Refer to the exhibit VLAN 23 is being implemented between SW/1 and SW2.The command show interface etherneto/0 switchport has been issued on SW1. Ethemeto/0 on SW1 is the uplink to SW2. Which command when entered on the uplink interface allows Pc 1 and Pc2 to communicate without impact to the communication between Pc 11 and Pc 12?",
     "options": {
       "A": "switchport trunk allowed vlan 23",
       "B": "switchport trunk allowed vlan 2-1001",
@@ -15776,7 +15776,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What is the subnet mask of the route to the prefix? Routerlishov ip route Gatevay Of last resort is 10.10.11.2 to network 0.0.0.0 10.10. 10.10. 10.10. 10.10.10.1, 10.10.10.1, 10.10.10.1, 10.10.10.1, 10.10.10.1, 209.165.200.0/27 sub netted, 1 subnets 209.165.200.224 [20/01 via 10.10.12.2, 209.165.201.0/27 is sub netted, 1 subnets 209.165.201.0 (20/0) via 10.10.12.2, 209.165.202.0/27 sub netted, 1 subnets 209.165.202.128 [20/01 via 10.10.12.2, 10.0. O. 0/8 is variably sub netted, 9 subnets, 4 masks c c o o o o s• 10.0/28 is directly connected, 11.0/30 ig directly connected, 12.0/30 is directly connected, 10.10.13.0/25 [110/21 via 10.10.10.1, 10.10.13.128/28 (110/2) via 10.10.13.144/28 [110/21 via 10.10.13.160/29 [110/21 via 10.10.13.208/29 [110/21 via 10.10.13.252/30 [110/21 via 0.0.0.0/0 (1/0) via 10.10.11.2 GigabitEthernetO/O FastEthernet2/O GigabitEthernetO/1 00:00: 03, GigabitEthernetO/O 00:00:03, GigabitEthernetO/O GigabitEthernetO/O GigabitEthernet 0/0 GigabitEthernetO/O Gigabi tether neto/O",
+    "question": "Refer to the exhibit What is the subnet mask of the route to the prefix?",
     "options": {
       "C": "c. 255.255.248.0",
       "B": "255.255.255.248",
@@ -15884,7 +15884,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. A network engineer must configure router R1 with a host route to the server. Which command must the engineer configure? Router et Router2 Server poto.ne Bpote Suitch1 cciedur S0/0 192.168.0.1/30 S0/0 10.10.10.2/24 192.163.0.2/30 letce ietFe 10.10.10.10/24 R1(config)# ip route 10.10.10.10 255.255.255.255 192.168.0.2",
+    "question": "Refer to the exhibit. A network engineer must configure router R1 with a host route to the server. Which command must the engineer configure?",
     "options": {
       "B": "R1(config)#ip route 0.0.0.0 0.0.0.0 192.168.0.2",
       "C": "R1(config)#ip route 10.10.10.0 255.255.255.0 192.168.0.2",
@@ -16134,7 +16134,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Exhibit",
-    "question": "Refer to the exhibit The network engineer is configuring a new WLAN and is told to use a setup password for authentication instead of the RADIUS servers. Which additional set oftasks must the engineer perform to complete the configuration? Layer 2 L MAC filtering2 Fast Transition Fast Transmon U Protected Hanaoement + WPA2 Parameters WPA Policy WPA2 Pol.cy WPA2 Enc rv pti on OSEN Requred U AES TKIP Authentication Kev Management 12 '+2 CCKM FT 802.1X FT PSK PSK Format (J EnaNe LJ Enable CJ Enable ndomize State O A Disable PMF Enable PSK Enable 802. lx O",
+    "question": "Refer to the exhibit The network engineer is configuring a new WLAN and is told to use a setup password for authentication instead of the RADIUS servers. Which additional set oftasks must the engineer perform to complete the configuration?",
     "options": {
       "A": "Enable WPA2 Policy + AES, bật PSK và nhập Pre-shared key (ASCII)",
       "B": "Disable PMF, bật CCKM và giữ 802.1x",
@@ -16170,7 +16170,7 @@
     "domain": "Network Access",
     "topic": "CDP & LLDP Discovery",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A network engineer must update the configuration on Switch2 so that it sends LI-DP packets every minute and the information sent via I-LDP is refreshed every 3 minutes Which configuration must the engineer apply? Svitch2i shov ihdp Giob.l LI.DP Information : ACTIVE LIDP advertise—nes are sent every 30 seconds LIDP hold tine advertised is 120 seconds LIDP interface re initialization delay 2 seconds",
+    "question": "Refer to the exhibit A network engineer must update the configuration on Switch2 so that it sends LI-DP packets every minute and the information sent via I-LDP is refreshed every 3 minutes Which configuration must the engineer apply?",
     "options": {
       "A": "timer holdtime 180",
       "B": "timer 60Switch2(config fl ldp Nv-select 180",
@@ -16385,7 +16385,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit The EtherChannel is configured with a speed of 1ooo and duplex as full on both ends of channel group 1. What is the next step to configure the channel on switch A to respond to but not initiate LAcP communication? Ge0/0/oto Ge0/0/0to SwitchA Switch B Ge0/0/15 Ge0/0/15 freecram.n hosts hosts",
+    "question": "Refer to the exhibit The EtherChannel is configured with a speed of 1ooo and duplex as full on both ends of channel group 1. What is the next step to configure the channel on switch A to respond to but not initiate LAcP communication?",
     "options": {
       "A": "interface range gigabitethemeto/o/o-15, channel-group 1 mode on",
       "B": "interface port-channel 1 channel-group 1 mode auto",
@@ -16422,7 +16422,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. VolP is being implemented in the network using VLAN ID 73 and named \"VolP\". Each user needs a Cisco IP phone at their desk. Switchport eo/o has been configured as an access port in the data VLAN. Cisco Discovery Protocol is enabled globally. Which command sequence completed the configuration? e010 09 Sw1 Sw_1#showvlan VLAN Name Status Ports default active Et0/2,Et1/0,Et1/0,Et1/3 MGMTVian active Server vl an active Data vian Et0/0 1002 fddi-default aet/unsup 1003 token-ring-default act/unsup 1004 fddinet-default act/unsup 1005 trnet-default act/unsup",
+    "question": "Refer to the exhibit. VolP is being implemented in the network using VLAN ID 73 and named \"VolP\". Each user needs a Cisco IP phone at their desk. Switchport eo/o has been configured as an access port in the data VLAN. Cisco Discovery Protocol is enabled globally. Which command sequence completed the configuration?",
     "options": {
       "A": "vlan 73 name VolP e0/0 switchport voice vlan dot 1p",
       "B": "van73 name VolP e0/0 switchport trunk allowed vlan 72,73 switchport voice vian 73",
@@ -16997,7 +16997,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. An engineer is asked to insert the new VLAN into the existing trunk without modifying anything previously configured. Which command accomplishes this task? et VLANs1,100,101,102,103 SW1 SW2 ccied E0/0 EQ NewVLAN:104 s witch port trunk allowed vlan 100-104",
+    "question": "Refer to the exhibit. An engineer is asked to insert the new VLAN into the existing trunk without modifying anything previously configured. Which command accomplishes this task?",
     "options": {
       "B": "switch port trunk allowed vlan add 104",
       "C": "switch port trunk allowed vlan all",
@@ -17138,7 +17138,7 @@
     "domain": "Network Fundamentals",
     "topic": "Cabling & Physical Interfaces",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Site A was recently connected to site B over a new single-mode fiber path Users at site A report Intermittent connectivity Issues with applications hosted at site B. What is the reason for the problem? SiteAåshov inteFface TenGigabitEther9etO/1/O TenGigabitEthernetO/1/O is line protocol is up is BUILT-IN-hPExiOG, address is 102a.db91 (bia 7tWf02b.Ö91) 'Qscription: Connec&f..bh to SiteB Internet address is 10.10.10.1/30 .eru 8146 bytes, BW 10000000 'Q)it/sec, DLY 10 usec, reliability 166/255, txload 1/255, rxload 1/255 Full Duplex, 10000k»ps, link type is force—up, is SFP—LR 5 minute rate 264797000 bits)sec, 26672 packets/såc S minute output rate 122464000 bits/sec, 15724 paekets/sec CGi'teBåshov interfaceC'GeKGigabitEthernetO/f'i6 TenGigabitEthernetO/I/O is up, line protocol is up Hardware is BUILT-IN-EPA-8x10G, address is 780c.f02c.db26 (bia Description: connection to SiteA Internet address is 10.10.10.2/30 8146 bytes, BW 10000000 Kbit/ sect DLY 10 usea, 1/255, rx10af\\W2S5 Duplex, link type is type Is S minute input rate 122464000 bits/sec, 15724 packets/sec 5 minute output _rate 264797000 bits/sec, 26672 packets/sec",
+    "question": "Refer to the exhibit. Site A was recently connected to site B over a new single-mode fiber path Users at site A report Intermittent connectivity Issues with applications hosted at site B. What is the reason for the problem?",
     "options": {
       "C": "physical network errors are being transmitted between the two sites.",
       "B": "An incorrect type of transceiver has been inserted into a device on the link.",
@@ -17354,7 +17354,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. An engineer built a new 12 LACP EtherChannel between and SW2 and executed these show commands to verify' the work. Which additional task allows the two switches to establish an LACP port channel? FastEtherrwt 0/1 swt FastEthemet 02 roe FmtEttwrnet 011 FastEthernet 0/80 CC,e SVI'sbov interfac» nstEtbernet 0/1 trunk encapsulation &t1q svi tchport trunk svitcrg»ort trunk allowd vian 100, 200, 300 SVI'sbq,y tux' 0/2 trunk trunk svitahport trunk allowd vian 100.200, 300 1 on SS2'shov run interfa€* fast-Ethernet 0/1 switchport trunk On cap sul ation dotlq tchport trunk trunk aiio—d vi 300 —groto I S*2Sshov run interfac» fastethern•t 0/2 sv itch port trunk encapsulation svi tchport trunk switchport trunk e lowd vian 100,200, 300 channel active",
+    "question": "Refer to the exhibit. An engineer built a new 12 LACP EtherChannel between and SW2 and executed these show commands to verify' the work. Which additional task allows the two switches to establish an LACP port channel?",
     "options": {
       "A": "Change the channel-group mode on SW2:tO auto",
       "B": "Change the channel-group mode on SWI to active or passive",
@@ -17424,7 +17424,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Which nexthop IP address has the least desirable metric when sourced from R1? R1 R2 10.10.101 10.10.10.2 eciedumpispotonet .09 09 1010.10.0/24 CC R3 R4 e0.10.10.3 1010.10.4 CC 1.0.0.0/8isdirectly connected,Loopbacko 10.0.0.0/8 is variably sub netted,4subnets,2masks 10.10.10.3/32[110/100]via10.10.10.3,00:39:08,Gigabitethernet0/3 10.10.10.o/24 1s directly connected,Gigabitetherneto/0 10.10.10.2/32[110/5]via 10.10.10.2,00:39:08,Gigabitethernet0/2",
+    "question": "Refer to the exhibit. Which nexthop IP address has the least desirable metric when sourced from R1?",
     "options": {
       "A": "10.10.10",
       "B": "10.10.10.4 10.10.10.3",
@@ -17958,7 +17958,7 @@
     "domain": "Network Fundamentals",
     "topic": "Network Devices & Topologies",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. When router R1 is sending traffic to IP address 10.56.192.1, which inteface or next hop address does it use to route the packet? Ritsho iproute Codes:L- local, connected, s static,R RIP,M mobile,B-BGP EIGRR EIGRP external.0 OSPT I ao sprinter area OSPE NSSA external type NSSA external Ospr external typs Os pr external type edum 1S-15su-15-1804 rs-1slevel-2 IS-is inter ares candidate default,Oper-userstatiezoute ODR,P-period ie downloaded st a tie route,H-NHRe,lLIsp replicated zoute, -next hop override et fetF 5* 0.0.0.0/011/01via10.56.0.1 100ou/81svariably subnettadn subnets,2masks 10.56.0.19/32lsdtectiyconnected,vlan56 10.56.128.0/181sdiractlyconnected,vlan57 1o.56.128.19/321isdirect1yconnected,V1an57",
+    "question": "Refer to the exhibit. When router R1 is sending traffic to IP address 10.56.192.1, which inteface or next hop address does it use to route the packet?",
     "options": {
       "A": "Vlan57",
       "B": "10.56.0.1 c. 0.0.0.0/0",
@@ -18065,7 +18065,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. A packet sourced from 10.10.10.1 is destined for 10.10.8.14. What is the subnet mask of the destination route? Gateway of lasttresort is 172.16.2.3to network 0.0.0.0et Dote 5Doto 1o.10.10.0/24isdirectlyconnected,GigabitEtherneto/0/0 10.10.10.3/32is directly connected,GigabitEthernet0/0/0 172.16.0.0/16isvariably sub netted,3 subnets,2masks 172.16el.33/32 is directly connected,GigabitEthernet0/0/1 SCH 172116.2.0/23is direct1y.connected,GigabitEthernet0/0/1 0.0.0.0/0[1/0]c01a172.16.2.2",
+    "question": "Refer to the exhibit. A packet sourced from 10.10.10.1 is destined for 10.10.8.14. What is the subnet mask of the destination route?",
     "options": {
       "A": "2 55.255.255.240",
       "B": "255.255.255.252",
@@ -18135,7 +18135,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. The router has been configured with a supernet to accommodate the requirement for 380 users on a subnet The requirement already considers 30% future growth. Which configuration verifies the IP subnet on router R4? R4 10.7.54.0/x Exam answers",
+    "question": "Refer to the exhibit. The router has been configured with a supernet to accommodate the requirement for 380 users on a subnet The requirement already considers 30% future growth. Which configuration verifies the IP subnet on router R4?",
     "options": {
       "A": "Subnet: 10.7.54.0 Subnet mask: 255.255 254.0 Broadcast address: 10.7.54.255 Us able IP addres s range: 10.7.54.1 10.7.55.254",
       "B": "Subnet: 10.7.54.0 Subnet mask: 255.255.254.0 Broadcast address: 10.7.55.255 Us able IP addres s range: 10.7.54.1 10.7.55.254",
@@ -18207,7 +18207,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Which route does R1 select for trafic that is destined to 192.168.16.2? Rit show lp zoute oto.net 192.168-16.0/21[110/210100192,168-1:30 192.168.16.0/27[115/35V1a19216814",
+    "question": "Refer to the exhibit. Which route does R1 select for trafic that is destined to 192.168.16.2?",
     "options": {
       "A": "192.168.16.0/24",
       "B": "192.168.16.0/21 c. 192.168.16.0/26",
@@ -18416,7 +18416,7 @@
     "domain": "Security Fundamentals",
     "topic": "ACLs (Standard & Extended)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. User traffic originating within site B is failing to reach an application hosted on IP address 192.168_0.10, which is located within site A. What is determined by the routing table? Router I Site A Router2#shov Ip route Gateway of lost resort ts not set dUO.u.O.O'8 iS vanably 2 masks coec C C s o IO. IO. IO 0/30 as IO IO. IO 8130 ts c*rectty connected, FastEthernetO'2 IO IO IO 12/30 s cc»oected, 172 16001211/01v.a 10 10 10 1 10 10 10 109. 000003. FastEthemetO,'2 /TII(YIII IO IO 1013.00 OCOmFastEthernet(Y1",
+    "question": "Refer to the exhibit. User traffic originating within site B is failing to reach an application hosted on IP address 192.168_0.10, which is located within site A. What is determined by the routing table?",
     "options": {
       "A": "The traffic is blocked by an implicit deny in an ACL on router2",
       "B": "The default gateway for site B is configured incorrectly",
@@ -18561,7 +18561,7 @@
     "domain": "IP Services",
     "topic": "DHCP, DNS & NTP",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. What does the host do when using the IPv4 Preferred function? coe En.bi.a. Enabled Link-Xocai Z.*pir•• coe DE' S.r•v.r DOID. . NS Servers 'cpip. Eth.r•wt (2) us.ass.ass.o 21, 3, 2021 : 1'2.168.6'.1 23Üss•a• 00-01-00-01-26-0'",
+    "question": "Refer to the exhibit. What does the host do when using the IPv4 Preferred function?",
     "options": {
       "A": "It continues to use a statically assigned IPv4 address.",
       "B": "It prefers a pool of addresses when renewing the IPv4 host IP address",
@@ -18597,7 +18597,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. A packet that is sourced from 172.16.3.254 is destined for the IP address of GigabitEthermet0/0/0. What is the subnet mask of the destination route? 2tonetworko.o.0 10.10.10.0/24 is directly connected,GigabitEthernet0/0/0 172.16.0.0/16 is variably sub netted,3 subnets,2masks 172.16.1.33/32isdirectlyconnected,GigabitEtherneto/0/1 172.16ek.0/23isdirectlyeonnected,GigabitEthlrnet0/0/1 172.16.2.1/32isdireeelyconnected,Gigabltethernet0/0/1",
+    "question": "Refer to the exhibit. A packet that is sourced from 172.16.3.254 is destined for the IP address of GigabitEthermet0/0/0. What is the subnet mask of the destination route?",
     "options": {
       "A": "255.255.255.255",
       "B": "0.0.0.0",
@@ -18777,7 +18777,7 @@
     "domain": "IP Services",
     "topic": "DHCP, DNS & NTP",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Before the server is moved to production, the network engineer must verify' the network stack configuration. Which set Of parameters does the engineer check to ensure basic network connectivity? .dape•r • e•.tdÄ.in. e— enabled. Autoconfiguratioa Enabled Link—local IPvS Client DOE. VINS Server tunnel adapter . State • coa . Enabled. Enabled m/IOOO '.tv•ock Yes : ua.ue.i.xa•cer.terx.d) 255.255.255.254 g.dn..d.y. as. 2021 25. 92. •se.i.2 192.168. i. 254 • xn. 168.1.2 : 192.168.1.2 td•.in. e— 00-00-00-00- co",
+    "question": "Refer to the exhibit. Before the server is moved to production, the network engineer must verify' the network stack configuration. Which set Of parameters does the engineer check to ensure basic network connectivity?",
     "options": {
       "A": "physical address, DHCP server address, and default gateway address",
       "B": "IP address, DHCP server address, and DNS server address",
@@ -18844,7 +18844,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. An engineer is building a new Layer 2 LACP EtherChannel between SW1 and SW2, Which additional task must be performed so that the switches successfully bundle the second member in the LACP portchannel? EastEthemet0/1 FastEthernet0/1 SW2 cci edu nsw FastEthenedo12 Eedpthemet0/2 ciedunm Swi#show run interface fast at her net o/1 switchport trunk encapsulation dotiq switchport mode trunk switchporttzankallowedvlan1009200,300 ceiedun Swi#showrun interface fastethernet o/2 60 switchport trunk encapsulation dotlg switchport mode trunk switchport trunk allowed vl an 100,200 channel-groupel mode active ceiedun switchport trunk encapsulation dotlg switch port mode trunk switch port trunk allowed vlan1oo.2oo3oo sw2#ahow run interface fastethernet 0/2 switchport mode trunk switchporttrunkallowedvlan1oo,2oo,3oo channel-group 1 mode active Select the best choice. 100%",
+    "question": "Refer to the exhibit. An engineer is building a new Layer 2 LACP EtherChannel between SW1 and SW2, Which additional task must be performed so that the switches successfully bundle the second member in the LACP portchannel?",
     "options": {
       "A": "Configure allowed vlan add 300 on interface Fa0/2 of SW1",
       "B": "Change SW2 Fa0/2 channel-group mode to passive",
@@ -19092,7 +19092,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Router RI is added to the network and configured with the and subnets. However, traffic destined for the LAN on R3 is not accessible. Which command when executed on RI defines a static route to reach the R3 LAN? O iproute",
+    "question": "Refer to the exhibit. Router RI is added to the network and configured with the and subnets. However, traffic destined for the LAN on R3 is not accessible. Which command when executed on RI defines a static route to reach the R3 LAN?",
     "options": {
       "B": "iproute",
       "C": "ip route",
@@ -19162,7 +19162,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. PC Y is communicating with another device at IP address 10.227.225.255. Through which router does router Y route the traffic? 10.224.1.2 10.224.1.3 Routor 10.223.22 PCA 10 224,1.1 10.223.2.1 10.224.1.4 Routar-risbov Ip route Coden: -local,C-conn acted.Satatie,R-RIP,N-mobile,B-BG? -EIGRP,EX-EIGUCXteEnal. O-OSPT IA-Osprinteraren -OSPYNSSAEXEMEnEltYP1.WZ-OSPT NSSACXEEEnELCyPE2 -Ospyexternaltype1,F2-OSprerternaltype2 -IS-15,BU-15-15 Mry.LI -IS-151avel-1.L2-15-15level-2 ta-Is-Is antara ren. -candidatodatault,o-par-user nt a tic route oDR,Pperiodie downloaded at a tie route,B-NkR,ILisp 10.224.1.5 app lica tian route -next hopo var ride,po var rides tromp tr Gatavay of lant renort ls not int 10.0.0.0/lvarlahlysuhnettad 10.0.0.0/8(1/01vo10.224.1.2 10.27.150.224/27[20/0]v1#10.224.1.3,1v6d 10.128.0.0/9[1/01V1010.224.1.3 10.224.0.0/11[20/0]via10.224.1.5,5d18b 10 224.0.0/15 [20/0】V1#10.224.1.4.5d18h 10223.0.0/24lndiractlyconnactad,Gigabitxthernato/1 10.224.0.0/241edirectlyconnacted Gigabitztharneto/0 10.226.34.0/24 [20/0] via10.224.1.5,5d18h",
+    "question": "Refer to the exhibit. PC Y is communicating with another device at IP address 10.227.225.255. Through which router does router Y route the traffic?",
     "options": {
       "A": "router A",
       "B": "router B",
@@ -19198,7 +19198,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. What is the subnet mask for route 172.16.4.0? Ri# show ip zoute Ibegin Gateway Gateway or last resort is 0.0.0.0 to network 016.0.0 s.0.0.o.o/as directly connected,Serlflio/o/1 172.16.2.2/32 is directly connected, Gigabitztherneto/0 172.16.4.0/21 is directly connected,Serlal0/0/1 172.16.8.2/261isdirectilyconnected,Serial0/0/1",
+    "question": "Refer to the exhibit. What is the subnet mask for route 172.16.4.0?",
     "options": {
       "A": "2 55.255.240.0",
       "B": "255.255.248.0",
@@ -19340,7 +19340,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. An IP subnet must be configured on each router that provides enough addresses for the number of assigned hosts and anticipates no more than 10% growth for now hosts. Which configuration script must be used? Fa1/0 923hosts Exam answers Fao/o Fa1/1 225hosts 3641hosts",
+    "question": "Refer to the exhibit. An IP subnet must be configured on each router that provides enough addresses for the number of assigned hosts and anticipates no more than 10% growth for now hosts. Which configuration script must be used?",
     "options": {
       "A": "R7 Fa1/0: 255.255.252.0 (/22); R8 Fa0/0: 255.255.255.0 (/24); R9 Fa1/1: 255.255.240.0 (/20)",
       "B": "R7 Fa1/0: 255.255.254.0 (/23); R8 Fa0/0: 255.255.255.128 (/25); R9 Fa1/1: 255.255.248.0 (/21)",
@@ -19448,7 +19448,7 @@
     "domain": "Network Access",
     "topic": "CDP & LLDP Discovery",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. The network administrator must prevent switch the Cat9K-2 IP address from being •visible in LLDP without disabling the protocol. Which action must be taken to complete the task? SOO.b2b3.288 c, Ert mscrxpuoa: syste sw: Caen-2 1': 10.5.iiO.2",
+    "question": "Refer to the exhibit. The network administrator must prevent switch the Cat9K-2 IP address from being •visible in LLDP without disabling the protocol. Which action must be taken to complete the task?",
     "options": {
       "C": "Configure the no Ildp mac-phy-cfg command globally on Cat9K-2",
       "B": "Configure the no Ildp tlv-select management-address command globally on Cat9K-2",
@@ -19549,7 +19549,7 @@
     "domain": "IP Services",
     "topic": "DHCP, DNS & NTP",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. During initial configuration testing, the Windows workstation PC1 cannot connect with the 172.16.2.0 /24 network. Which set of actions corrects the configuration? et 172.16.0.8/30ct 10 cciedun R1 IntG0/1 R2 IntGO/O IntGO/o SW1 5W2 33:09 CC 172.16.1.029 File PC1 PC2 Server PC4 Wireless LAN adapt est wi-Fi mir ConnectgtspedifieDns Suffix DECP Enabled. No A a to configuration Enabled Yes IPy6Address ::7096:5693:6d8a:90b2(Preferred) Temporary Ipv6 Address etdc3f:a6seif996:bdb9(Preferred) Link-1ocalIPv6Address fe80::7096:5693:6d8a:90b25B(Preferred) 172.16.4.a(Preferred) Subnet Masxo 755255.255.240 Dedum bateway. (472.16.1.1 eciedum COHCPV6 IAID. 116155351 DHCPv6 Client DUID. DNs Servers. 17216.1.3 171.16.194 Netalos over Tapip. Enabled Select the best choice. 100%",
+    "question": "Refer to the exhibit. During initial configuration testing, the Windows workstation PC1 cannot connect with the 172.16.2.0 /24 network. Which set of actions corrects the configuration?",
     "options": {
       "A": "Đổi Subnet Mask của PC1 thành 255.255.255.248 (/29) và sửa DNS Server thành 172.16.1.4",
       "B": "Đổi Default Gateway của PC1 thành 172.16.0.9",
@@ -19616,7 +19616,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Router R1 is running three different routing protocols. Which route characteristic is used by the router to forward the packet that it receives for destination IP 172.16.32.1? Rlt show ip route net 292.16.32.0/27【902988597172] via20.bpp 172.16.32.0//8dun0/292094) viaedumr.io 172.16.32.0924(120/215 via20.c1.3",
+    "question": "Refer to the exhibit. Router R1 is running three different routing protocols. Which route characteristic is used by the router to forward the packet that it receives for destination IP 172.16.32.1?",
     "options": {
       "A": "longest prefix",
       "B": "metric",
@@ -19755,7 +19755,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. An engineer is bringing up a new circuit to the MPLS provider on the Gio/1 interface of Router1 The new circuit uses eBGP arms the route to VLAN 25 from the BGP path. What is the expected behavior for the trafic flow for route 10.10.13.0/25? SiteB 09 3:09 Router1 10.10.12.0/30 10.10.10.0/30 MPLS Router2 net AS1000 Siedum AS3000 VLAN25-10.10.13.0/25 Router lt show ip route Gateway oflasttresort is 1o.io.llttonetworko.o.0olet 10.0oto/8isvariablysubnetted,8subnets,SAomasks 10.10.13.0/25[110/2]via10.10.10.1,00:00:17,GigabitEthernet0/0 10.10.13.128/28[110/2]via10.10.10.1,00:33:38,GigabitEthernet0/0 10.10-13.144/28110/21via10.10.10.1,.00:33:38,GigabitEthernet0/0 103mp.13.208/29[110/2boia10.10.10.1,00:33:39,g GigabitEtherneto/o csiedump 0.0.0.0/0[1/01co@910.10.11.2",
+    "question": "Refer to the exhibit. An engineer is bringing up a new circuit to the MPLS provider on the Gio/1 interface of Router1 The new circuit uses eBGP arms the route to VLAN 25 from the BGP path. What is the expected behavior for the trafic flow for route 10.10.13.0/25?",
     "options": {
       "A": "Route 10.10.13.0/25 learned via the Gi0/0 interface remains in the routing table.",
       "B": "Route 10.10.13.0/25 is updated in the routing table as being leaned from interface Gi0/1 Select the best choice. 100%"
@@ -19968,7 +19968,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. A multi vendor network exists and the company is implementing VOIP over the network for the first time. Which configuration is needed to implement the neighbor discovery protocol on the interface and allow it to remain Off for the remaining interfaces? SWI Cisco oe GigabiCthernetIfOt1",
+    "question": "Refer to the exhibit. A multi vendor network exists and the company is implementing VOIP over the network for the first time. Which configuration is needed to implement the neighbor discovery protocol on the interface and allow it to remain Off for the remaining interfaces?",
     "options": {
       "A": "SWI(configFno cdp enable e rwne Voice vian II nnte Data cdp oed GigabitEthernet1W1 access vian Itc,xe mode access voice vian IO spanning-tree porg•st no shut start SW I(config)#interface gigabitethemet1/0/1 SW I(config-if)#cdp run",
       "B": "SWI(configHldp enable SW gigabitethemet1/0/1 run (C) C. SWI(config)#ldp run SW gigabitethemet1/0/1 SW I(config-if)#lldp enable",
@@ -20039,7 +20039,7 @@
     "domain": "Network Access",
     "topic": "CDP & LLDP Discovery",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. A network engineer must update the configuration on Switch2 so that it sends LLDP packets every minute and the information sent 'via LLDP is refreshed every 3 minutes Which configuration must the engineer apply? Svi teh2$ shov Giob.J LI.DP Information ACTIVE LIDP advertise—nes are sent every 30 seconds LID? hoid tine advertised is 120 seconds LDP Interface re initialization delay 2 seconds",
+    "question": "Refer to the exhibit. A network engineer must update the configuration on Switch2 so that it sends LLDP packets every minute and the information sent 'via LLDP is refreshed every 3 minutes Which configuration must the engineer apply?",
     "options": {
       "A": "Switch2(configHldp timer holdtime 180",
       "B": "Switch2(config)#ldp timer 60Switch2(config)#lldp tlv-select 180",
@@ -20316,7 +20316,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Which set of commands must be applied to the two switches to configure an LACP Layer 2 EtherChannel? 0/13 -Fa0/13 Fa0/14 SW 2",
+    "question": "Refer to the exhibit. Which set of commands must be applied to the two switches to configure an LACP Layer 2 EtherChannel?",
     "options": {
       "A": "SW1(config)#interface range f0/13-14 SW1(config-if-range)#channel-group 1 mode auto SW2(config)#interface range f0/13-14 SW2(config-if- range)#channel-group 1 mode passive",
       "B": "sW1(config)#interface range f0/13-14 SW1(config-if-range)#channel-group 1 mode desirable SW2(config)#interface range f0/13-14 SW2(config-if-range)#channel-group 1 mode passive",
@@ -20666,7 +20666,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Which network prefix was learned via EIGRP? RI' •hov Ip gate—y Gate,vay ot resort 20'.165.200.254 to 0.0.0.0 cee o s c s• 0/01 20'. directly 16.0.O/i' 3 2 0/24 IS r.stZthern.tO/O •u. 1€.2.0,'24 txao,'21 senai0/0/0 112. 112. \"2.1€•.1.0'24 201.1€s.200.2S4. s.ri.i0/0/1 201.165.aoo.zsa. .200.0/24 variably 2 201.165.200ä44/jo Via 207.1'5.200.254.' s.ri.10/O/1 207 . 200.248/30 dlr•ee.ly S.rtaiO/O/O eoan.et.d, 201. I'S .200.2'3/32",
+    "question": "Refer to the exhibit. Which network prefix was learned via EIGRP?",
     "options": {
       "A": "172.16.0.0/16",
       "B": "192M682U24 o c. 207.165.200.0,'24",
@@ -20701,7 +20701,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. RI learns all routes •via OSPF Which command configures a backup static route on RI to reach the network •via R3? .1 1 I ExamAnswc 192.168.100/24 OSPF Area 20 192.168.30.0/24 2 .1 .2 .2 192M68.200/24",
+    "question": "Refer to the exhibit. RI learns all routes •via OSPF Which command configures a backup static route on RI to reach the network •via R3?",
     "options": {
       "A": "route 192.168.20.0 255.255.0.0 192.168.302",
       "B": "route 192.168.20.0 255.255.2550 192.168.30.2 90",
@@ -20983,7 +20983,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Load-balanced trafic is coming in from the WAN destined to a host at 172.16.1.190. Which next-hop is used by the router to forward the request? Rl# show ip route Codes: con neo ted,s-statio. BIGRP,R-RIP. bileB-BGP Ei grp exe i grp external,ooSPEmA NI 09 El-os pf external type lE2-osPF external type2,E-EGp iIs-Is,Ll-Is-Is level-l,L2Is-Is level-2,*-candidate default -per-user static route,o -oDR Gateway of last resort is not set 172.16.0.0/16isdirectly con neo ted,Loop baa ko et 17210/16isvariablysubnetted,4 subnets, 2masks ceiedump 172.16.1.0/2QsdireotlyconnectedSerial0 ccie 172.16.1.184/29[110/5]via192.168.7.35,00:39:08,Seria10 172.16.3.0/24[110/10] via192.168.7.4,00:39:08,GigabitEthernet0/0 172.16.1.0/28[90/10] via192.168.7.7,00:39:08,GigabitEthernet0/0 192.168.7.35 8. 192.168.7.7",
+    "question": "Refer to the exhibit. Load-balanced trafic is coming in from the WAN destined to a host at 172.16.1.190. Which next-hop is used by the router to forward the request?",
     "options": {
       "A": "192.168.7.35",
       "B": "192.168.7.7",
@@ -21055,7 +21055,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. How does router R1 handle trafic to the 172.16.1.4/30 subnet? Rl show ip route Codes:C -con neo ted, Sstatio,I-IGRP, RIP,M-mobile,B-Bee EIGRP,Ex-EIGRp external OsPF,IA-osPF inter area OsPFNSSAextemaluypt N2 OSPF NSsAextemaltype2 cciedunp OsPF externalctypd E2 OSPF external do 2,E-EGp Is-Is,Ll-Is-islevel-1 12 Is-Is level-2, candidate default per-user statia route, ODR Gateway of last resort is not set 172.16.0.0/16 is dire at ly conneted,Loopback0 172.16.0.0/16 is variably sub netted,4subnets,2 masks 172.16.1.3/32[110/100]via10.0.1.100,00:39:08,Serial0 172161.9/32[110/5】via17261.50,00:43:01,GigabitEthernet0/0 [90C7a5via172.16.4.4,00:39ae,Gigabit Ethermet 0/0",
+    "question": "Refer to the exhibit. How does router R1 handle trafic to the 172.16.1.4/30 subnet?",
     "options": {
       "A": "It sends all traffic over the path via 172.16.4.4",
       "B": "It load-balances traffic over 172.16.9.5 and 172.16.4.4",
@@ -21307,7 +21307,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. A static route must be configured on R14 to forward trafic for the 172 21 34 0/25 network that resides on R86 Which command must be used to fulill the request? 10.73.65.64/30 eciedumnspolor ccledumg .09 Ccied Loopbacko: .65 .66 Loopbacko: 10.10.1.14/32 R14 Fa0/0 Fa0/0 R86 10.10.1.86/32",
+    "question": "Refer to the exhibit. A static route must be configured on R14 to forward trafic for the 172 21 34 0/25 network that resides on R86 Which command must be used to fulill the request?",
     "options": {
       "A": "ip route 172.21.34.0 255.255.255.192 10.73.65.65",
       "B": "ip route 172.21.34.0 255.255.255.0 10.73.65.65",
@@ -21622,7 +21622,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Which action must be taken to ensure that router A is elected as the DR for OSPF area O? coe Router A edOGO/0 1 OSPF AREA O .1 IP Addr 192.168.1.0/24 .2 GO/O/O Router B .2 192.16838/24 GO/O/I .1 Router C",
+    "question": "Refer to the exhibit. Which action must be taken to ensure that router A is elected as the DR for OSPF area O?",
     "options": {
       "A": "C onfigure the OSPF priority on router A with the lowest value between the three routers.",
       "B": "Configure router B and router C as OSPF neighbors Of router A.",
@@ -21790,7 +21790,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. What is the correct next hop for router RI to reach IP addresses and 10_20.1.50\"? 10.0.0. s s Ip roue• Ote variably sub netted. 3 subzeU, 3 10.20.1.0/26 172.16.1.4 10.20.1.0/24 172.16.1.2 10.20.1.32/27 172.16.1.3 192.168.2.0/24 vaxlabiy 3 subnets. 3 s",
+    "question": "Refer to the exhibit. What is the correct next hop for router RI to reach IP addresses and 10_20.1.50\"?",
     "options": {
       "A": "172.16.1.2 O c. 172.16.1.1",
       "D": "172.16.1.4"
@@ -22004,7 +22004,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit. Router R1 receives static routing updates from routers A, B, C, and D. The network engineer wants R1 to advertise static routes in OsPF area 1. Which summary address must be advertised in OsPF? 59019 eciedump CCIE 10.1.40.128/29 ISP Cloud R2 10.1.40.176/28 note 41:224/29 Ospfareo1 ccie",
+    "question": "Refer to the exhibit. Router R1 receives static routing updates from routers A, B, C, and D. The network engineer wants R1 to advertise static routes in OsPF area 1. Which summary address must be advertised in OsPF?",
     "options": {
       "A": "10.1.40.0/25",
       "B": "10.1.41.0/25",
@@ -22143,7 +22143,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Multi-select",
-    "question": "Refer to the exhibit. An administrator is configuring a new WLAN for a wireless network that has these requirements: Dual-band clients that connect to the WLAN must be directed to the 5-GHz spectrum. 2>Wireless clients on this WLAN must be able to apply VLAN settings on theWhich two actions meet these requirements? (Choose two.) A E nable the Coverage Hole Detection optiom",
+    "question": "Refer to the exhibit. An administrator is configuring a new WLAN for a wireless network that has these requirements: Dual-band clients that connect to the WLAN must be directed to the 5-GHz spectrum. 2>Wireless clients on this WLAN must be able to apply VLAN settings on theWhich two actions meet these requirements? (Choose two.)",
     "options": {
       "A": "Enable the Coverage Hole Detection option.",
       "B": "Enable the Client Band Select option.",
