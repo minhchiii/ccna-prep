@@ -12,10 +12,10 @@
     "type": "Multiple Choice",
     "question": "What is the difference between 1000BASE-LX/LH and 1000BASE-ZX interfaces?",
     "options": {
-      "A": "1000BASE-LX'LH interoperates with multimode and single-mode fiber, and 1000BASE-ZX needs a conditioning patch cable with a multimode.",
-      "B": "1000BASE-LYJLH is supported on links up to 10km, and 1000BASE-ZX operates over links up to 70 km.",
+      "A": "1000BASE-LX/LH interoperates with multimode and single-mode fiber, and 1000BASE-ZX needs a conditioning patch cable with a multimode.",
+      "B": "1000BASE-LX/LH is supported on links up to 10km, and 1000BASE-ZX operates over links up to 70 km.",
       "C": "1000BASE-ZX interoperates with dual-rate 100M/1G 10Km SFP over multimode.fiber, and 1000BASE- DULH supports only single-rate.",
-      "D": "1000BASE-ZXis supported on links up to 1000km, and 1000BASE-LXJLH operates over links up to 70 km."
+      "D": "1000BASE-ZXis supported on links up to 1000km, and 1000BASE-LX/LH operates over links up to 70 km."
     },
     "correct_answer": "B",
     "has_exhibit": false,
@@ -30,8 +30,8 @@
     ],
     "explanation": {
       "summary": "Cáp quang Single-mode (SMF) đi xa tới hàng chục km (vd 1000BASE-LX/LH tới 10km SMF, 1000BASE-ZX tới ~70km SMF); Multimode (MMF) đi cự ly ngắn trong tòa nhà (1000BASE-SX ~550m). UTP Cat5e/Cat6 tối đa 100m.",
-      "why_correct": "Đáp án B (1000BASE-LYJLH is supported on links up to 10km, and 1000BASE-ZX operates over links up to 70 km.) chính xác theo chuẩn Cisco CCNA 200-301 về Cabling & Physical Interfaces. Cáp quang Single-mode (SMF) đi xa tới hàng chục km (vd 1000BASE-LX/LH tới 10km SMF, 1000BASE-ZX tới ~70km SMF); Multimode (MMF) đi cự ly ngắn trong tòa nhà (1000BASE-SX ~550m). UTP Cat5e/Cat6 tối đa 100m.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (1000BASE-LX'LH interoperates with multimode and single-mode fiber, and 1000...); C (1000BASE-ZX interoperates with dual-rate 100M/1G 10Km SFP over multimode.fi...); D (1000BASE-ZXis supported on links up to 1000km, and 1000BASE-LXJLH operates ...).",
+      "why_correct": "Đáp án B (1000BASE-LX/LH is supported on links up to 10km, and 1000BASE-ZX operates over links up to 70 km.) chính xác theo chuẩn Cisco CCNA 200-301 về Cabling & Physical Interfaces. Cáp quang Single-mode (SMF) đi xa tới hàng chục km (vd 1000BASE-LX/LH tới 10km SMF, 1000BASE-ZX tới ~70km SMF); Multimode (MMF) đi cự ly ngắn trong tòa nhà (1000BASE-SX ~550m). UTP Cat5e/Cat6 tối đa 100m.",
+      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (1000BASE-LX/LH interoperates with multimode and single-mode fiber, and 1000...); C (1000BASE-ZX interoperates with dual-rate 100M/1G 10Km SFP over multimode.fi...); D (1000BASE-ZXis supported on links up to 1000km, and 1000BASE-LX/LH operates ...).",
       "cli_or_formula": "show interfaces GigabitEthernet0/1\nduplex full | speed 1000"
     }
   },
@@ -83,7 +83,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Multiple Choice",
-    "question": "An application in the network is being scaled up from 300 servers to 600. Each server requires 3 network connections to support production, backup, and management traffic. Each connection resides on a different subnet The router configuration for the production network must Oe configured first using a subnet in the 10.0.0.0/8 network. Which command must be configured on the interface ofthe router to accommodate the requirements and limit wasted IP address space?",
+    "question": "An application in the network is being scaled up from 300 servers to 600. Each server requires 3 network connections to support production, backup, and management traffic. Each connection resides on a different subnet The router configuration for the production network must be configured first using a subnet in the 10.0.0.0/8 network. Which command must be configured on the interface of the router to accommodate the requirements and limit wasted IP address space?",
     "options": {
       "C": "C address 10.10.10.1 255255240.0",
       "B": "address 10.10.10.1 255.255.2520",
@@ -2825,14 +2825,15 @@
     "id": "CCNA-0080",
     "exam_source": "ccna-200-301-v18",
     "exam_sources": [
-      "ccna-200-301-v18"
+      "ccna-200-301-v18",
+      "ccnadumpt62026"
     ],
     "source_file": "q_0081.png",
     "meta": "",
     "domain": "Network Fundamentals",
     "topic": "Network Devices & Topologies",
     "type": "Multiple Choice",
-    "question": "What is the purpose ofthe service-set identifier?",
+    "question": "What is the purpose of the service-set identifier?",
     "options": {
       "A": "It identifies a wireless network for a mobile device to connect.",
       "B": "It identifies the wired network to which a network device is connected.",
@@ -4013,7 +4014,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Exhibit",
-    "question": "Refer to the exhibit Users need to connect to the wireless network with IEEE 8021 Ir- compatible devices. The connection must be maintained as users travel between floors or to other areas in the building. Generat ' security QOS Advanced Laver 2 ' S L AAA \"OSr•nsition Protected Management 'rame WPA+WPA2 WPA2Pouc-v WPA2 osex Authentication 00 e cOc\" rt eoa.rx FT psx OAES O enat*e TRIP CCMP2S6 GCMPtze GCMP2S6 What must be the configuration ofthe connection?",
+    "question": "Refer to the exhibit Users need to connect to the wireless network with IEEE 8021 Ir- compatible devices. The connection must be maintained as users travel between floors or to other areas in the building. Generat ' security QOS Advanced Laver 2 ' S L AAA \"OSr•nsition Protected Management 'rame WPA+WPA2 WPA2Pouc-v WPA2 osex Authentication 00 e cOc\" rt eoa.rx FT psx OAES O enat*e TRIP CCMP2S6 GCMPtze GCMP2S6 What must be the configuration of the connection?",
     "options": {
       "A": "Enable Fast Transiton and selectthe FT PSK option.",
       "B": "Disable AES encrypton.",
@@ -4553,7 +4554,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Multiple Choice",
-    "question": "An engineer is configuring data and voice services to pass through the same port. The designated switch interface fastethemeto/1 must transmit packets using the same priority for datawhentheyarereceivedfromthe access port ofthe IPphone.Which configuration mustbe used? interface fastethernet0/1 switchport voice vlan untagged",
+    "question": "An engineer is configuring data and voice services to pass through the same port. The designated switch interface fastethemeto/1 must transmit packets using the same priority for datawhentheyarereceivedfromthe access port of the IPphone.Which configuration mustbe used? interface fastethernet0/1 switchport voice vlan untagged",
     "options": {
       "B": "i interface fastethemeto/1 switchport voice vian dot 1p",
       "C": "interface fastetherneto/1 switchport priority extend trust",
@@ -5374,7 +5375,7 @@
     "domain": "IP Connectivity",
     "topic": "FHRP (HSRP / VRRP / GLBP)",
     "type": "Multiple Choice",
-    "question": "What is the primary purpose ofthe HSRP protocol? (C) A. to establish a fault-tolerant default gateway when a router group loses a member",
+    "question": "What is the primary purpose of the HSRP protocol? (C) A. to establish a fault-tolerant default gateway when a router group loses a member",
     "options": {
       "B": "to exchange MAC and ARP tables between two routers that are acting as a single default gateway",
       "C": "to discover the link-layer address associatedwith a given intemet-layer address",
@@ -5632,7 +5633,7 @@
       "A": "The traffic is blocked by an implicit deny in an ACL on router2",
       "B": "The default gateway for site Bis configured incorrectly",
       "C": "The trafficto 192.168.0.10 requires a static route to be configured in routerl",
-      "D": "The lack ofa default route prevents delivery ofthe traffic."
+      "D": "The lack ofa default route prevents delivery of the traffic."
     },
     "correct_answer": "D",
     "has_exhibit": true,
@@ -5647,7 +5648,7 @@
     ],
     "explanation": {
       "summary": "ACL xử lý tuần tự từ trên xuống dưới (first-match) và luôn có `deny any` ngầm định ở cuối. Standard ACL (1-99) chỉ lọc Source IP nên đặt gần đích; Extended ACL (100-199) lọc cả Source/Dest/Port nên đặt gần nguồn.",
-      "why_correct": "Đáp án D (The lack ofa default route prevents delivery ofthe traffic.) chính xác theo chuẩn Cisco CCNA 200-301 về ACLs (Standard & Extended). ACL xử lý tuần tự từ trên xuống dưới (first-match) và luôn có `deny any` ngầm định ở cuối. Standard ACL (1-99) chỉ lọc Source IP nên đặt gần đích; Extended ACL (100-199) lọc cả Source/Dest/Port nên đặt gần nguồn.",
+      "why_correct": "Đáp án D (The lack ofa default route prevents delivery of the traffic.) chính xác theo chuẩn Cisco CCNA 200-301 về ACLs (Standard & Extended). ACL xử lý tuần tự từ trên xuống dưới (first-match) và luôn có `deny any` ngầm định ở cuối. Standard ACL (1-99) chỉ lọc Source IP nên đặt gần đích; Extended ACL (100-199) lọc cả Source/Dest/Port nên đặt gần nguồn.",
       "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (The traffic is blocked by an implicit deny in an ACL on router2); B (The default gateway for site Bis configured incorrectly); C (The trafficto 192.168.0.10 requires a static route to be configured in rout...).",
       "cli_or_formula": "access-list 100 permit tcp 10.1.1.0 0.0.0.255 any eq 443\nip access-group 100 in"
     }
@@ -6271,7 +6272,7 @@
     "domain": "Network Access",
     "topic": "VLANs & Trunking (802.1Q)",
     "type": "Exhibit",
-    "question": "Refer to the exhibit An engineer as signs IP addressing to the current VLAN with three PCs. The configuration must also account for the expansion of 3o additional VLANs using the same Class C subnet for subnetting and host count. Which command set fulfils the request whilereserving address space forthe expected growth? PC1 VLAN 10 net f0/1 PC2 fre PC3 192.168.0.0/24 CISCO",
+    "question": "Refer to the exhibit An engineer as signs IP addressing to the current VLAN with three PCs. The configuration must also account for the expansion of 3o additional VLANs using the same Class C subnet for subnetting and host count. Which command set fulfils the request whilereserving address space for the expected growth? PC1 VLAN 10 net f0/1 PC2 fre PC3 192.168.0.0/24 CISCO",
     "options": {
       "A": "Switch(config)# interface Vlan.10 Switch(config-if)# ip address 192.168.0.1 255.255.255.128",
       "B": "Switch(configy# interface Vlan 10 Switch(config-if)# ip address192.168.0.1255.255.255.252",
@@ -6985,14 +6986,15 @@
     "id": "CCNA-0196",
     "exam_source": "ccna-200-301-v18",
     "exam_sources": [
-      "ccna-200-301-v18"
+      "ccna-200-301-v18",
+      "ccnadumpt62026"
     ],
     "source_file": "q_0199.png",
     "meta": "MLIltiP1e Ch0ice 1, Q122",
     "domain": "IP Connectivity",
     "topic": "FHRP (HSRP / VRRP / GLBP)",
     "type": "Multiple Choice",
-    "question": "What is a function ofthe core and distribution layers in a collapsed-core architecture?",
+    "question": "What is a function of the core and distribution layers in a collapsed-core architecture?",
     "options": {
       "A": "The core and distribution layers are deployed on two different devices to enable failover",
       "B": "The router operates on a single device or a redundant pair.",
@@ -8247,14 +8249,15 @@
     "id": "CCNA-0231",
     "exam_source": "ccna-200-301-v18",
     "exam_sources": [
-      "ccna-200-301-v18"
+      "ccna-200-301-v18",
+      "ccnadumpt62026"
     ],
     "source_file": "q_0235.png",
     "meta": "MLIltiP1e Ch0ice 1, Q364",
     "domain": "Automation and Programmability",
     "topic": "SDN & Cisco DNA Center",
     "type": "Multiple Choice",
-    "question": "What is a functionality ofthe control plane in the network?",
+    "question": "What is a functionality of the control plane in the network?",
     "options": {
       "A": "it looks up an egress interface in the forwarding information base.",
       "B": "It exchanges topology information with other routers.",
@@ -8895,7 +8898,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What is the metric ofthe route to the 192.168.10.33 host? Ip rwt.• Coe•: C - coanet•d, S — •e•uc. R - — o - ospr. IA i. sa - ospr - ESSA — — OSF' 2 cos - IS-IS, su - rs-rs - rs-ts - rs-rs i.v.i-a - IS-IS Inter area, • - eandld•e• O - per—user •eaesc route - p•rsouc route ot retore 192.168.30.iO to 0.0.0.0 .0/2\" a •uba•t.J .30.0 coan.ct.d, s.r1.ao,'PédO \"2.168.10.0/24 2 2 O Via 192.1€•.30.10, s.rx.i0/0.i O 192.1\".10.0/21 s.n.iO,'O.i \"2. i\". 20.0/30 i o IA i\". 1\".20.0 1110/1281 xn. 1€..30.10. ces c 192. i\". 50.0/32 i '2.1€8. SO. i directly s. 10.1 OA 192",
+    "question": "Refer to the exhibit What is the metric of the route to the 192.168.10.33 host? Ip rwt.• Coe•: C - coanet•d, S — •e•uc. R - — o - ospr. IA i. sa - ospr - ESSA — — OSF' 2 cos - IS-IS, su - rs-rs - rs-ts - rs-rs i.v.i-a - IS-IS Inter area, • - eandld•e• O - per—user •eaesc route - p•rsouc route ot retore 192.168.30.iO to 0.0.0.0 .0/2\" a •uba•t.J .30.0 coan.ct.d, s.r1.ao,'PédO \"2.168.10.0/24 2 2 O Via 192.1€•.30.10, s.rx.i0/0.i O 192.1\".10.0/21 s.n.iO,'O.i \"2. i\". 20.0/30 i o IA i\". 1\".20.0 1110/1281 xn. 1€..30.10. ces c 192. i\". 50.0/32 i '2.1€8. SO. i directly s. 10.1 OA 192",
     "options": {
       "B": "84 O c. 193",
       "D": "110"
@@ -9251,7 +9254,7 @@
     "domain": "Network Access",
     "topic": "Wireless Architectures & WLC",
     "type": "Multiple Choice",
-    "question": "A default route must be configuredto temporarily use a local broadband modem with the IP address of 192.168.1.1 until a WAN circuit is installed. The WAN circuit will use an extemal routing protocol that exchanges network prefixes between two separate autonomous systerms on the internet. Only a default route will Oe received by the ISP. Which configuration must be applied to allow the new WAN circuit to take precedence when it is in place?",
+    "question": "A default route must be configuredto temporarily use a local broadband modem with the IP address of 192.168.1.1 until a WAN circuit is installed. The WAN circuit will use an extemal routing protocol that exchanges network prefixes between two separate autonomous systerms on the internet. Only a default route will be received by the ISP. Which configuration must be applied to allow the new WAN circuit to take precedence when it is in place?",
     "options": {
       "C": "route O.O.O.OO.O.O.0 192.168.1.1",
       "B": "route O.O.O.O O.O.O.0 192.168.1.1 25",
@@ -9286,7 +9289,7 @@
     "domain": "Network Access",
     "topic": "EtherChannel (LACP & PAgP)",
     "type": "Multiple Choice",
-    "question": "Referto the exhibit A Cisco engineeris askedto update the configuration on switch 1 so that the EtherChannel stays up when one ofthe links fails. Which configuration meets this requirement? Fa0/0 Fa1/0 Pol Faor Fa1/1 ccieduenpepotohet 09 switchltshowetherchannel sumnary Nunberofchannel-groupsinuse: Nunber of aggregators: Group Port-channel Protocol Ports Pol(SO) LACP Fa0/8(p) Fa0/1 (P) Switch1 (config)# interface port-channel1 Switch1 (config-in)# port-channel min-links 1",
+    "question": "Referto the exhibit A Cisco engineeris askedto update the configuration on switch 1 so that the EtherChannel stays up when one of the links fails. Which configuration meets this requirement? Fa0/0 Fa1/0 Pol Faor Fa1/1 ccieduenpepotohet 09 switchltshowetherchannel sumnary Nunberofchannel-groupsinuse: Nunber of aggregators: Group Port-channel Protocol Ports Pol(SO) LACP Fa0/8(p) Fa0/1 (P) Switch1 (config)# interface port-channel1 Switch1 (config-in)# port-channel min-links 1",
     "options": {
       "B": "Switch1 (config)# interface port-channel 1 Switch1 (config-if# lacp max-bundle 1",
       "C": "Switch1 (config)# interface Fao/0 Switch1 (config)# lacp port-priority 100 Switch1 (config) interface Fao/1 Switch1 (config-i)#lacp port-priority 200",
@@ -9954,14 +9957,15 @@
     "id": "CCNA-0279",
     "exam_source": "ccna-200-301-v18",
     "exam_sources": [
-      "ccna-200-301-v18"
+      "ccna-200-301-v18",
+      "ccnadumpt62026"
     ],
     "source_file": "q_0283.png",
     "meta": "MLIltiP1e Ch0ice 1, Q137",
     "domain": "Network Access",
     "topic": "Wireless Architectures & WLC",
     "type": "Multiple Choice",
-    "question": "What is the primary purpose ofthe FlexConnect AP Mode?",
+    "question": "What is the primary purpose of the FlexConnect AP Mode?",
     "options": {
       "A": "to enable fasttransiton for the authenticated clients",
       "B": "to enable local authentication only for a locally switched SSID",
@@ -9997,7 +10001,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Refer to the exhibit A packet sourced from 10. IO. 10.1 is destined for 17216.3254. What is the subnet mask ofthe destination route? Gat.evay ot 1'2.16.2.2 to net•ork C • IO. 10.0/24 iO .10. i O .3/32 Gigabi s s• i 72. variably 3 2 33/32 Gigu•tXthernetO/O/i 1 '2.16.2.0/23 directly GigabitEehern•tO/O/i 72.16.2.1/32 0.0.0.0/0 [1/0) 172.16.2.2 O O.O.O.O",
+    "question": "Refer to the exhibit A packet sourced from 10. IO. 10.1 is destined for 17216.3254. What is the subnet mask of the destination route? Gat.evay ot 1'2.16.2.2 to net•ork C • IO. 10.0/24 iO .10. i O .3/32 Gigabi s s• i 72. variably 3 2 33/32 Gigu•tXthernetO/O/i 1 '2.16.2.0/23 directly GigabitEehern•tO/O/i 72.16.2.1/32 0.0.0.0/0 [1/0) 172.16.2.2 O O.O.O.O",
     "options": {
       "B": "255.255.255.255",
       "C": "c. 255.255.255.0",
@@ -10390,7 +10394,7 @@
     "type": "Exhibit",
     "question": "Refer to the exhibit. Router R1 receives static routing updates from routers A, B, C, and",
     "options": {
-      "A": "The network engineer wants R1 to advertise static routes in OsPF area 1. Which summary address must be advertised in OsPF? cciedumpspote cciedum 1.40.0/25 Ccie 10.1.40.128/29 ISP Cloud R2 10.1.40.176/28 tet 60 Ospfares1 10.1.41:224/29 cciedumppote cciedump cciedump CCle 10.1.40.0/25",
+      "A": "The network engineer wants R1 to advertise static routes in OsPF area 1. Which summary address must be advertised in OsPF? 1.40.0/25 Ccie 10.1.40.128/29 ISP Cloud R2 10.1.40.176/28 tet 60 Ospfares1 10.1.41:224/29 CCle 10.1.40.0/25",
       "C": "10.1.41.0/25",
       "D": "10.1.40.0/23 10.1.40.0/24"
     },
@@ -11356,7 +11360,7 @@
     "domain": "IP Connectivity",
     "topic": "OSPFv2 Single-Area",
     "type": "Exhibit",
-    "question": "Refer to the exhibit How must OSPF be configured on the GigabitEthernetO/O interface ofthe neighbor device to achieve the desired neighbor relationship Current Neighbor Relationship NeiwUbor ID Pri State »DéadTime Address Otilierface 1 FULLCDk 192.16811 GigabitEthernet 02.168.1.1 Desired Neighbor Relationship Neighbor ID Prix State Dead Time Address O FULL/ - 192.168.1.1",
+    "question": "Refer to the exhibit How must OSPF be configured on the GigabitEthernetO/O interface of the neighbor device to achieve the desired neighbor relationship Current Neighbor Relationship NeiwUbor ID Pri State »DéadTime Address Otilierface 1 FULLCDk 192.16811 GigabitEthernet 02.168.1.1 Desired Neighbor Relationship Neighbor ID Prix State Dead Time Address O FULL/ - 192.168.1.1",
     "options": {
       "A": "GigabitEthemetO/O Router(config-if)#ip ospf cost 5",
       "B": "GigabitEthemetO/O Router(config-if)#ip ospf priority 1",
@@ -11754,7 +11758,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Multiple Choice",
-    "question": "A network engineer must migrate a router loopback interface to the IPv6 address space. Ifthe current IPv4 address ofthe interface is 10.54.73.1/32, and the engineer configures IPv6 address which prefix length must be used?",
+    "question": "A network engineer must migrate a router loopback interface to the IPv6 address space. Ifthe current IPv4 address of the interface is 10.54.73.1/32, and the engineer configures IPv6 address which prefix length must be used?",
     "options": {
       "A": "1128",
       "B": "1124 O c. 196",
@@ -12807,7 +12811,7 @@
     "question": "What is the role of disaggregation in controller-based networking?",
     "options": {
       "A": "Itstreamlines traffic handling by assigning individual devices to perform eiffer Layer 2 or Layer 3functions.",
-      "B": "Itsummarizes the routes between the core and distribution layers ofthe network topology.",
+      "B": "Itsummarizes the routes between the core and distribution layers of the network topology.",
       "C": "It enables a network topologyto quickly adjust from a ring networkto a star network.",
       "D": "It divides the control-plane and data-plane functions."
     },
@@ -12825,7 +12829,7 @@
     "explanation": {
       "summary": "Kiến trúc SDN tách Control Plane lên Controller tập trung (như Cisco DNA Center), giao tiếp Southbound (NETCONF/RESTCONF/OpenFlow) xuống thiết bị và Northbound REST API cho ứng dụng.",
       "why_correct": "Đáp án D (It divides the control-plane and data-plane functions.) chính xác theo chuẩn Cisco CCNA 200-301 về SDN & Cisco DNA Center. Kiến trúc SDN tách Control Plane lên Controller tập trung (như Cisco DNA Center), giao tiếp Southbound (NETCONF/RESTCONF/OpenFlow) xuống thiết bị và Northbound REST API cho ứng dụng.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (Itstreamlines traffic handling by assigning individual devices to perform e...); B (Itsummarizes the routes between the core and distribution layers ofthe netw...); C (It enables a network topologyto quickly adjust from a ring networkto a star...).",
+      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (Itstreamlines traffic handling by assigning individual devices to perform e...); B (Itsummarizes the routes between the core and distribution layers of the net...); C (It enables a network topologyto quickly adjust from a ring networkto a star...).",
       "cli_or_formula": "Intent-Based Networking: Underlay (IP/IS-IS/OSPF) + Overlay (VXLAN/LISP)"
     }
   },
@@ -13666,7 +13670,7 @@
     "options": {
       "C": "reduces cost",
       "B": "limits data queries to the control plane",
-      "D": "offloads the creation ofvirtual machines tothe data plane"
+      "D": "offloads the creation ofvirtual machines to the data plane"
     },
     "correct_answer": "C",
     "has_exhibit": false,
@@ -13682,7 +13686,7 @@
     "explanation": {
       "summary": "Kiến trúc SDN tách Control Plane lên Controller tập trung (như Cisco DNA Center), giao tiếp Southbound (NETCONF/RESTCONF/OpenFlow) xuống thiết bị và Northbound REST API cho ứng dụng.",
       "why_correct": "Đáp án C (reduces cost) chính xác theo chuẩn Cisco CCNA 200-301 về SDN & Cisco DNA Center. Kiến trúc SDN tách Control Plane lên Controller tập trung (như Cisco DNA Center), giao tiếp Southbound (NETCONF/RESTCONF/OpenFlow) xuống thiết bị và Northbound REST API cho ứng dụng.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: B (limits data queries to the control plane); D (offloads the creation ofvirtual machines tothe data plane).",
+      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: B (limits data queries to the control plane); D (offloads the creation ofvirtual machines to the data plane).",
       "cli_or_formula": "Intent-Based Networking: Underlay (IP/IS-IS/OSPF) + Overlay (VXLAN/LISP)"
     }
   },
@@ -14596,7 +14600,7 @@
     "question": "What is a similarity between global and unique local IPv6 addresses?",
     "options": {
       "A": "They are routable on the global internet.",
-      "B": "They are part ofthe multcast IPv6 group type.",
+      "B": "They are part of the multcast IPv6 group type.",
       "C": "They use the same process for subnetting.",
       "D": "They are allocated bythe same organization."
     },
@@ -14614,7 +14618,7 @@
     "explanation": {
       "summary": "IPv6 sử dụng địa chỉ 128-bit (không có Broadcast). Link-Local bắt đầu bằng `FE80::/10`, Global Unicast `2000::/3`, Unique Local `FC00::/7` (`FD00::/8`). EUI-64 chèn `FFFE` vào giữa MAC và đảo bit thứ 7.",
       "why_correct": "Đáp án C (They use the same process for subnetting.) chính xác theo chuẩn Cisco CCNA 200-301 về IPv6 Addressing. IPv6 sử dụng địa chỉ 128-bit (không có Broadcast). Link-Local bắt đầu bằng `FE80::/10`, Global Unicast `2000::/3`, Unique Local `FC00::/7` (`FD00::/8`). EUI-64 chèn `FFFE` vào giữa MAC và đảo bit thứ 7.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (They are routable on the global internet.); B (They are part ofthe multcast IPv6 group type.); D (They are allocated bythe same organization.).",
+      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (They are routable on the global internet.); B (They are part of the multcast IPv6 group type.); D (They are allocated bythe same organization.).",
       "cli_or_formula": "ipv6 unicast-routing\nipv6 address 2001:db8:1::/64 eui-64\nshow ipv6 interface brief"
     }
   },
@@ -14727,14 +14731,15 @@
     "id": "CCNA-0412",
     "exam_source": "ccna-200-301-v18",
     "exam_sources": [
-      "ccna-200-301-v18"
+      "ccna-200-301-v18",
+      "ccnadumpt62026"
     ],
     "source_file": "q_0425.png",
     "meta": "MLIltiP1e Ch0ice 1, Q99",
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Multiple Choice",
-    "question": "When a site-to-site VPN is configured, which IPsec mode provides encapsulation and encryption ofthe entire original IP packet?",
+    "question": "When a site-to-site VPN is configured, which IPsec mode provides encapsulation and encryption of the entire original IP packet?",
     "options": {
       "A": "IPsec tunnel mode with AH",
       "B": "IPsec tunnel mode with ESP",
@@ -15628,7 +15633,7 @@
     "type": "Multiple Choice",
     "question": "How are the switches in a spine-and-leaf topology interconnected?",
     "options": {
-      "A": "Each leaf switch is connectedto one ofthe spine switches.",
+      "A": "Each leaf switch is connectedto one of the spine switches.",
       "B": "Each leaf switch is connected to two spine switches, making a loop.",
       "C": "Each leaf switch is connected to each spine switch.",
       "D": "Each leaf switch is connected to a central leaf switch, then uplinked to a core spine switch."
@@ -15647,7 +15652,7 @@
     "explanation": {
       "summary": "Kiến thức nền tảng về thiết bị mạng Cisco (Router, Switch, Firewall, WLC), mô hình phân tầng (2-tier, 3-tier, Spine-Leaf) và nguyên lý vận hành mạng doanh nghiệp.",
       "why_correct": "Đáp án C (Each leaf switch is connected to each spine switch.) chính xác theo chuẩn Cisco CCNA 200-301 về Network Devices & Topologies. Kiến thức nền tảng về thiết bị mạng Cisco (Router, Switch, Firewall, WLC), mô hình phân tầng (2-tier, 3-tier, Spine-Leaf) và nguyên lý vận hành mạng doanh nghiệp.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (Each leaf switch is connectedto one ofthe spine switches.); B (Each leaf switch is connected to two spine switches, making a loop.); D (Each leaf switch is connected to a central leaf switch, then uplinked to a ...).",
+      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (Each leaf switch is connectedto one of the spine switches.); B (Each leaf switch is connected to two spine switches, making a loop.); D (Each leaf switch is connected to a central leaf switch, then uplinked to a ...).",
       "cli_or_formula": "show version\nshow interfaces status"
     }
   },
@@ -15770,7 +15775,7 @@
     "domain": "Network Fundamentals",
     "topic": "IPv4 & Subnetting",
     "type": "Exhibit",
-    "question": "Management Network 10.1.1.0/24 Server Network 172.16.2024 192.168.1.0/24 xamAne' yers .1 .2 New Server .2 .5 .15 GiO/O GiO/1 .10 GiO,'O Refer to the exhibit engineer is updating the RI configuration to connect a new server to the management network. The PCs on the management network must be blocked trom pinging the default gateway ofthe new server. Which command must be configured on RI to complete the task? 0 A 172.16 2.0 255.255 .256.0.192.168.1.15",
+    "question": "Management Network 10.1.1.0/24 Server Network 172.16.2024 192.168.1.0/24 xamAne' yers .1 .2 New Server .2 .5 .15 GiO/O GiO/1 .10 GiO,'O Refer to the exhibit engineer is updating the RI configuration to connect a new server to the management network. The PCs on the management network must be blocked trom pinging the default gateway of the new server. Which command must be configured on RI to complete the task? 0 A 172.16 2.0 255.255 .256.0.192.168.1.15",
     "options": {
       "B": "route 172.16.2.0 255.256.255.0 192.168.1.5",
       "C": "route 172.16.22255.255.255.255 gi0/0",
@@ -15805,7 +15810,7 @@
     "domain": "IP Connectivity",
     "topic": "Routing Table & Longest Prefix Match",
     "type": "Exhibit",
-    "question": "Refer to the exhibit What is the subnet mask ofthe route to the prefix? Routerlishov ip route Gatevay Of last resort is 10.10.11.2 to network 0.0.0.0 10.10. 10.10. 10.10. 10.10.10.1, 10.10.10.1, 10.10.10.1, 10.10.10.1, 10.10.10.1, 209.165.200.0/27 subnetted, 1 subnets 209.165.200.224 [20/01 via 10.10.12.2, 209.165.201.0/27 is subnetted, 1 subnets 209.165.201.0 (20/0) via 10.10.12.2, 209.165.202.0/27 subnetted, 1 subnets 209.165.202.128 [20/01 via 10.10.12.2, 10.0. O. 0/8 is variably subnetted, 9 subnets, 4 masks c c o o o o s• 10.0/28 is directly connected, 11.0/30 ig directly connected, 12.0/30 is directly connected, 10.10.13.0/25 [110/21 via 10.10.10.1, 10.10.13.128/28 (110/2) via 10.10.13.144/28 [110/21 via 10.10.13.160/29 [110/21 via 10.10.13.208/29 [110/21 via 10.10.13.252/30 [110/21 via 0.0.0.0/0 (1/0) via 10.10.11.2 GigabitEthernetO/O FastEthernet2/O GigabitEthernetO/1 00:00: 03, GigabitEthernetO/O 00:00:03, GigabitEthernetO/O GigabitEthernetO/O GigabitEthernet 0/0 GigabitEthernetO/O Gigabi tEthernetO/O",
+    "question": "Refer to the exhibit What is the subnet mask of the route to the prefix? Routerlishov ip route Gatevay Of last resort is 10.10.11.2 to network 0.0.0.0 10.10. 10.10. 10.10. 10.10.10.1, 10.10.10.1, 10.10.10.1, 10.10.10.1, 10.10.10.1, 209.165.200.0/27 subnetted, 1 subnets 209.165.200.224 [20/01 via 10.10.12.2, 209.165.201.0/27 is subnetted, 1 subnets 209.165.201.0 (20/0) via 10.10.12.2, 209.165.202.0/27 subnetted, 1 subnets 209.165.202.128 [20/01 via 10.10.12.2, 10.0. O. 0/8 is variably subnetted, 9 subnets, 4 masks c c o o o o s• 10.0/28 is directly connected, 11.0/30 ig directly connected, 12.0/30 is directly connected, 10.10.13.0/25 [110/21 via 10.10.10.1, 10.10.13.128/28 (110/2) via 10.10.13.144/28 [110/21 via 10.10.13.160/29 [110/21 via 10.10.13.208/29 [110/21 via 10.10.13.252/30 [110/21 via 0.0.0.0/0 (1/0) via 10.10.11.2 GigabitEthernetO/O FastEthernet2/O GigabitEthernetO/1 00:00: 03, GigabitEthernetO/O 00:00:03, GigabitEthernetO/O GigabitEthernetO/O GigabitEthernet 0/0 GigabitEthernetO/O Gigabi tEthernetO/O",
     "options": {
       "C": "c. 255.255.248.0",
       "B": "255.255.255.248",
@@ -16163,7 +16168,7 @@
     "domain": "Security Fundamentals",
     "topic": "AAA, VPN & Wireless Security",
     "type": "Exhibit",
-    "question": "Refer to the exhibit The network engineer is configuring a new WLAN and is told to use a setup password for authentication instead ofthe RADIUS servers. Which additional set oftasks must the engineer perform to complete the configuration? Layer 2 L MAC filtering2 Fast Transition Fast Transmon U Protected Hanaoement + WPA2 Parameters WPA Policy WPA2 Pol.cy WPA2 Encrvption OSEN Requred U AES TKIP Authentication Kev Management 12 '+2 CCKM FT 802.1X FT PSK PSK Format (J EnaNe LJ Enable CJ Enable ndomize State O A Disable PMF Enable PSK Enable 802. lx O",
+    "question": "Refer to the exhibit The network engineer is configuring a new WLAN and is told to use a setup password for authentication instead of the RADIUS servers. Which additional set oftasks must the engineer perform to complete the configuration? Layer 2 L MAC filtering2 Fast Transition Fast Transmon U Protected Hanaoement + WPA2 Parameters WPA Policy WPA2 Pol.cy WPA2 Encrvption OSEN Requred U AES TKIP Authentication Kev Management 12 '+2 CCKM FT 802.1X FT PSK PSK Format (J EnaNe LJ Enable CJ Enable ndomize State O A Disable PMF Enable PSK Enable 802. lx O",
     "options": {
       "A": "Enable WPA2 Policy + AES, bật PSK và nhập Pre-shared key (ASCII)",
       "B": "Disable PMF, bật CCKM và giữ 802.1x",
@@ -16521,11 +16526,11 @@
     "domain": "IP Services",
     "topic": "Syslog, SNMP, SSH & QoS",
     "type": "Multiple Choice",
-    "question": "What is the purpose ofthe logging facility? (C) A. It represents the timestamp ofthe syslog event.",
+    "question": "What is the purpose of the logging facility? (C) A. It represents the timestamp of the syslog event.",
     "options": {
       "B": "It contains the text message that describes the syslog event.",
       "C": "It represents the source that generatedthe syslog event",
-      "D": "It defines the severity ofthe syslog event"
+      "D": "It defines the severity of the syslog event"
     },
     "correct_answer": "A",
     "has_exhibit": false,
@@ -16541,7 +16546,7 @@
     "explanation": {
       "summary": "Syslog (UDP 514) chia 8 mức 0–7 (0=Emergency nặng nhất đến 7=Debugging). SNMPv3 (UDP 161/162) dùng AuthPriv để vừa xác thực vừa mã hóa. SSH (TCP 22) thay thế Telnet (TCP 23). QoS phân loại/đánh dấu (DSCP) và ưu tiên lưu lượng Voice/Video.",
       "why_correct": "Syslog (UDP 514) chia 8 mức 0–7 (0=Emergency nặng nhất đến 7=Debugging). SNMPv3 (UDP 161/162) dùng AuthPriv để vừa xác thực vừa mã hóa. SSH (TCP 22) thay thế Telnet (TCP 23). QoS phân loại/đánh dấu (DSCP) và ưu tiên lưu lượng Voice/Video.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: B (It contains the text message that describes the syslog event.); C (It represents the source that generatedthe syslog event); D (It defines the severity ofthe syslog event).",
+      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: B (It contains the text message that describes the syslog event.); C (It represents the source that generatedthe syslog event); D (It defines the severity of the syslog event).",
       "cli_or_formula": "logging host 10.1.1.50\nlogging trap informational\ntransport input ssh"
     }
   },
@@ -16955,7 +16960,7 @@
     "type": "Multiple Choice",
     "question": "How do servers connect to the network in a virtual environment?",
     "options": {
-      "A": "wireless to an access point that is physically connected tothe network",
+      "A": "wireless to an access point that is physically connected to the network",
       "B": "a cable connectedto a physical switch on the network",
       "C": "a virtual switch that links to an access pointthatis physically connectedtothe network",
       "D": "a software switch on a hypervisor that is physically connected to the network"
@@ -16974,7 +16979,7 @@
     "explanation": {
       "summary": "Kiến trúc Split-MAC dùng Lightweight AP kết nối về WLC qua CAPWAP tunnel (UDP 5246 Control / 5247 Data). FlexConnect cho phép chuyển mạch cục bộ tại chi nhánh khi mất kết nối WAN về WLC.",
       "why_correct": "Đáp án D (a software switch on a hypervisor that is physically connected to the network) chính xác theo chuẩn Cisco CCNA 200-301 về Wireless Architectures & WLC. Kiến trúc Split-MAC dùng Lightweight AP kết nối về WLC qua CAPWAP tunnel (UDP 5246 Control / 5247 Data). FlexConnect cho phép chuyển mạch cục bộ tại chi nhánh khi mất kết nối WAN về WLC.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (wireless to an access point that is physically connected tothe network); B (a cable connectedto a physical switch on the network); C (a virtual switch that links to an access pointthatis physically connectedto...).",
+      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (wireless to an access point that is physically connected to the network); B (a cable connectedto a physical switch on the network); C (a virtual switch that links to an access pointthatis physically connectedto...).",
       "cli_or_formula": "CAPWAP Control: UDP 5246 (DTLS) | CAPWAP Data: UDP 5247"
     }
   },
@@ -18621,42 +18626,6 @@
     "exam_sources": [
       "ccnadumpt62026"
     ],
-    "source_file": "q_0150.png",
-    "meta": "Exam A, Q99",
-    "domain": "Security Fundamentals",
-    "topic": "AAA, VPN & Wireless Security",
-    "type": "Multiple Choice",
-    "question": "When a site-to-site VPN is configured, which IPsec mode provides encapsulation and encryption Of the entire original IP packet?",
-    "options": {
-      "A": "IPsec tunnel mode with AH",
-      "B": "IPsec tunnel mode with ESP",
-      "C": "IPsec transport mode with ESP",
-      "D": "IPsec transport mode with AH"
-    },
-    "correct_answer": "B",
-    "has_exhibit": false,
-    "is_drag_drop": false,
-    "is_custom_completed": false,
-    "image": "/images/ccnadumpt62026/q_0150.png",
-    "references": [
-      {
-        "title": "Cisco TACACS+ vs RADIUS Comparison",
-        "url": "https://www.cisco.com/c/en/us/support/docs/security-system/tacacs/13825-tacacs-radius-compare.html"
-      }
-    ],
-    "explanation": {
-      "summary": "WPA3 dùng SAE (Simultaneous Authentication of Equals) mang lại Perfect Forward Secrecy. TACACS+ (TCP 49) mã hóa toàn bộ gói và tách riêng AAA; RADIUS (UDP 1812/1813) gộp Authentication + Authorization và chỉ mã hóa mật khẩu.",
-      "why_correct": "Đáp án B (IPsec tunnel mode with ESP) chính xác theo chuẩn Cisco CCNA 200-301 về AAA, VPN & Wireless Security. WPA3 dùng SAE (Simultaneous Authentication of Equals) mang lại Perfect Forward Secrecy. TACACS+ (TCP 49) mã hóa toàn bộ gói và tách riêng AAA; RADIUS (UDP 1812/1813) gộp Authentication + Authorization và chỉ mã hóa mật khẩu.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (IPsec tunnel mode with AH); C (IPsec transport mode with ESP); D (IPsec transport mode with AH).",
-      "cli_or_formula": "aaa new-model\naaa authentication login default group tacacs+ local"
-    }
-  },
-  {
-    "id": "CCNA-0522",
-    "exam_source": "ccnadumpt62026",
-    "exam_sources": [
-      "ccnadumpt62026"
-    ],
     "source_file": "q_0156.png",
     "meta": "Exam A, Q406",
     "domain": "Network Fundamentals",
@@ -18688,7 +18657,7 @@
     }
   },
   {
-    "id": "CCNA-0523",
+    "id": "CCNA-0522",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -18724,7 +18693,7 @@
     }
   },
   {
-    "id": "CCNA-0524",
+    "id": "CCNA-0523",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -18760,7 +18729,7 @@
     }
   },
   {
-    "id": "CCNA-0525",
+    "id": "CCNA-0524",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -18796,7 +18765,7 @@
     }
   },
   {
-    "id": "CCNA-0526",
+    "id": "CCNA-0525",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -18832,7 +18801,7 @@
     }
   },
   {
-    "id": "CCNA-0527",
+    "id": "CCNA-0526",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -18868,7 +18837,7 @@
     }
   },
   {
-    "id": "CCNA-0528",
+    "id": "CCNA-0527",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -18899,7 +18868,7 @@
     }
   },
   {
-    "id": "CCNA-0529",
+    "id": "CCNA-0528",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -18935,7 +18904,7 @@
     }
   },
   {
-    "id": "CCNA-0530",
+    "id": "CCNA-0529",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -18966,7 +18935,7 @@
     }
   },
   {
-    "id": "CCNA-0531",
+    "id": "CCNA-0530",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19002,7 +18971,7 @@
     }
   },
   {
-    "id": "CCNA-0532",
+    "id": "CCNA-0531",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19038,7 +19007,7 @@
     }
   },
   {
-    "id": "CCNA-0533",
+    "id": "CCNA-0532",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19075,7 +19044,7 @@
     }
   },
   {
-    "id": "CCNA-0534",
+    "id": "CCNA-0533",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19111,7 +19080,7 @@
     }
   },
   {
-    "id": "CCNA-0535",
+    "id": "CCNA-0534",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19147,7 +19116,7 @@
     }
   },
   {
-    "id": "CCNA-0537",
+    "id": "CCNA-0536",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19182,7 +19151,7 @@
     }
   },
   {
-    "id": "CCNA-0538",
+    "id": "CCNA-0537",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19217,7 +19186,7 @@
     }
   },
   {
-    "id": "CCNA-0539",
+    "id": "CCNA-0538",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19253,7 +19222,7 @@
     }
   },
   {
-    "id": "CCNA-0540",
+    "id": "CCNA-0539",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19289,7 +19258,7 @@
     }
   },
   {
-    "id": "CCNA-0541",
+    "id": "CCNA-0540",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19325,7 +19294,7 @@
     }
   },
   {
-    "id": "CCNA-0542",
+    "id": "CCNA-0541",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19359,43 +19328,7 @@
     }
   },
   {
-    "id": "CCNA-0543",
-    "exam_source": "ccnadumpt62026",
-    "exam_sources": [
-      "ccnadumpt62026"
-    ],
-    "source_file": "q_0219.png",
-    "meta": "Exam A, Q137",
-    "domain": "Network Access",
-    "topic": "Wireless Architectures & WLC",
-    "type": "Multiple Choice",
-    "question": "What is the primary purpose Of the FlexConnect AP Mode?",
-    "options": {
-      "A": "to enable fast transition for the authenticated clients",
-      "B": "to enable local authentication only for a locally switched SSID",
-      "C": "to enable local switching between VLAN and SSID",
-      "D": "to enable central switching per SSID basis via 802_6Q trunking"
-    },
-    "correct_answer": "B",
-    "has_exhibit": false,
-    "is_drag_drop": false,
-    "is_custom_completed": false,
-    "image": "/images/ccnadumpt62026/q_0219.png",
-    "references": [
-      {
-        "title": "Cisco Wireless LAN Controller & CAPWAP Docs",
-        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/17-3/config-guide/b_wl_17_3_cg.html"
-      }
-    ],
-    "explanation": {
-      "summary": "Kiến trúc Split-MAC dùng Lightweight AP kết nối về WLC qua CAPWAP tunnel (UDP 5246 Control / 5247 Data). FlexConnect cho phép chuyển mạch cục bộ tại chi nhánh khi mất kết nối WAN về WLC.",
-      "why_correct": "Đáp án B (to enable local authentication only for a locally switched SSID) chính xác theo chuẩn Cisco CCNA 200-301 về Wireless Architectures & WLC. Kiến trúc Split-MAC dùng Lightweight AP kết nối về WLC qua CAPWAP tunnel (UDP 5246 Control / 5247 Data). FlexConnect cho phép chuyển mạch cục bộ tại chi nhánh khi mất kết nối WAN về WLC.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (to enable fast transition for the authenticated clients); C (to enable local switching between VLAN and SSID); D (to enable central switching per SSID basis via 802_6Q trunking).",
-      "cli_or_formula": "CAPWAP Control: UDP 5246 (DTLS) | CAPWAP Data: UDP 5247"
-    }
-  },
-  {
-    "id": "CCNA-0544",
+    "id": "CCNA-0542",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19431,7 +19364,7 @@
     }
   },
   {
-    "id": "CCNA-0545",
+    "id": "CCNA-0543",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19467,7 +19400,7 @@
     }
   },
   {
-    "id": "CCNA-0546",
+    "id": "CCNA-0544",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19503,7 +19436,7 @@
     }
   },
   {
-    "id": "CCNA-0547",
+    "id": "CCNA-0545",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19539,7 +19472,7 @@
     }
   },
   {
-    "id": "CCNA-0548",
+    "id": "CCNA-0546",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19574,7 +19507,7 @@
     }
   },
   {
-    "id": "CCNA-0549",
+    "id": "CCNA-0547",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19605,7 +19538,7 @@
     }
   },
   {
-    "id": "CCNA-0550",
+    "id": "CCNA-0548",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19640,7 +19573,7 @@
     }
   },
   {
-    "id": "CCNA-0551",
+    "id": "CCNA-0549",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19676,7 +19609,7 @@
     }
   },
   {
-    "id": "CCNA-0552",
+    "id": "CCNA-0550",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19707,7 +19640,7 @@
     }
   },
   {
-    "id": "CCNA-0553",
+    "id": "CCNA-0551",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19743,7 +19676,7 @@
     }
   },
   {
-    "id": "CCNA-0554",
+    "id": "CCNA-0552",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19774,7 +19707,7 @@
     }
   },
   {
-    "id": "CCNA-0555",
+    "id": "CCNA-0553",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19810,7 +19743,7 @@
     }
   },
   {
-    "id": "CCNA-0556",
+    "id": "CCNA-0554",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19846,7 +19779,7 @@
     }
   },
   {
-    "id": "CCNA-0557",
+    "id": "CCNA-0555",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19880,7 +19813,7 @@
     }
   },
   {
-    "id": "CCNA-0558",
+    "id": "CCNA-0556",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19916,7 +19849,7 @@
     }
   },
   {
-    "id": "CCNA-0559",
+    "id": "CCNA-0557",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19952,7 +19885,7 @@
     }
   },
   {
-    "id": "CCNA-0560",
+    "id": "CCNA-0558",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -19988,7 +19921,7 @@
     }
   },
   {
-    "id": "CCNA-0561",
+    "id": "CCNA-0559",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20023,7 +19956,7 @@
     }
   },
   {
-    "id": "CCNA-0562",
+    "id": "CCNA-0560",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20059,43 +19992,7 @@
     }
   },
   {
-    "id": "CCNA-0563",
-    "exam_source": "ccnadumpt62026",
-    "exam_sources": [
-      "ccnadumpt62026"
-    ],
-    "source_file": "q_0294.png",
-    "meta": "Exam A, Q369",
-    "domain": "Network Fundamentals",
-    "topic": "Network Devices & Topologies",
-    "type": "Multiple Choice",
-    "question": "What is the purpose Of the service-set identifier?",
-    "options": {
-      "A": "It identifies a wireless network for a mobile device to connect.",
-      "B": "It identifies the wired network to which a network device is connected_",
-      "C": "It identifies the wireless network to which an application must connect.",
-      "D": "It identifies the wired network to which a user device is connected_"
-    },
-    "correct_answer": "B",
-    "has_exhibit": false,
-    "is_drag_drop": false,
-    "is_custom_completed": false,
-    "image": "/images/ccnadumpt62026/q_0294.png",
-    "references": [
-      {
-        "title": "Cisco CCNA 200-301 Official Exam Topics",
-        "url": "https://learningnetwork.cisco.com/s/ccna-exam-topics"
-      }
-    ],
-    "explanation": {
-      "summary": "Kiến thức nền tảng về thiết bị mạng Cisco (Router, Switch, Firewall, WLC), mô hình phân tầng (2-tier, 3-tier, Spine-Leaf) và nguyên lý vận hành mạng doanh nghiệp.",
-      "why_correct": "Đáp án B (It identifies the wired network to which a network device is connected_) chính xác theo chuẩn Cisco CCNA 200-301 về Network Devices & Topologies. Kiến thức nền tảng về thiết bị mạng Cisco (Router, Switch, Firewall, WLC), mô hình phân tầng (2-tier, 3-tier, Spine-Leaf) và nguyên lý vận hành mạng doanh nghiệp.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (It identifies a wireless network for a mobile device to connect.); C (It identifies the wireless network to which an application must connect.); D (It identifies the wired network to which a user device is connected_).",
-      "cli_or_formula": "show version\nshow interfaces status"
-    }
-  },
-  {
-    "id": "CCNA-0564",
+    "id": "CCNA-0561",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20130,7 +20027,7 @@
     }
   },
   {
-    "id": "CCNA-0565",
+    "id": "CCNA-0562",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20166,7 +20063,7 @@
     }
   },
   {
-    "id": "CCNA-0566",
+    "id": "CCNA-0563",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20202,7 +20099,7 @@
     }
   },
   {
-    "id": "CCNA-0568",
+    "id": "CCNA-0565",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20237,7 +20134,7 @@
     }
   },
   {
-    "id": "CCNA-0569",
+    "id": "CCNA-0566",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20273,7 +20170,7 @@
     }
   },
   {
-    "id": "CCNA-0570",
+    "id": "CCNA-0567",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20309,7 +20206,7 @@
     }
   },
   {
-    "id": "CCNA-0571",
+    "id": "CCNA-0568",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20345,7 +20242,7 @@
     }
   },
   {
-    "id": "CCNA-0572",
+    "id": "CCNA-0569",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20376,7 +20273,7 @@
     }
   },
   {
-    "id": "CCNA-0573",
+    "id": "CCNA-0570",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20407,7 +20304,7 @@
     }
   },
   {
-    "id": "CCNA-0574",
+    "id": "CCNA-0571",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20443,7 +20340,7 @@
     }
   },
   {
-    "id": "CCNA-0575",
+    "id": "CCNA-0572",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20479,7 +20376,7 @@
     }
   },
   {
-    "id": "CCNA-0576",
+    "id": "CCNA-0573",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20513,7 +20410,7 @@
     }
   },
   {
-    "id": "CCNA-0577",
+    "id": "CCNA-0574",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20547,7 +20444,7 @@
     }
   },
   {
-    "id": "CCNA-0578",
+    "id": "CCNA-0575",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20583,7 +20480,7 @@
     }
   },
   {
-    "id": "CCNA-0579",
+    "id": "CCNA-0576",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20619,7 +20516,7 @@
     }
   },
   {
-    "id": "CCNA-0580",
+    "id": "CCNA-0577",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20655,7 +20552,7 @@
     }
   },
   {
-    "id": "CCNA-0581",
+    "id": "CCNA-0578",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20691,7 +20588,7 @@
     }
   },
   {
-    "id": "CCNA-0582",
+    "id": "CCNA-0579",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20722,7 +20619,7 @@
     }
   },
   {
-    "id": "CCNA-0583",
+    "id": "CCNA-0580",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20757,7 +20654,7 @@
     }
   },
   {
-    "id": "CCNA-0584",
+    "id": "CCNA-0581",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20793,7 +20690,7 @@
     }
   },
   {
-    "id": "CCNA-0585",
+    "id": "CCNA-0582",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20828,7 +20725,7 @@
     }
   },
   {
-    "id": "CCNA-0586",
+    "id": "CCNA-0583",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20864,7 +20761,7 @@
     }
   },
   {
-    "id": "CCNA-0587",
+    "id": "CCNA-0584",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20900,7 +20797,7 @@
     }
   },
   {
-    "id": "CCNA-0588",
+    "id": "CCNA-0585",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20931,7 +20828,7 @@
     }
   },
   {
-    "id": "CCNA-0589",
+    "id": "CCNA-0586",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -20967,7 +20864,7 @@
     }
   },
   {
-    "id": "CCNA-0590",
+    "id": "CCNA-0587",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21003,7 +20900,7 @@
     }
   },
   {
-    "id": "CCNA-0591",
+    "id": "CCNA-0588",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21039,7 +20936,7 @@
     }
   },
   {
-    "id": "CCNA-0592",
+    "id": "CCNA-0589",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21074,7 +20971,7 @@
     }
   },
   {
-    "id": "CCNA-0593",
+    "id": "CCNA-0590",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21110,7 +21007,7 @@
     }
   },
   {
-    "id": "CCNA-0594",
+    "id": "CCNA-0591",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21146,7 +21043,7 @@
     }
   },
   {
-    "id": "CCNA-0595",
+    "id": "CCNA-0592",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21182,7 +21079,7 @@
     }
   },
   {
-    "id": "CCNA-0596",
+    "id": "CCNA-0593",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21218,7 +21115,7 @@
     }
   },
   {
-    "id": "CCNA-0597",
+    "id": "CCNA-0594",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21254,7 +21151,7 @@
     }
   },
   {
-    "id": "CCNA-0598",
+    "id": "CCNA-0595",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21290,7 +21187,7 @@
     }
   },
   {
-    "id": "CCNA-0599",
+    "id": "CCNA-0596",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21326,7 +21223,7 @@
     }
   },
   {
-    "id": "CCNA-0600",
+    "id": "CCNA-0597",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21362,7 +21259,7 @@
     }
   },
   {
-    "id": "CCNA-0601",
+    "id": "CCNA-0598",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21398,7 +21295,7 @@
     }
   },
   {
-    "id": "CCNA-0602",
+    "id": "CCNA-0599",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21434,7 +21331,7 @@
     }
   },
   {
-    "id": "CCNA-0603",
+    "id": "CCNA-0600",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21470,7 +21367,7 @@
     }
   },
   {
-    "id": "CCNA-0604",
+    "id": "CCNA-0601",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21501,7 +21398,7 @@
     }
   },
   {
-    "id": "CCNA-0605",
+    "id": "CCNA-0602",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21537,7 +21434,7 @@
     }
   },
   {
-    "id": "CCNA-0606",
+    "id": "CCNA-0603",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21573,7 +21470,7 @@
     }
   },
   {
-    "id": "CCNA-0607",
+    "id": "CCNA-0604",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21609,7 +21506,7 @@
     }
   },
   {
-    "id": "CCNA-0608",
+    "id": "CCNA-0605",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21644,7 +21541,7 @@
     }
   },
   {
-    "id": "CCNA-0609",
+    "id": "CCNA-0606",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21680,7 +21577,7 @@
     }
   },
   {
-    "id": "CCNA-0610",
+    "id": "CCNA-0607",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21716,7 +21613,7 @@
     }
   },
   {
-    "id": "CCNA-0611",
+    "id": "CCNA-0608",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21749,7 +21646,7 @@
     }
   },
   {
-    "id": "CCNA-0612",
+    "id": "CCNA-0609",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21785,7 +21682,7 @@
     }
   },
   {
-    "id": "CCNA-0613",
+    "id": "CCNA-0610",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21816,7 +21713,7 @@
     }
   },
   {
-    "id": "CCNA-0614",
+    "id": "CCNA-0611",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21847,43 +21744,7 @@
     }
   },
   {
-    "id": "CCNA-0615",
-    "exam_source": "ccnadumpt62026",
-    "exam_sources": [
-      "ccnadumpt62026"
-    ],
-    "source_file": "q_0490.png",
-    "meta": "Exam A, Q122",
-    "domain": "IP Connectivity",
-    "topic": "FHRP (HSRP / VRRP / GLBP)",
-    "type": "Multiple Choice",
-    "question": "What is a function Of the core and distribution layers in a collapsed-core architecture?",
-    "options": {
-      "A": "The core and distribution layers are deployed on two different devices to enable failover O",
-      "B": "The router operates on a single device or a redundant pair.",
-      "C": "The router must use IPvdand IP'S addresses at Layer 3",
-      "D": "The router can support HSRP for Layer 2 redundancy in an IPv6 network"
-    },
-    "correct_answer": "D",
-    "has_exhibit": false,
-    "is_drag_drop": false,
-    "is_custom_completed": false,
-    "image": "/images/ccnadumpt62026/q_0490.png",
-    "references": [
-      {
-        "title": "Cisco FHRP Configuration Guide",
-        "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipapp_fhrp/configuration/xe-16/fhp-xe-16-book.html"
-      }
-    ],
-    "explanation": {
-      "summary": "FHRP (HSRP/VRRP/GLBP) tạo Default Gateway dự phòng bằng Virtual IP & Virtual MAC. HSRP (Cisco) có Priority mặc định 100, cần lệnh `preempt` để router priority cao hơn giành lại vai trò Active.",
-      "why_correct": "Đáp án D (The router can support HSRP for Layer 2 redundancy in an IPv6 network) chính xác theo chuẩn Cisco CCNA 200-301 về FHRP (HSRP / VRRP / GLBP). FHRP (HSRP/VRRP/GLBP) tạo Default Gateway dự phòng bằng Virtual IP & Virtual MAC. HSRP (Cisco) có Priority mặc định 100, cần lệnh `preempt` để router priority cao hơn giành lại vai trò Active.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (The core and distribution layers are deployed on two different devices to e...); B (The router operates on a single device or a redundant pair.); C (The router must use IPvdand IP'S addresses at Layer 3).",
-      "cli_or_formula": "standby 10 ip 192.168.1.1\nstandby 10 priority 110\nstandby 10 preempt\nshow standby brief"
-    }
-  },
-  {
-    "id": "CCNA-0616",
+    "id": "CCNA-0612",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21917,7 +21778,7 @@
     }
   },
   {
-    "id": "CCNA-0617",
+    "id": "CCNA-0613",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21953,7 +21814,7 @@
     }
   },
   {
-    "id": "CCNA-0618",
+    "id": "CCNA-0614",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -21987,7 +21848,7 @@
     }
   },
   {
-    "id": "CCNA-0619",
+    "id": "CCNA-0615",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22023,7 +21884,7 @@
     }
   },
   {
-    "id": "CCNA-0620",
+    "id": "CCNA-0616",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22059,7 +21920,7 @@
     }
   },
   {
-    "id": "CCNA-0621",
+    "id": "CCNA-0617",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22095,7 +21956,7 @@
     }
   },
   {
-    "id": "CCNA-0622",
+    "id": "CCNA-0618",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22131,7 +21992,7 @@
     }
   },
   {
-    "id": "CCNA-0623",
+    "id": "CCNA-0619",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22167,7 +22028,7 @@
     }
   },
   {
-    "id": "CCNA-0624",
+    "id": "CCNA-0620",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22203,7 +22064,7 @@
     }
   },
   {
-    "id": "CCNA-0625",
+    "id": "CCNA-0621",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22238,7 +22099,7 @@
     }
   },
   {
-    "id": "CCNA-0626",
+    "id": "CCNA-0622",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22272,7 +22133,7 @@
     }
   },
   {
-    "id": "CCNA-0627",
+    "id": "CCNA-0623",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22306,7 +22167,7 @@
     }
   },
   {
-    "id": "CCNA-0628",
+    "id": "CCNA-0624",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22342,7 +22203,7 @@
     }
   },
   {
-    "id": "CCNA-0629",
+    "id": "CCNA-0625",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22373,7 +22234,7 @@
     }
   },
   {
-    "id": "CCNA-0630",
+    "id": "CCNA-0626",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22408,7 +22269,7 @@
     }
   },
   {
-    "id": "CCNA-0631",
+    "id": "CCNA-0627",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22443,43 +22304,7 @@
     }
   },
   {
-    "id": "CCNA-0632",
-    "exam_source": "ccnadumpt62026",
-    "exam_sources": [
-      "ccnadumpt62026"
-    ],
-    "source_file": "q_0536.png",
-    "meta": "Exam A, Q364",
-    "domain": "Automation and Programmability",
-    "topic": "SDN & Cisco DNA Center",
-    "type": "Multiple Choice",
-    "question": "What is a functionality Of the control plane in the network?",
-    "options": {
-      "A": "it looks up an egress interface in the forwarding information base.",
-      "B": "It exchanges topology information with other routers.",
-      "C": "It provides CLI access to the network device_",
-      "D": "It forwards traffic to the next hop_"
-    },
-    "correct_answer": "B",
-    "has_exhibit": false,
-    "is_drag_drop": false,
-    "is_custom_completed": false,
-    "image": "/images/ccnadumpt62026/q_0536.png",
-    "references": [
-      {
-        "title": "Cisco DNA Center Platform Docs",
-        "url": "https://developer.cisco.com/docs/dna-center/"
-      }
-    ],
-    "explanation": {
-      "summary": "Kiến trúc SDN tách Control Plane lên Controller tập trung (như Cisco DNA Center), giao tiếp Southbound (NETCONF/RESTCONF/OpenFlow) xuống thiết bị và Northbound REST API cho ứng dụng.",
-      "why_correct": "Đáp án B (It exchanges topology information with other routers.) chính xác theo chuẩn Cisco CCNA 200-301 về SDN & Cisco DNA Center. Kiến trúc SDN tách Control Plane lên Controller tập trung (như Cisco DNA Center), giao tiếp Southbound (NETCONF/RESTCONF/OpenFlow) xuống thiết bị và Northbound REST API cho ứng dụng.",
-      "why_others_wrong": "Các lựa chọn còn lại không đúng yêu cầu câu hỏi: A (it looks up an egress interface in the forwarding information base.); C (It provides CLI access to the network device_); D (It forwards traffic to the next hop_).",
-      "cli_or_formula": "Intent-Based Networking: Underlay (IP/IS-IS/OSPF) + Overlay (VXLAN/LISP)"
-    }
-  },
-  {
-    "id": "CCNA-0633",
+    "id": "CCNA-0628",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22513,7 +22338,7 @@
     }
   },
   {
-    "id": "CCNA-0634",
+    "id": "CCNA-0629",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
@@ -22548,7 +22373,7 @@
     }
   },
   {
-    "id": "CCNA-0635",
+    "id": "CCNA-0630",
     "exam_source": "ccnadumpt62026",
     "exam_sources": [
       "ccnadumpt62026"
