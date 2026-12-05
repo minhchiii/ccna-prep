@@ -313,9 +313,9 @@ export default function ExamView({
               <Calculator className="h-3.5 w-3.5" />
               Calculator
             </button>
-            {q.image && (q.has_exhibit || q.is_drag_drop) && (
+            {q.exhibit_image && (
               <button
-                onClick={() => onOpenImage(resolveAsset(q.image), `Item ${index + 1} — Exhibit`)}
+                onClick={() => onOpenImage(resolveAsset(q.exhibit_image), `Item ${index + 1} — Exhibit`)}
                 className="inline-flex items-center gap-1 rounded border border-[#004a7c] bg-[#004a7c] px-2.5 py-1 font-medium text-white"
               >
                 <ImageIcon className="h-3.5 w-3.5" />
@@ -373,11 +373,11 @@ export default function ExamView({
               {q.question}
             </div>
 
-            {q.image && (q.has_exhibit || q.is_drag_drop) && (
+            {q.exhibit_image && (
               <img
-                src={resolveAsset(q.image)}
+                src={resolveAsset(q.exhibit_image)}
                 alt={q.id}
-                onClick={() => onOpenImage(resolveAsset(q.image), `Item ${index + 1}`)}
+                onClick={() => onOpenImage(resolveAsset(q.exhibit_image), `Item ${index + 1}`)}
                 className="max-h-80 cursor-zoom-in rounded border border-slate-300 bg-white object-contain dark:border-slate-700"
               />
             )}

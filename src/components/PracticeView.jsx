@@ -173,8 +173,8 @@ export default function PracticeView({
             {q.question}
           </div>
 
-          {/* Exhibit / Drag & Drop Original Image Preview */}
-          {q.image && (q.has_exhibit || q.is_drag_drop || q.is_custom_completed) && (
+          {/* Exhibit / Drag & Drop Spoiler-Free Diagram Preview */}
+          {q.exhibit_image && (
             <div className="rounded border border-slate-300 bg-slate-50 p-3 dark:border-slate-700 dark:bg-slate-800/50">
               <div className="mb-2 flex items-center justify-between text-xs">
                 <span className="font-semibold text-slate-700 dark:text-slate-300">
@@ -190,7 +190,7 @@ export default function PracticeView({
                     {showExhibitInline ? "Thu gọn" : "Hiện ảnh"}
                   </button>
                   <button
-                    onClick={() => onOpenImage(resolveAsset(q.image), `${q.id} — Exhibit`)}
+                    onClick={() => onOpenImage(resolveAsset(q.exhibit_image), `${q.id} — Exhibit`)}
                     className="font-semibold text-[#0066a1] hover:underline dark:text-sky-400"
                   >
                     Phóng to ↗
@@ -199,9 +199,9 @@ export default function PracticeView({
               </div>
               {showExhibitInline && (
                 <img
-                  src={resolveAsset(q.image)}
+                  src={resolveAsset(q.exhibit_image)}
                   alt={q.id}
-                  onClick={() => onOpenImage(resolveAsset(q.image), `${q.id} — Exhibit`)}
+                  onClick={() => onOpenImage(resolveAsset(q.exhibit_image), `${q.id} — Exhibit`)}
                   className="max-h-96 cursor-zoom-in rounded border border-slate-300 bg-white object-contain dark:border-slate-700"
                 />
               )}
