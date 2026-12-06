@@ -269,7 +269,7 @@ export default function ReviewSearchView({
                 Chưa có câu hỏi nào trong mục này.
               </div>
             ) : (
-              activeList.map((q) => (
+              activeList.map((q, idx) => (
                 <div
                   key={q.id}
                   className="rounded border border-slate-300 bg-white p-4 shadow-xs dark:border-slate-700 dark:bg-slate-900"
@@ -289,7 +289,7 @@ export default function ReviewSearchView({
                         </button>
                       )}
                       <button
-                        onClick={() => onStartPractice([q])}
+                        onClick={() => onStartPractice(activeList, idx)}
                         className="rounded bg-sky-100 px-2 py-0.5 font-semibold text-[#004a7c] hover:bg-sky-200 dark:bg-sky-900/40 dark:text-sky-300"
                       >
                         Làm câu này →

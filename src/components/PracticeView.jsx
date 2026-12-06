@@ -1,5 +1,6 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import FormattedText from "./FormattedText";
+import QuestionTrackerPanel from "./QuestionTrackerPanel";
 import {
   ChevronLeft,
   ChevronRight,
@@ -14,11 +15,16 @@ import {
   Eye,
   StickyNote,
   ArrowLeft,
+  Grid,
+  RotateCcw,
+  FastForward,
+  Circle,
 } from "lucide-react";
 import { resolveAsset } from "../utils/assets";
 
 export default function PracticeView({
   questions,
+  initialIndex = 0,
   progress,
   onRecordAnswer,
   onToggleBookmark,
@@ -27,18 +33,23 @@ export default function PracticeView({
   onOpenImage,
   onExit,
 }) {
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(initialIndex || 0);
   const [selected, setSelected] = useState([]);
   const [revealed, setRevealed] = useState(false);
   const [showExhibitInline, setShowExhibitInline] = useState(true);
+  const [showSidebarDesktop, setShowSidebarDesktop] = useState(true);
+  const [showMobileTracker, setShowMobileTracker] = useState(false);
+  const canvasRef = useRef(null);
 
   const q = questions[index];
 
   useEffect(() => {
-    setIndex(0);
-    setSelected([]);
-    setRevealed(false);
-  }, [questions]);
+    const safeIdx =
+      typeof initialIndex === "number" && initialIndex >= 0 && initialIndex < questions.length
+        ? initialIndex
+        : 0;
+    setIndex(safeIdx);
+  }, [questions, initialIndex]);
 
   useEffect(() => {
     if (!q) return;
@@ -49,6 +60,9 @@ export default function PracticeView({
     } else {
       setSelected([]);
       setRevealed(false);
+    }
+    if (canvasRef.current) {
+      canvasRef.current.scrollTo({ top: 0, behavior: "smooth" });
     }
   }, [index, q?.id]);
 
@@ -73,6 +87,7 @@ export default function PracticeView({
     /choose\s+(two|three|four|2|3|4)/i.test(q.question || "");
   const isBookmarked = Boolean(progress.bookmarks[q.id]);
   const noteVal = progress.notes[q.id] || "";
+  const savedAns = progress.answers[q.id];
 
   const handleSelectOption = (key) => {
     if (revealed) return;
@@ -99,10 +114,34 @@ export default function PracticeView({
     setRevealed(true);
   };
 
+  const handleRetryCurrent = () => {
+    setSelected([]);
+    setRevealed(false);
+  };
+
+  const handleNextUnanswered = () => {
+    const nextAfter = questions.findIndex(
+      (item, idx) => idx > index && !progress.answers[item.id]?.selected
+    );
+    if (nextAfter >= 0) {
+      setIndex(nextAfter);
+      return;
+    }
+    const firstFromTop = questions.findIndex((item) => !progress.answers[item.id]?.selected);
+    if (firstFromTop >= 0) {
+      setIndex(firstFromTop);
+    }
+  };
+
+  const answeredTotal = questions.reduce(
+    (acc, item) => acc + (progress.answers[item.id]?.selected ? 1 : 0),
+    0
+  );
+
   return (
-    <div className="mx-auto flex min-h-[calc(100vh-64px)] max-w-6xl flex-col p-3 md:p-5">
-      {/* Pearson VUE Window Frame */}
-      <div className="flex flex-1 flex-col overflow-hidden rounded border border-slate-400 bg-white shadow-md dark:border-slate-700 dark:bg-slate-900">
+    <div className="mx-auto flex min-h-[calc(100vh-64px)] max-w-7xl gap-4 p-3 md:p-5">
+      {/* Left/Main Pearson VUE Window Frame */}
+      <div className="flex min-w-0 flex-1 flex-col overflow-hidden rounded border border-slate-400 bg-white shadow-md dark:border-slate-700 dark:bg-slate-900">
         {/* Top Pearson VUE Sub-header */}
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-300 bg-[#e8f0f7] px-4 py-2 text-xs dark:border-slate-700 dark:bg-slate-800">
           <div className="flex flex-wrap items-center gap-2">
@@ -116,17 +155,33 @@ export default function PracticeView({
             <span className="font-bold text-[#004a7c] dark:text-sky-300">
               Item {index + 1} of {questions.length}
             </span>
-            <span className="rounded bg-white px-2 py-0.5 font-mono text-slate-600 dark:bg-slate-900 dark:text-slate-300">
-              {q.id} • {q.domain} → {q.topic}
-            </span>
-            {q.exam_sources && (
-              <span className="hidden rounded bg-sky-100 px-2 py-0.5 font-mono text-[11px] text-sky-900 sm:inline-block dark:bg-sky-900/40 dark:text-sky-200">
-                {q.exam_sources.join(" + ")}
+
+            {/* Current Question Status Badge */}
+            {savedAns?.selected ? (
+              savedAns.correct ? (
+                <span className="inline-flex items-center gap-1 rounded bg-emerald-100 px-2 py-0.5 font-semibold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+                  <CheckCircle2 className="h-3.5 w-3.5" />
+                  Đã làm đúng ({savedAns.selected})
+                </span>
+              ) : (
+                <span className="inline-flex items-center gap-1 rounded bg-rose-100 px-2 py-0.5 font-semibold text-rose-800 dark:bg-rose-950/60 dark:text-rose-300">
+                  <XCircle className="h-3.5 w-3.5" />
+                  Đã làm sai ({savedAns.selected})
+                </span>
+              )
+            ) : (
+              <span className="inline-flex items-center gap-1 rounded bg-slate-200/80 px-2 py-0.5 font-medium text-slate-700 dark:bg-slate-700 dark:text-slate-300">
+                <Circle className="h-3 w-3" />
+                Chưa làm
               </span>
             )}
+
+            <span className="hidden rounded bg-white px-2 py-0.5 font-mono text-slate-600 md:inline-block dark:bg-slate-900 dark:text-slate-300">
+              {q.id} • {q.domain} → {q.topic}
+            </span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
             <label className="inline-flex cursor-pointer items-center gap-1.5 rounded border border-slate-300 bg-white px-2.5 py-1 font-medium text-slate-700 hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200">
               <input
                 type="checkbox"
@@ -135,14 +190,14 @@ export default function PracticeView({
                 className="accent-[#004a7c]"
               />
               <Bookmark className={`h-3.5 w-3.5 ${isBookmarked ? "fill-amber-500 text-amber-500" : ""}`} />
-              Mark / Lưu câu
+              Mark
             </label>
             <button
               onClick={onOpenCalculator}
               className="inline-flex items-center gap-1 rounded border border-slate-300 bg-white px-2.5 py-1 font-medium text-slate-700 hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200"
             >
               <Calculator className="h-3.5 w-3.5" />
-              Calculator
+              <span className="hidden sm:inline">Calculator</span>
             </button>
             {q.image && (
               <button
@@ -153,11 +208,35 @@ export default function PracticeView({
                 Xem ảnh gốc
               </button>
             )}
+
+            {/* Mobile Tracker Toggle */}
+            <button
+              type="button"
+              onClick={() => setShowMobileTracker(true)}
+              className="inline-flex items-center gap-1 rounded border border-slate-400 bg-white px-2.5 py-1 font-semibold text-[#004a7c] lg:hidden dark:border-slate-600 dark:bg-slate-700 dark:text-sky-300"
+            >
+              <Grid className="h-3.5 w-3.5" />
+              Bảng câu ({answeredTotal}/{questions.length})
+            </button>
+
+            {/* Desktop Sidebar Toggle */}
+            <button
+              type="button"
+              onClick={() => setShowSidebarDesktop((v) => !v)}
+              className="hidden items-center gap-1 rounded border border-slate-400 bg-white px-2.5 py-1 font-semibold text-[#004a7c] hover:bg-slate-50 lg:inline-flex dark:border-slate-600 dark:bg-slate-700 dark:text-sky-300"
+            >
+              <Grid className="h-3.5 w-3.5" />
+              {showSidebarDesktop ? "Ẩn bảng câu" : `Bảng câu (${answeredTotal}/${questions.length})`}
+            </button>
           </div>
         </div>
 
         {/* Main Pearson VUE Question Canvas */}
-        <div className="flex-1 space-y-5 overflow-y-auto p-5 md:p-7">
+        <div ref={canvasRef} className="flex-1 space-y-5 overflow-y-auto p-5 md:p-7">
+          <div className="text-xs font-mono text-slate-500 md:hidden dark:text-slate-400">
+            {q.id} • {q.domain} → {q.topic}
+          </div>
+
           {q.is_custom_completed && (
             <div className="flex items-start gap-2.5 rounded border border-violet-300 bg-violet-50 px-3.5 py-2.5 text-xs text-violet-900 dark:border-violet-800 dark:bg-violet-950/40 dark:text-violet-200">
               <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-violet-600 dark:text-violet-400" />
@@ -170,7 +249,7 @@ export default function PracticeView({
           )}
 
           {/* Question Stem */}
-          <div className="text-[15px] leading-relaxed font-medium text-slate-900 md:text-base dark:text-slate-100">
+          <div className="whitespace-pre-line text-[15px] leading-relaxed font-medium text-slate-900 md:text-base dark:text-slate-100">
             {q.question}
           </div>
 
@@ -210,7 +289,7 @@ export default function PracticeView({
           )}
 
           {/* Answer Options */}
-          {optionKeys.length > 0 && (
+          {optionKeys.length > 0 && !q.is_drag_drop && (
             <div className="space-y-2.5">
               {optionKeys.map((key) => {
                 const isSel = selected.includes(key);
@@ -249,7 +328,7 @@ export default function PracticeView({
                     <span className="font-mono text-sm font-bold text-slate-700 dark:text-slate-300">
                       {key}.
                     </span>
-                    <span className="flex-1 text-sm leading-relaxed text-slate-900 dark:text-slate-100">
+                    <span className="flex-1 whitespace-pre-line text-sm leading-relaxed text-slate-900 dark:text-slate-100">
                       {q.options[key]}
                     </span>
                     {revealed && isCorrectOpt && (
@@ -264,9 +343,9 @@ export default function PracticeView({
             </div>
           )}
 
-          {/* Action buttons before reveal */}
+          {/* Action buttons */}
           <div className="flex flex-wrap items-center gap-3">
-            {isMulti && !revealed && (
+            {isMulti && !revealed && !q.is_drag_drop && (
               <button
                 onClick={() => submitSelection(selected)}
                 disabled={selected.length === 0}
@@ -284,6 +363,16 @@ export default function PracticeView({
                 Show Answer
               </button>
             )}
+            {revealed && !q.is_drag_drop && (
+              <button
+                type="button"
+                onClick={handleRetryCurrent}
+                className="inline-flex items-center gap-1.5 rounded border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                Làm lại câu này
+              </button>
+            )}
           </div>
 
           {/* Pearson VUE Yellow-tint Answer + Detailed Explanation Box */}
@@ -293,7 +382,7 @@ export default function PracticeView({
                 <div className="text-sm font-bold text-slate-900 dark:text-white">
                   Đáp án đúng:{" "}
                   <span className="rounded bg-emerald-600 px-2 py-0.5 font-mono text-white">
-                    {q.correct_answer || "Xem ảnh gốc"}
+                    {q.correct_answer || "Xem giải thích & ảnh gốc"}
                   </span>
                 </div>
                 <span className="text-xs text-slate-500 dark:text-slate-400">
@@ -318,7 +407,7 @@ export default function PracticeView({
                 {q.explanation?.why_others_wrong && (
                   <div className="rounded border border-slate-200 bg-slate-100/90 p-3 text-slate-800 dark:border-slate-700 dark:bg-slate-900/70 dark:text-slate-300">
                     <div className="mb-1.5 font-semibold text-slate-900 dark:text-slate-100">
-                      ✗ Phân tích & loại trừ các đáp án sai:
+                      ✗ Phân tích &amp; loại trừ các đáp án sai:
                     </div>
                     <FormattedText text={q.explanation.why_others_wrong} />
                   </div>
@@ -379,7 +468,7 @@ export default function PracticeView({
 
         {/* Pearson VUE Bottom Navigation Bar */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-300 bg-[#e8f0f7] px-4 py-2.5 dark:border-slate-700 dark:bg-slate-800">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <button
               onClick={() => setIndex((i) => Math.max(0, i - 1))}
               disabled={index === 0}
@@ -396,6 +485,16 @@ export default function PracticeView({
               Next
               <ChevronRight className="h-4 w-4" />
             </button>
+            {answeredTotal < questions.length && (
+              <button
+                type="button"
+                onClick={handleNextUnanswered}
+                className="inline-flex items-center gap-1 rounded border border-amber-500 bg-amber-400/90 px-3 py-1.5 text-xs font-bold text-slate-950 hover:bg-amber-400"
+              >
+                <FastForward className="h-3.5 w-3.5" />
+                Tới câu chưa làm
+              </button>
+            )}
           </div>
 
           <div className="flex items-center gap-2 text-xs">
@@ -415,6 +514,35 @@ export default function PracticeView({
           </div>
         </div>
       </div>
+
+      {/* Right Sticky Question Tracker Sidebar (Desktop) */}
+      {showSidebarDesktop && (
+        <aside className="sticky top-16 hidden h-[calc(100vh-88px)] w-80 shrink-0 overflow-hidden rounded border border-slate-400 bg-white shadow-md lg:block dark:border-slate-700 dark:bg-slate-900">
+          <QuestionTrackerPanel
+            mode="practice"
+            questions={questions}
+            currentIndex={index}
+            onSelectIndex={setIndex}
+            progress={progress}
+          />
+        </aside>
+      )}
+
+      {/* Mobile Drawer Question Tracker */}
+      {showMobileTracker && (
+        <div className="fixed inset-0 z-50 flex justify-end bg-black/50 lg:hidden">
+          <div className="h-full w-full max-w-sm bg-white shadow-2xl dark:bg-slate-900">
+            <QuestionTrackerPanel
+              mode="practice"
+              questions={questions}
+              currentIndex={index}
+              onSelectIndex={setIndex}
+              progress={progress}
+              onCloseMobile={() => setShowMobileTracker(false)}
+            />
+          </div>
+        </div>
+      )}
     </div>
   );
 }

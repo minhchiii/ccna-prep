@@ -23,6 +23,7 @@ export default function App() {
   const [progress, setProgress] = useState(() => loadProgress());
   const [view, setView] = useState("dashboard"); // dashboard | practice | exam | knowledge | review
   const [practiceList, setPracticeList] = useState(questionsData);
+  const [practiceStartIndex, setPracticeStartIndex] = useState(0);
   const [reviewInitialTab, setReviewInitialTab] = useState("search");
   const [calcOpen, setCalcOpen] = useState(false);
   const [lightbox, setLightbox] = useState({ src: null, alt: "" });
@@ -82,8 +83,15 @@ export default function App() {
     }));
   };
 
-  const startPractice = (list) => {
-    setPracticeList(list && list.length ? list : questionsData);
+  const startPractice = (list, targetIndex = null) => {
+    const finalList = list && list.length ? list : questionsData;
+    setPracticeList(finalList);
+    if (typeof targetIndex === "number" && targetIndex >= 0 && targetIndex < finalList.length) {
+      setPracticeStartIndex(targetIndex);
+    } else {
+      const firstUnanswered = finalList.findIndex((q) => !progress.answers[q.id]?.selected);
+      setPracticeStartIndex(firstUnanswered >= 0 ? firstUnanswered : 0);
+    }
     setView("practice");
   };
 
@@ -187,6 +195,7 @@ export default function App() {
         {view === "practice" && (
           <PracticeView
             questions={practiceList}
+            initialIndex={practiceStartIndex}
             progress={progress}
             onRecordAnswer={handleRecordAnswer}
             onToggleBookmark={handleToggleBookmark}
@@ -199,6 +208,8 @@ export default function App() {
         {view === "exam" && (
           <ExamView
             questions={questionsData}
+            progress={progress}
+            onToggleBookmark={handleToggleBookmark}
             onSaveExamResult={handleSaveExamResult}
             onOpenCalculator={() => setCalcOpen(true)}
             onOpenImage={(src, alt) => setLightbox({ src, alt })}
