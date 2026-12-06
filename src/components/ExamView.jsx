@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo } from "react";
+import FormattedText from "./FormattedText";
 import {
   Clock,
   Flag,
@@ -231,9 +232,21 @@ export default function ExamView({
                       Bạn chọn: <b>{sel || "(Chưa chọn)"}</b> | Đáp án đúng:{" "}
                       <b className="text-emerald-700 dark:text-emerald-400">{q.correct_answer}</b>
                     </div>
-                    <p className="mt-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
-                      {q.explanation?.why_correct || q.explanation?.summary}
-                    </p>
+                    <div className="mt-2.5 space-y-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
+                      {q.explanation?.summary && <FormattedText text={q.explanation.summary} />}
+                      {q.explanation?.why_correct && (
+                        <div className="rounded bg-emerald-50/90 p-2 text-emerald-950 dark:bg-emerald-950/35 dark:text-emerald-200">
+                          <div className="mb-1 font-semibold">✓ Lý do đáp án đúng:</div>
+                          <FormattedText text={q.explanation.why_correct} />
+                        </div>
+                      )}
+                      {q.explanation?.why_others_wrong && (
+                        <div className="rounded bg-slate-100 p-2 text-slate-800 dark:bg-slate-900/70 dark:text-slate-300">
+                          <div className="mb-1 font-semibold">✗ Loại trừ đáp án sai:</div>
+                          <FormattedText text={q.explanation.why_others_wrong} />
+                        </div>
+                      )}
+                    </div>
                     {q.references?.[0] && (
                       <a
                         href={q.references[0].url}

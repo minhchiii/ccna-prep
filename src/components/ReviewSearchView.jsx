@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from "react";
+import FormattedText from "./FormattedText";
 import {
   Search,
   RotateCw,
@@ -195,9 +196,21 @@ export default function ReviewSearchView({
                     .filter(Boolean)
                     .join(" | ")}
                 </div>
-                <p className="leading-relaxed text-slate-700 dark:text-slate-300">
-                  {fcItem.explanation?.why_correct || fcItem.explanation?.summary}
-                </p>
+                <div className="space-y-2.5 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                  {fcItem.explanation?.summary && <FormattedText text={fcItem.explanation.summary} />}
+                  {fcItem.explanation?.why_correct && (
+                    <div className="rounded bg-emerald-50/90 p-2.5 text-xs text-emerald-950 dark:bg-emerald-950/35 dark:text-emerald-200">
+                      <div className="mb-1 font-semibold">✓ Lý do đáp án đúng:</div>
+                      <FormattedText text={fcItem.explanation.why_correct} />
+                    </div>
+                  )}
+                  {fcItem.explanation?.why_others_wrong && (
+                    <div className="rounded bg-slate-100 p-2.5 text-xs text-slate-800 dark:bg-slate-900/70 dark:text-slate-300">
+                      <div className="mb-1 font-semibold">✗ Loại trừ đáp án sai:</div>
+                      <FormattedText text={fcItem.explanation.why_others_wrong} />
+                    </div>
+                  )}
+                </div>
               </div>
             )}
           </div>
@@ -286,9 +299,11 @@ export default function ReviewSearchView({
                   <div className="mt-2 text-sm font-medium text-slate-900 dark:text-white">
                     {q.question}
                   </div>
-                  <div className="mt-2 text-xs text-emerald-700 dark:text-emerald-400">
-                    Đáp án: <b>{q.correct_answer || "Xem ảnh gốc"}</b>
-                    {q.explanation?.why_correct ? ` — ${q.explanation.why_correct}` : ""}
+                  <div className="mt-2 space-y-1 text-xs text-emerald-800 dark:text-emerald-300">
+                    <div>
+                      Đáp án: <b>{q.correct_answer || "Xem ảnh gốc"}</b>
+                    </div>
+                    {q.explanation?.why_correct && <FormattedText text={q.explanation.why_correct} />}
                   </div>
                   {q.references?.[0] && (
                     <a

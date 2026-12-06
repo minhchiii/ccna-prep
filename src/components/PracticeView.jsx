@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import FormattedText from "./FormattedText";
 import {
   ChevronLeft,
   ChevronRight,
@@ -300,22 +301,26 @@ export default function PracticeView({
                 </span>
               </div>
 
-              {/* Detailed Explanation */}
-              <div className="space-y-2 text-sm leading-relaxed text-slate-800 dark:text-slate-200">
+              {/* Detailed Explanation (Boson ExSim-Max style) */}
+              <div className="space-y-3 text-sm leading-relaxed text-slate-800 dark:text-slate-200">
                 <div className="font-semibold text-[#004a7c] dark:text-sky-300">
-                  Giải thích chi tiết (Explain):
+                  Giải thích chi tiết (Boson-style Explanation):
                 </div>
-                <p className="whitespace-pre-line">{q.explanation?.summary}</p>
+                <FormattedText text={q.explanation?.summary} />
                 {q.explanation?.why_correct && (
-                  <div className="rounded bg-emerald-50/90 p-2.5 text-emerald-950 dark:bg-emerald-950/35 dark:text-emerald-200">
-                    <span className="font-semibold">✓ Lý do đáp án đúng: </span>
-                    {q.explanation.why_correct}
+                  <div className="rounded border border-emerald-200 bg-emerald-50/90 p-3 text-emerald-950 dark:border-emerald-900/60 dark:bg-emerald-950/35 dark:text-emerald-200">
+                    <div className="mb-1.5 font-semibold text-emerald-800 dark:text-emerald-300">
+                      ✓ Lý do đáp án đúng:
+                    </div>
+                    <FormattedText text={q.explanation.why_correct} />
                   </div>
                 )}
                 {q.explanation?.why_others_wrong && (
-                  <div className="rounded bg-slate-100 p-2.5 text-slate-800 dark:bg-slate-900/70 dark:text-slate-300">
-                    <span className="font-semibold">✗ Loại trừ các đáp án khác: </span>
-                    {q.explanation.why_others_wrong}
+                  <div className="rounded border border-slate-200 bg-slate-100/90 p-3 text-slate-800 dark:border-slate-700 dark:bg-slate-900/70 dark:text-slate-300">
+                    <div className="mb-1.5 font-semibold text-slate-900 dark:text-slate-100">
+                      ✗ Phân tích & loại trừ các đáp án sai:
+                    </div>
+                    <FormattedText text={q.explanation.why_others_wrong} />
                   </div>
                 )}
               </div>
